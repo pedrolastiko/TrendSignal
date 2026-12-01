@@ -1,5 +1,52 @@
 [
   {
+    "id": "383fe053f76c64cf3b7109e7cae7fd43397c9db548c0606f57a3d890a4c0fd7a",
+    "title": "Migrating virtual machines to Red Hat OpenShift Service on AWS",
+    "url": "https://www.redhat.com/en/blog/migrating-virtual-machines-red-hat-openshift-service-aws",
+    "canonicalUrl": "https://www.redhat.com/en/blog/migrating-virtual-machines-red-hat-openshift-service-aws",
+    "sourceId": "redhat-blog",
+    "sourceName": "Red Hat Blog",
+    "company": "Red Hat",
+    "sourceCategory": "technology",
+    "publishedAt": "2026-12-02T00:00:00.000Z",
+    "discoveredAt": "2026-12-01T02:15:18.312Z",
+    "summary": "When it comes to moving your virtual machines (VMs) to a new platform, having the right resources and a clear strategy is critical. Red Hat and Amazon Web Services (AWS) are here to help you maximize the value of your VM migrations to Red Hat OpenShift Service on AWS (ROSA). Whether you are exploring ROSA to escape…",
+    "language": "en",
+    "tags": [],
+    "matchedKeywordIds": [],
+    "tagMatchedIds": [],
+    "relevanceScore": 15
+  },
+  {
+    "id": "48f77c7f1bb0ee4556ccee1851696a5adbda5a0a729c978062b0084a98d4f715",
+    "title": "Post-quantum cryptography is still safe",
+    "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+    "canonicalUrl": "https://blog.cloudflare.com/pq-is-still-safe",
+    "sourceId": "cloudflare-blog",
+    "sourceName": "Cloudflare Blog",
+    "company": "Cloudflare",
+    "sourceCategory": "technology",
+    "publishedAt": "2026-12-01T01:04:14.000Z",
+    "discoveredAt": "2026-12-01T02:15:18.312Z",
+    "summary": "Anthropic published new math on the lattice problems behind post-quantum cryptography. The attacks need quantum computers that don't exist, and runtimes longer than the life of the galaxy. Your encrypted data and Internet connections are still safe. Here's what the research shows.",
+    "imageUrl": "https://blog.cloudflare.com/_emdash/api/media/file/01M8QJ2BNEMDMP808PM28XP20T.01M8QJ2BY9QBVTW97FQN9CP9NG.webp",
+    "language": "en",
+    "tags": [
+      "AI",
+      "Cryptography",
+      "Post-Quantum",
+      "Research"
+    ],
+    "matchedKeywordIds": [
+      "post-quantum-cryptography"
+    ],
+    "tagMatchedIds": [
+      "artificial-intelligence",
+      "post-quantum-cryptography"
+    ],
+    "relevanceScore": 50
+  },
+  {
     "id": "9afee5454d8f6003bfb4ece51eeb2c110cf268c6280eb39f73f1e226b63bc3f2",
     "title": "[Virtual Event] Cybersecurity Outlook 2027",
     "url": "https://www.darkreading.com/events/virtual-event-cybersecurity-outlook-2027",
@@ -19,5 +66,71 @@
     ],
     "tagMatchedIds": [],
     "relevanceScore": 38
+  },
+  {
+    "id": "bd765e599faaf5c5918a4ace0955c416ad9aee4bbe2720205750c9e56e627604",
+    "title": "Designing Custom Evaluation Metrics in ADK for NL2SQL Data Agents",
+    "url": "https://cloud.google.com/blog/topics/developers-practitioners/designing-custom-evaluation-metrics-in-adk-for-nl2sql-data-agents/",
+    "canonicalUrl": "https://cloud.google.com/blog/topics/developers-practitioners/designing-custom-evaluation-metrics-in-adk-for-nl2sql-data-agents",
+    "sourceId": "google-cloud-blog",
+    "sourceName": "Google Cloud Blog",
+    "company": "Google Cloud",
+    "sourceCategory": "technology",
+    "publishedAt": "2026-12-01T03:44:00.000Z",
+    "discoveredAt": "2026-12-01T02:15:18.312Z",
+    "summary": "Enterprise Natural Language to SQL (NL2SQL) systems have evolved from single-shot query translators into autonomous data agents. Built with frameworks like Google's Agent Development Kit (ADK) and connected to cloud data warehouses like BigQuery, these agents inspect schemas, validate queries, and synthesize answers…",
+    "imageUrl": "https://storage.googleapis.com/gweb-cloudblog-publish/images/designing-custom-evaluation-metrics-in-adk-f.max-600x600.jpg",
+    "language": "en",
+    "tags": [
+      "AI & Machine Learning",
+      "Developers & Practitioners"
+    ],
+    "matchedKeywordIds": [],
+    "tagMatchedIds": [
+      "artificial-intelligence"
+    ],
+    "relevanceScore": 17
+  },
+  {
+    "id": "ca14c046283a2e27d3438fa0e71aff692eb96f2bbc3593f622aafd22d67b3649",
+    "title": "The Outlier Problem: Defending Physician Hyper-Productivity",
+    "url": "https://www.fticonsulting.com/insights/articles/outlier-problem-defending-physician-hyper-productivity",
+    "canonicalUrl": "https://www.fticonsulting.com/insights/articles/outlier-problem-defending-physician-hyper-productivity",
+    "sourceId": "fti-consulting-insights",
+    "sourceName": "FTI Consulting Insights",
+    "company": "FTI Consulting",
+    "sourceCategory": "consulting",
+    "publishedAt": "2026-12-01T00:00:00.000Z",
+    "discoveredAt": "2026-11-25T19:58:29.046Z",
+    "updatedAt": "2026-11-30T00:00:00.000Z",
+    "summary": "Health systems must identify and explain physician productivity outliers to reduce compliance risk and defend legitimate performance and pay.",
+    "imageUrl": "https://www.fticonsulting.com/-/media/images/shared-content/insights/articles/2026/nov/outlier-problem-defending-physician-hyper-productivity_900x471_center.jpeg?as=0&dmc=0&iar=0&thn=0&udi=0&rev=a983bb7acb9d49188289183b053b31f9&hash=ACA7FB930AA226AB5D4EC31E8A7E2165",
+    "language": "en",
+    "tags": [],
+    "matchedKeywordIds": [],
+    "tagMatchedIds": [],
+    "relevanceScore": 15
+  },
+  {
+    "id": "d426f086a236cbdd290cd7abb4accb46b0f4dafb43424d69549041984d52bb96",
+    "title": "Cisco and Anthropic secure Claude Cowork with AI Defense",
+    "url": "https://blogs.cisco.com/ai/cisco-and-anthropic-secure-claude-cowork-with-ai-defense",
+    "canonicalUrl": "https://blogs.cisco.com/ai/cisco-and-anthropic-secure-claude-cowork-with-ai-defense",
+    "sourceId": "cisco-blogs",
+    "sourceName": "Cisco Blogs",
+    "company": "Cisco",
+    "sourceCategory": "technology",
+    "publishedAt": "2026-12-01T00:22:59.000Z",
+    "discoveredAt": "2026-12-01T02:15:18.312Z",
+    "summary": "AI agents are no longer just for developers. With Claude Cowork, employees can give Claude a folder and a goal: sort a quarter’s invoices, build a report from spreadsheets, or organize a shared drive. Cowork plans the work, calls tools and runs.....",
+    "language": "en",
+    "tags": [
+      "Artificial Intelligence - AI"
+    ],
+    "matchedKeywordIds": [
+      "artificial-intelligence"
+    ],
+    "tagMatchedIds": [],
+    "relevanceScore": 48
   }
 ]
