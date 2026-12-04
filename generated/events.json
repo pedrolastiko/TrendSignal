@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T07:31:09.346Z",
+  "generatedAt": "2026-12-04T07:58:34.435Z",
   "events": [
     {
       "id": "4094f0e00dc22a65991326759e902aa9a5e5720f15e4e0c1d9b0274f25d42a2a",
@@ -21,31 +21,6 @@
         "artificial-intelligence"
       ],
       "relevanceScore": 25,
-      "discoveredAt": "2026-11-08T03:54:57.248Z",
-      "dateStatus": "confirmed"
-    },
-    {
-      "id": "4d76cdd1fd8da22e23542d558fa49ea828219b7e70ae51f33b2f828a788192e7",
-      "title": "INCYBER Forum Canada 2026",
-      "url": "https://www.tenable.com/events/incyber-forum-canada-2026",
-      "sourceId": "tenable-events",
-      "sourceName": "Tenable Events",
-      "company": "Tenable",
-      "sourceCategory": "cybersecurity",
-      "startsAt": "2026-12-01T00:00:00.000Z",
-      "endsAt": "2026-12-04T00:00:00.000Z",
-      "allDay": true,
-      "kind": "conference",
-      "format": "in-person",
-      "location": "Ottawa-Gatineau, Canada",
-      "summary": "Pan-Canadian and international conference on Cybersecurity and AI security and safetyTenable is a proud sponsor of the 5th edition of the INCYBER Forum Canada. This year's theme is \"Forging the future: Cyber security, AI, Quantum and national digital resilience.\"",
-      "language": "en",
-      "matchedKeywordIds": [
-        "ai-security",
-        "artificial-intelligence",
-        "cybersecurity"
-      ],
-      "relevanceScore": 38,
       "discoveredAt": "2026-11-08T03:54:57.248Z",
       "dateStatus": "confirmed"
     },
@@ -216,6 +191,25 @@
       "matchedKeywordIds": [],
       "relevanceScore": 5,
       "discoveredAt": "2026-11-08T03:54:57.248Z",
+      "dateStatus": "confirmed"
+    },
+    {
+      "id": "a3d1da4b815e51f30105cda3be239b587bc03884cac2717384ddceb83b3e9513",
+      "title": "MDF Refresher: Getting the Most from Your Tenable Funds",
+      "url": "https://www.tenable.com/webinars/mdf-refresher-getting-the-most-from-your-tenable-funds",
+      "sourceId": "tenable-webinars",
+      "sourceName": "Tenable Webinars",
+      "company": "Tenable",
+      "sourceCategory": "cybersecurity",
+      "startsAt": "2026-12-16T10:00:00.000Z",
+      "allDay": false,
+      "kind": "webinar",
+      "format": "online",
+      "summary": "A live recap of the MDF guidelines and process, with a look at common questions and tips for smooth requests and claims.What we'll cover:",
+      "language": "en",
+      "matchedKeywordIds": [],
+      "relevanceScore": 6,
+      "discoveredAt": "2026-12-04T07:58:34.435Z",
       "dateStatus": "confirmed"
     },
     {
@@ -1253,9 +1247,9 @@
       "health": {
         "sourceId": "bsides-events",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-03T07:31:09.346Z",
-        "lastSuccessAt": "2026-12-03T07:31:09.346Z",
-        "responseTimeMs": 1171,
+        "lastAttemptAt": "2026-12-04T07:58:34.435Z",
+        "lastSuccessAt": "2026-12-04T07:58:34.435Z",
+        "responseTimeMs": 1005,
         "itemsFetched": 30,
         "newItems": 0,
         "consecutiveFailures": 0
@@ -1271,9 +1265,9 @@
       "health": {
         "sourceId": "cncf-events",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-03T07:31:09.346Z",
-        "lastSuccessAt": "2026-12-03T07:31:09.346Z",
-        "responseTimeMs": 5105,
+        "lastAttemptAt": "2026-12-04T07:58:34.435Z",
+        "lastSuccessAt": "2026-12-04T07:58:34.435Z",
+        "responseTimeMs": 4019,
         "itemsFetched": 144,
         "newItems": 0,
         "consecutiveFailures": 0
@@ -1289,9 +1283,9 @@
       "health": {
         "sourceId": "fido-events",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-03T07:31:09.346Z",
-        "lastSuccessAt": "2026-12-03T07:31:09.346Z",
-        "responseTimeMs": 687,
+        "lastAttemptAt": "2026-12-04T07:58:34.435Z",
+        "lastSuccessAt": "2026-12-04T07:58:34.435Z",
+        "responseTimeMs": 616,
         "itemsFetched": 9,
         "newItems": 0,
         "consecutiveFailures": 0
@@ -1306,8 +1300,8 @@
       "health": {
         "sourceId": "flagship-conferences",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-03T07:31:09.346Z",
-        "lastSuccessAt": "2026-12-03T07:31:09.346Z",
+        "lastAttemptAt": "2026-12-04T07:58:34.435Z",
+        "lastSuccessAt": "2026-12-04T07:58:34.435Z",
         "responseTimeMs": 0,
         "itemsFetched": 7,
         "newItems": 0,
@@ -1324,9 +1318,9 @@
       "health": {
         "sourceId": "nist-events",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-03T07:31:09.346Z",
-        "lastSuccessAt": "2026-12-03T07:31:09.346Z",
-        "responseTimeMs": 241,
+        "lastAttemptAt": "2026-12-04T07:58:34.435Z",
+        "lastSuccessAt": "2026-12-04T07:58:34.435Z",
+        "responseTimeMs": 73,
         "itemsFetched": 29,
         "newItems": 0,
         "consecutiveFailures": 0
@@ -1342,9 +1336,9 @@
       "health": {
         "sourceId": "observability-360",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-03T07:31:09.346Z",
-        "lastSuccessAt": "2026-12-03T07:31:09.346Z",
-        "responseTimeMs": 474,
+        "lastAttemptAt": "2026-12-04T07:58:34.435Z",
+        "lastSuccessAt": "2026-12-04T07:58:34.435Z",
+        "responseTimeMs": 973,
         "itemsFetched": 4,
         "newItems": 0,
         "consecutiveFailures": 0
@@ -1360,9 +1354,9 @@
       "health": {
         "sourceId": "openssf-events",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-03T07:31:09.346Z",
-        "lastSuccessAt": "2026-12-03T07:31:09.346Z",
-        "responseTimeMs": 640,
+        "lastAttemptAt": "2026-12-04T07:58:34.435Z",
+        "lastSuccessAt": "2026-12-04T07:58:34.435Z",
+        "responseTimeMs": 495,
         "itemsFetched": 4,
         "newItems": 0,
         "consecutiveFailures": 0
@@ -1378,9 +1372,9 @@
       "health": {
         "sourceId": "techconf-ca",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-03T07:31:09.346Z",
-        "lastSuccessAt": "2026-12-03T07:31:09.346Z",
-        "responseTimeMs": 86,
+        "lastAttemptAt": "2026-12-04T07:58:34.435Z",
+        "lastSuccessAt": "2026-12-04T07:58:34.435Z",
+        "responseTimeMs": 145,
         "itemsFetched": 14,
         "newItems": 0,
         "consecutiveFailures": 0
@@ -1396,9 +1390,9 @@
       "health": {
         "sourceId": "tenable-events",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-03T07:31:09.346Z",
-        "lastSuccessAt": "2026-12-03T07:31:09.346Z",
-        "responseTimeMs": 5898,
+        "lastAttemptAt": "2026-12-04T07:58:34.435Z",
+        "lastSuccessAt": "2026-12-04T07:58:34.435Z",
+        "responseTimeMs": 1641,
         "itemsFetched": 13,
         "newItems": 1,
         "consecutiveFailures": 0
@@ -1414,11 +1408,11 @@
       "health": {
         "sourceId": "tenable-webinars",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-03T07:31:09.346Z",
-        "lastSuccessAt": "2026-12-03T07:31:09.346Z",
-        "responseTimeMs": 973,
+        "lastAttemptAt": "2026-12-04T07:58:34.435Z",
+        "lastSuccessAt": "2026-12-04T07:58:34.435Z",
+        "responseTimeMs": 776,
         "itemsFetched": 12,
-        "newItems": 0,
+        "newItems": 1,
         "consecutiveFailures": 0
       }
     }
