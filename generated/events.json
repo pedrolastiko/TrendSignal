@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T08:20:40.725Z",
+  "generatedAt": "2026-12-08T02:06:08.584Z",
   "events": [
     {
       "id": "a5aeb3d829323812ddd14dd945fe2aca983b6b1eebf27a883028a5aa8b183f73",
@@ -166,6 +166,27 @@
       "matchedKeywordIds": [],
       "relevanceScore": 6,
       "discoveredAt": "2026-12-04T07:58:34.435Z",
+      "dateStatus": "confirmed"
+    },
+    {
+      "id": "cc7b89cd2a7ebe10f2c1c0be0b308817a0fe524461c6b023c350ea8789939388",
+      "title": "Post Quantum Readiness - Map your cryptography footprint and quantum vulnerable systems",
+      "url": "https://www.tenable.com/webinars/apac-post-quantum-readiness",
+      "sourceId": "tenable-webinars",
+      "sourceName": "Tenable Webinars",
+      "company": "Tenable",
+      "sourceCategory": "cybersecurity",
+      "startsAt": "2026-12-17T05:00:00.000Z",
+      "allDay": false,
+      "kind": "webinar",
+      "format": "online",
+      "summary": "Guidelines from Australian Signals Directorate’s (ASD) roadmap guidance using an Exposure Management approachAcross Asia-Pacific, regulatory expectations for post-quantum cryptography (PQC) are accelerating—led by the Australian Signals Directorate’s (ASD) phased transition roadmap.ASD recommends organizations…",
+      "language": "en",
+      "matchedKeywordIds": [
+        "post-quantum-cryptography"
+      ],
+      "relevanceScore": 24,
+      "discoveredAt": "2026-12-08T02:06:08.584Z",
       "dateStatus": "confirmed"
     },
     {
@@ -1248,9 +1269,9 @@
       "health": {
         "sourceId": "bsides-events",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-07T08:20:40.725Z",
-        "lastSuccessAt": "2026-12-07T08:20:40.725Z",
-        "responseTimeMs": 1191,
+        "lastAttemptAt": "2026-12-08T02:06:08.584Z",
+        "lastSuccessAt": "2026-12-08T02:06:08.584Z",
+        "responseTimeMs": 1201,
         "itemsFetched": 30,
         "newItems": 0,
         "consecutiveFailures": 0
@@ -1266,9 +1287,9 @@
       "health": {
         "sourceId": "cncf-events",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-07T08:20:40.725Z",
-        "lastSuccessAt": "2026-12-07T08:20:40.725Z",
-        "responseTimeMs": 2915,
+        "lastAttemptAt": "2026-12-08T02:06:08.584Z",
+        "lastSuccessAt": "2026-12-08T02:06:08.584Z",
+        "responseTimeMs": 3561,
         "itemsFetched": 144,
         "newItems": 0,
         "consecutiveFailures": 0
@@ -1284,10 +1305,10 @@
       "health": {
         "sourceId": "fido-events",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-07T08:20:40.725Z",
-        "lastSuccessAt": "2026-12-07T08:20:40.725Z",
-        "responseTimeMs": 778,
-        "itemsFetched": 8,
+        "lastAttemptAt": "2026-12-08T02:06:08.584Z",
+        "lastSuccessAt": "2026-12-08T02:06:08.584Z",
+        "responseTimeMs": 196,
+        "itemsFetched": 7,
         "newItems": 0,
         "consecutiveFailures": 0
       }
@@ -1301,8 +1322,8 @@
       "health": {
         "sourceId": "flagship-conferences",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-07T08:20:40.725Z",
-        "lastSuccessAt": "2026-12-07T08:20:40.725Z",
+        "lastAttemptAt": "2026-12-08T02:06:08.584Z",
+        "lastSuccessAt": "2026-12-08T02:06:08.584Z",
         "responseTimeMs": 0,
         "itemsFetched": 7,
         "newItems": 0,
@@ -1319,9 +1340,9 @@
       "health": {
         "sourceId": "nist-events",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-07T08:20:40.725Z",
-        "lastSuccessAt": "2026-12-07T08:20:40.725Z",
-        "responseTimeMs": 190,
+        "lastAttemptAt": "2026-12-08T02:06:08.584Z",
+        "lastSuccessAt": "2026-12-08T02:06:08.584Z",
+        "responseTimeMs": 214,
         "itemsFetched": 29,
         "newItems": 0,
         "consecutiveFailures": 0
@@ -1337,9 +1358,9 @@
       "health": {
         "sourceId": "observability-360",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-07T08:20:40.725Z",
-        "lastSuccessAt": "2026-12-07T08:20:40.725Z",
-        "responseTimeMs": 404,
+        "lastAttemptAt": "2026-12-08T02:06:08.584Z",
+        "lastSuccessAt": "2026-12-08T02:06:08.584Z",
+        "responseTimeMs": 500,
         "itemsFetched": 4,
         "newItems": 0,
         "consecutiveFailures": 0
@@ -1355,9 +1376,9 @@
       "health": {
         "sourceId": "openssf-events",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-07T08:20:40.725Z",
-        "lastSuccessAt": "2026-12-07T08:20:40.725Z",
-        "responseTimeMs": 155,
+        "lastAttemptAt": "2026-12-08T02:06:08.584Z",
+        "lastSuccessAt": "2026-12-08T02:06:08.584Z",
+        "responseTimeMs": 649,
         "itemsFetched": 4,
         "newItems": 0,
         "consecutiveFailures": 0
@@ -1373,9 +1394,9 @@
       "health": {
         "sourceId": "techconf-ca",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-07T08:20:40.725Z",
-        "lastSuccessAt": "2026-12-07T08:20:40.725Z",
-        "responseTimeMs": 99,
+        "lastAttemptAt": "2026-12-08T02:06:08.584Z",
+        "lastSuccessAt": "2026-12-08T02:06:08.584Z",
+        "responseTimeMs": 448,
         "itemsFetched": 14,
         "newItems": 0,
         "consecutiveFailures": 0
@@ -1391,9 +1412,9 @@
       "health": {
         "sourceId": "tenable-events",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-07T08:20:40.725Z",
-        "lastSuccessAt": "2026-12-07T08:20:40.725Z",
-        "responseTimeMs": 1453,
+        "lastAttemptAt": "2026-12-08T02:06:08.584Z",
+        "lastSuccessAt": "2026-12-08T02:06:08.584Z",
+        "responseTimeMs": 2873,
         "itemsFetched": 13,
         "newItems": 1,
         "consecutiveFailures": 0
@@ -1409,11 +1430,11 @@
       "health": {
         "sourceId": "tenable-webinars",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-07T08:20:40.725Z",
-        "lastSuccessAt": "2026-12-07T08:20:40.725Z",
-        "responseTimeMs": 961,
+        "lastAttemptAt": "2026-12-08T02:06:08.584Z",
+        "lastSuccessAt": "2026-12-08T02:06:08.584Z",
+        "responseTimeMs": 1975,
         "itemsFetched": 12,
-        "newItems": 0,
+        "newItems": 1,
         "consecutiveFailures": 0
       }
     }
