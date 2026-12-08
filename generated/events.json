@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T02:06:08.584Z",
+  "generatedAt": "2026-12-08T18:35:06.935Z",
   "events": [
     {
       "id": "a5aeb3d829323812ddd14dd945fe2aca983b6b1eebf27a883028a5aa8b183f73",
@@ -249,6 +249,25 @@
       ],
       "relevanceScore": 34,
       "discoveredAt": "2026-11-08T03:54:57.248Z",
+      "dateStatus": "confirmed"
+    },
+    {
+      "id": "7ba47fbcad62c5fbf865dafce91320fc9b0ab6c414482aff3ed3d714f650bcd0",
+      "title": "Tenable Customer Update: January 2027",
+      "url": "https://www.tenable.com/webinars/tenable-customer-update-january-2027",
+      "sourceId": "tenable-webinars",
+      "sourceName": "Tenable Webinars",
+      "company": "Tenable",
+      "sourceCategory": "cybersecurity",
+      "startsAt": "2027-01-14T16:00:00.000Z",
+      "allDay": false,
+      "kind": "webinar",
+      "format": "online",
+      "summary": "Tenable’s quarterly Customer Update will provide an overview of some of the latest product updates.",
+      "language": "en",
+      "matchedKeywordIds": [],
+      "relevanceScore": 6,
+      "discoveredAt": "2026-12-08T18:35:06.935Z",
       "dateStatus": "confirmed"
     },
     {
@@ -1269,9 +1288,9 @@
       "health": {
         "sourceId": "bsides-events",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-08T02:06:08.584Z",
-        "lastSuccessAt": "2026-12-08T02:06:08.584Z",
-        "responseTimeMs": 1201,
+        "lastAttemptAt": "2026-12-08T18:35:06.935Z",
+        "lastSuccessAt": "2026-12-08T18:35:06.935Z",
+        "responseTimeMs": 1125,
         "itemsFetched": 30,
         "newItems": 0,
         "consecutiveFailures": 0
@@ -1287,9 +1306,9 @@
       "health": {
         "sourceId": "cncf-events",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-08T02:06:08.584Z",
-        "lastSuccessAt": "2026-12-08T02:06:08.584Z",
-        "responseTimeMs": 3561,
+        "lastAttemptAt": "2026-12-08T18:35:06.935Z",
+        "lastSuccessAt": "2026-12-08T18:35:06.935Z",
+        "responseTimeMs": 3380,
         "itemsFetched": 144,
         "newItems": 0,
         "consecutiveFailures": 0
@@ -1305,9 +1324,9 @@
       "health": {
         "sourceId": "fido-events",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-08T02:06:08.584Z",
-        "lastSuccessAt": "2026-12-08T02:06:08.584Z",
-        "responseTimeMs": 196,
+        "lastAttemptAt": "2026-12-08T18:35:06.935Z",
+        "lastSuccessAt": "2026-12-08T18:35:06.935Z",
+        "responseTimeMs": 599,
         "itemsFetched": 7,
         "newItems": 0,
         "consecutiveFailures": 0
@@ -1322,8 +1341,8 @@
       "health": {
         "sourceId": "flagship-conferences",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-08T02:06:08.584Z",
-        "lastSuccessAt": "2026-12-08T02:06:08.584Z",
+        "lastAttemptAt": "2026-12-08T18:35:06.935Z",
+        "lastSuccessAt": "2026-12-08T18:35:06.935Z",
         "responseTimeMs": 0,
         "itemsFetched": 7,
         "newItems": 0,
@@ -1340,10 +1359,10 @@
       "health": {
         "sourceId": "nist-events",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-08T02:06:08.584Z",
-        "lastSuccessAt": "2026-12-08T02:06:08.584Z",
-        "responseTimeMs": 214,
-        "itemsFetched": 29,
+        "lastAttemptAt": "2026-12-08T18:35:06.935Z",
+        "lastSuccessAt": "2026-12-08T18:35:06.935Z",
+        "responseTimeMs": 75,
+        "itemsFetched": 28,
         "newItems": 0,
         "consecutiveFailures": 0
       }
@@ -1358,9 +1377,9 @@
       "health": {
         "sourceId": "observability-360",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-08T02:06:08.584Z",
-        "lastSuccessAt": "2026-12-08T02:06:08.584Z",
-        "responseTimeMs": 500,
+        "lastAttemptAt": "2026-12-08T18:35:06.935Z",
+        "lastSuccessAt": "2026-12-08T18:35:06.935Z",
+        "responseTimeMs": 559,
         "itemsFetched": 4,
         "newItems": 0,
         "consecutiveFailures": 0
@@ -1376,9 +1395,9 @@
       "health": {
         "sourceId": "openssf-events",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-08T02:06:08.584Z",
-        "lastSuccessAt": "2026-12-08T02:06:08.584Z",
-        "responseTimeMs": 649,
+        "lastAttemptAt": "2026-12-08T18:35:06.935Z",
+        "lastSuccessAt": "2026-12-08T18:35:06.935Z",
+        "responseTimeMs": 852,
         "itemsFetched": 4,
         "newItems": 0,
         "consecutiveFailures": 0
@@ -1394,9 +1413,9 @@
       "health": {
         "sourceId": "techconf-ca",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-08T02:06:08.584Z",
-        "lastSuccessAt": "2026-12-08T02:06:08.584Z",
-        "responseTimeMs": 448,
+        "lastAttemptAt": "2026-12-08T18:35:06.935Z",
+        "lastSuccessAt": "2026-12-08T18:35:06.935Z",
+        "responseTimeMs": 392,
         "itemsFetched": 14,
         "newItems": 0,
         "consecutiveFailures": 0
@@ -1412,9 +1431,9 @@
       "health": {
         "sourceId": "tenable-events",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-08T02:06:08.584Z",
-        "lastSuccessAt": "2026-12-08T02:06:08.584Z",
-        "responseTimeMs": 2873,
+        "lastAttemptAt": "2026-12-08T18:35:06.935Z",
+        "lastSuccessAt": "2026-12-08T18:35:06.935Z",
+        "responseTimeMs": 2591,
         "itemsFetched": 13,
         "newItems": 1,
         "consecutiveFailures": 0
@@ -1430,9 +1449,9 @@
       "health": {
         "sourceId": "tenable-webinars",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-08T02:06:08.584Z",
-        "lastSuccessAt": "2026-12-08T02:06:08.584Z",
-        "responseTimeMs": 1975,
+        "lastAttemptAt": "2026-12-08T18:35:06.935Z",
+        "lastSuccessAt": "2026-12-08T18:35:06.935Z",
+        "responseTimeMs": 1827,
         "itemsFetched": 12,
         "newItems": 1,
         "consecutiveFailures": 0
