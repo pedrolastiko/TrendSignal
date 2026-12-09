@@ -1,26 +1,6 @@
 {
-  "generatedAt": "2026-12-08T18:35:06.935Z",
+  "generatedAt": "2026-12-09T11:31:30.878Z",
   "events": [
-    {
-      "id": "a5aeb3d829323812ddd14dd945fe2aca983b6b1eebf27a883028a5aa8b183f73",
-      "title": "FIDO Sponsored Webinar | Beyond OTP: A Practical Playbook for Passkeys, Silent Auth, and Recovery",
-      "url": "https://fidoalliance.org/event/fido-sponsored-webinar-beyond-otp-a-practical-playbook-for-passkeys-silent-auth-and-recovery/",
-      "sourceId": "fido-events",
-      "sourceName": "FIDO Alliance Events",
-      "company": "FIDO Alliance",
-      "sourceCategory": "cybersecurity",
-      "startsAt": "2026-12-08T18:00:00.000Z",
-      "endsAt": "2026-12-08T19:00:00.000Z",
-      "allDay": false,
-      "kind": "webinar",
-      "format": "online",
-      "summary": "Banks and financial institutions are moving to retire SMS OTPs, but fraudsters aren’t retiring. As passkeys move from pilot to plan and biometrics strengthen the front door, attackers are targeting the weak points around login: account recovery, new device enrollment, phone number changes, and spoofed calls into the…",
-      "language": "en",
-      "matchedKeywordIds": [],
-      "relevanceScore": 6,
-      "discoveredAt": "2026-11-07T20:16:38.914Z",
-      "dateStatus": "confirmed"
-    },
     {
       "id": "b4a7a476656633f21fcb87504861538b661ecb2547d8c7af49c884fa8e3f3f24",
       "title": "Financial Services AI Security Forum",
@@ -43,46 +23,6 @@
       ],
       "relevanceScore": 54,
       "discoveredAt": "2026-11-08T03:54:57.248Z",
-      "dateStatus": "confirmed"
-    },
-    {
-      "id": "19f0be6c88fa076e21e28d2c8cfe89ec0d673786711209bdfd6a9c9cfbd734c7",
-      "title": "Closing the Gap on the “Shell” Vulnerability Wave",
-      "url": "https://www.tenable.com/webinars/closing-the-gap-on-the-shell-vulnerability-wave",
-      "sourceId": "tenable-webinars",
-      "sourceName": "Tenable Webinars",
-      "company": "Tenable",
-      "sourceCategory": "cybersecurity",
-      "startsAt": "2026-12-09T05:00:00.000Z",
-      "allDay": false,
-      "kind": "webinar",
-      "format": "online",
-      "summary": "See vulnerabilities, prioritize risk and drive remediation across your assets with LLM promptsIn recent weeks, critical waves of highly exploitable “shell” vulnerabilities have forced security teams into a race against attackers. With the rapid emergence of Java4Shell, PHP2Shell, and Able2Shell, organizations face…",
-      "language": "en",
-      "matchedKeywordIds": [
-        "generative-ai"
-      ],
-      "relevanceScore": 24,
-      "discoveredAt": "2026-11-25T19:58:29.046Z",
-      "dateStatus": "confirmed"
-    },
-    {
-      "id": "2d7d5a9d7be6675dc139c51f8622f5d92f37b5ea2f285608b6553ab919154b28",
-      "title": "2027年のセキュリティ戦略を磨く: CTEM（継続的エクスポージャー管理）で実践するリスク主導の予防アプローチ",
-      "url": "https://www.tenable.com/webinars/apac-strategy-security-in-2027-risk-driven-preventive-ctem",
-      "sourceId": "tenable-webinars",
-      "sourceName": "Tenable Webinars",
-      "company": "Tenable",
-      "sourceCategory": "cybersecurity",
-      "startsAt": "2026-12-09T07:00:00.000Z",
-      "allDay": false,
-      "kind": "webinar",
-      "format": "online",
-      "summary": "2027年度や中長期のセキュリティロードマップ策定に向けて、サイバーリスクの可視化や「予防的サイバーセキュリティ」の導入検討を進める企業が増加しています。本ウェビナーでは、Gartnerが提唱するCTEM（継続的エクスポージャー管理）やエクスポージャー管理の基礎概念から、具体的な導入アプローチまでを分かりやすく解説します。8月に実施したウェビナーから最新の市場動向やAIリスク対策の視点を加えてアップデート。セキュリティ施策の優先順位付けに課題をお持ちの方、2027年に向けて実質的なリスク削減を図りたい企業の情報システム・セキュリティ部門の皆様におすすめです。【主なアジェンダ】",
-      "language": "en",
-      "matchedKeywordIds": [],
-      "relevanceScore": 6,
-      "discoveredAt": "2026-11-09T22:24:47.285Z",
       "dateStatus": "confirmed"
     },
     {
@@ -1288,9 +1228,9 @@
       "health": {
         "sourceId": "bsides-events",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-08T18:35:06.935Z",
-        "lastSuccessAt": "2026-12-08T18:35:06.935Z",
-        "responseTimeMs": 1125,
+        "lastAttemptAt": "2026-12-09T11:31:30.878Z",
+        "lastSuccessAt": "2026-12-09T11:31:30.878Z",
+        "responseTimeMs": 1483,
         "itemsFetched": 30,
         "newItems": 0,
         "consecutiveFailures": 0
@@ -1306,9 +1246,9 @@
       "health": {
         "sourceId": "cncf-events",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-08T18:35:06.935Z",
-        "lastSuccessAt": "2026-12-08T18:35:06.935Z",
-        "responseTimeMs": 3380,
+        "lastAttemptAt": "2026-12-09T11:31:30.878Z",
+        "lastSuccessAt": "2026-12-09T11:31:30.878Z",
+        "responseTimeMs": 3136,
         "itemsFetched": 144,
         "newItems": 0,
         "consecutiveFailures": 0
@@ -1324,10 +1264,10 @@
       "health": {
         "sourceId": "fido-events",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-08T18:35:06.935Z",
-        "lastSuccessAt": "2026-12-08T18:35:06.935Z",
-        "responseTimeMs": 599,
-        "itemsFetched": 7,
+        "lastAttemptAt": "2026-12-09T11:31:30.878Z",
+        "lastSuccessAt": "2026-12-09T11:31:30.878Z",
+        "responseTimeMs": 877,
+        "itemsFetched": 6,
         "newItems": 0,
         "consecutiveFailures": 0
       }
@@ -1341,8 +1281,8 @@
       "health": {
         "sourceId": "flagship-conferences",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-08T18:35:06.935Z",
-        "lastSuccessAt": "2026-12-08T18:35:06.935Z",
+        "lastAttemptAt": "2026-12-09T11:31:30.878Z",
+        "lastSuccessAt": "2026-12-09T11:31:30.878Z",
         "responseTimeMs": 0,
         "itemsFetched": 7,
         "newItems": 0,
@@ -1359,10 +1299,10 @@
       "health": {
         "sourceId": "nist-events",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-08T18:35:06.935Z",
-        "lastSuccessAt": "2026-12-08T18:35:06.935Z",
-        "responseTimeMs": 75,
-        "itemsFetched": 28,
+        "lastAttemptAt": "2026-12-09T11:31:30.878Z",
+        "lastSuccessAt": "2026-12-09T11:31:30.878Z",
+        "responseTimeMs": 264,
+        "itemsFetched": 27,
         "newItems": 0,
         "consecutiveFailures": 0
       }
@@ -1377,9 +1317,9 @@
       "health": {
         "sourceId": "observability-360",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-08T18:35:06.935Z",
-        "lastSuccessAt": "2026-12-08T18:35:06.935Z",
-        "responseTimeMs": 559,
+        "lastAttemptAt": "2026-12-09T11:31:30.878Z",
+        "lastSuccessAt": "2026-12-09T11:31:30.878Z",
+        "responseTimeMs": 650,
         "itemsFetched": 4,
         "newItems": 0,
         "consecutiveFailures": 0
@@ -1395,9 +1335,9 @@
       "health": {
         "sourceId": "openssf-events",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-08T18:35:06.935Z",
-        "lastSuccessAt": "2026-12-08T18:35:06.935Z",
-        "responseTimeMs": 852,
+        "lastAttemptAt": "2026-12-09T11:31:30.878Z",
+        "lastSuccessAt": "2026-12-09T11:31:30.878Z",
+        "responseTimeMs": 405,
         "itemsFetched": 4,
         "newItems": 0,
         "consecutiveFailures": 0
@@ -1413,9 +1353,9 @@
       "health": {
         "sourceId": "techconf-ca",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-08T18:35:06.935Z",
-        "lastSuccessAt": "2026-12-08T18:35:06.935Z",
-        "responseTimeMs": 392,
+        "lastAttemptAt": "2026-12-09T11:31:30.878Z",
+        "lastSuccessAt": "2026-12-09T11:31:30.878Z",
+        "responseTimeMs": 215,
         "itemsFetched": 14,
         "newItems": 0,
         "consecutiveFailures": 0
@@ -1431,9 +1371,9 @@
       "health": {
         "sourceId": "tenable-events",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-08T18:35:06.935Z",
-        "lastSuccessAt": "2026-12-08T18:35:06.935Z",
-        "responseTimeMs": 2591,
+        "lastAttemptAt": "2026-12-09T11:31:30.878Z",
+        "lastSuccessAt": "2026-12-09T11:31:30.878Z",
+        "responseTimeMs": 4092,
         "itemsFetched": 13,
         "newItems": 1,
         "consecutiveFailures": 0
@@ -1449,11 +1389,11 @@
       "health": {
         "sourceId": "tenable-webinars",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-08T18:35:06.935Z",
-        "lastSuccessAt": "2026-12-08T18:35:06.935Z",
-        "responseTimeMs": 1827,
+        "lastAttemptAt": "2026-12-09T11:31:30.878Z",
+        "lastSuccessAt": "2026-12-09T11:31:30.878Z",
+        "responseTimeMs": 2082,
         "itemsFetched": 12,
-        "newItems": 1,
+        "newItems": 0,
         "consecutiveFailures": 0
       }
     }
