@@ -1,49 +1,6 @@
 {
-  "generatedAt": "2026-12-10T03:10:11.455Z",
+  "generatedAt": "2026-12-10T22:52:55.629Z",
   "events": [
-    {
-      "id": "212cf881bf65873ee7bee4904e5b231630bc108fc33f63115e033ca27784a00e",
-      "title": "FIDO Sponsored Webinar: Break the Autonomy Ceiling: Scaling AI Agents with Passkeys, Delegation & Human Authorization",
-      "url": "https://fidoalliance.org/event/fido-sponsored-webinar-break-the-autonomy-ceiling-scaling-ai-agents-with-passkeys-delegation-human-authorization/",
-      "sourceId": "fido-events",
-      "sourceName": "FIDO Alliance Events",
-      "company": "FIDO Alliance",
-      "sourceCategory": "cybersecurity",
-      "startsAt": "2026-12-10T16:00:00.000Z",
-      "endsAt": "2026-12-10T17:00:00.000Z",
-      "allDay": false,
-      "kind": "webinar",
-      "format": "online",
-      "summary": "AI agents are already working inside the enterprise: coding agents on developer laptops, copilots in browsers, and cloud agents touching payment and customer systems. Most run at machine speed on borrowed identities, like a developer’s API key or a shared service account, so when one acts, the log shows a key with no…",
-      "language": "en",
-      "matchedKeywordIds": [
-        "artificial-intelligence"
-      ],
-      "relevanceScore": 38,
-      "discoveredAt": "2026-11-20T20:26:11.248Z",
-      "dateStatus": "confirmed"
-    },
-    {
-      "id": "052bce619f422bbc091df2fb9ac48734ee18d151c47ce9dd65130d56e6b5d695",
-      "title": "NIST CSF 2.0 Semiconductor Manufacturing Profile Kick-Off Webinar",
-      "url": "https://www.nist.gov/news-events/events/2026/12/nist-csf-20-semiconductor-manufacturing-profile-kick-webinar",
-      "sourceId": "nist-events",
-      "sourceName": "NIST Events",
-      "company": "NIST",
-      "sourceCategory": "technology",
-      "startsAt": "2026-12-10T17:00:00.000Z",
-      "allDay": false,
-      "kind": "webinar",
-      "format": "online",
-      "summary": "Join the NIST National Cybersecurity Center of Excellence (NCCoE) on December 10, 2026, for a webinar update on the Cybersecurity Framework (CSF) 2.0 Semiconductor Manufacturing Community Profile. In the coming weeks, the NCCoE will release a revised",
-      "language": "en",
-      "matchedKeywordIds": [
-        "cybersecurity"
-      ],
-      "relevanceScore": 24,
-      "discoveredAt": "2026-11-18T20:35:53.144Z",
-      "dateStatus": "confirmed"
-    },
     {
       "id": "bf209910da528e83dd14b2226724f00d8f71716a9464371c8a308365e6fc94e5",
       "title": "BSides Philly",
@@ -867,6 +824,27 @@
       "estimatedFrom": "2026-06-19"
     },
     {
+      "id": "82e5c9288129d45b0dd0077ee5df041ccb70d7e9016fcd7f637c227a6ab5d886",
+      "title": "Gartner C-Level Communities New York CISO Summit",
+      "url": "https://www.tenable.com/events/gartner-c-level-communities-new-york-ciso-summit",
+      "sourceId": "tenable-events",
+      "sourceName": "Tenable Events",
+      "company": "Tenable",
+      "sourceCategory": "cybersecurity",
+      "startsAt": "2027-06-23T00:00:00.000Z",
+      "endsAt": "2027-06-24T00:00:00.000Z",
+      "allDay": true,
+      "kind": "conference",
+      "format": "in-person",
+      "location": "Pier Sixty New York",
+      "summary": "Collaborate with your peers.",
+      "language": "en",
+      "matchedKeywordIds": [],
+      "relevanceScore": 6,
+      "discoveredAt": "2026-12-10T22:52:55.629Z",
+      "dateStatus": "confirmed"
+    },
+    {
       "id": "a85008087109ede411c6e2cc069f8b3b1970a2ec455518c6b3e337cb3e74767a",
       "title": "Tenable Cloud Security: Simplificando a Postura e a Gestão de Exposição Multi-Cloud",
       "url": "https://www.tenable.com/webinars/tenable-cloud-security-simplificando-a-postura-e-a-gestao-de-exposicao-multi-cloud",
@@ -1204,11 +1182,11 @@
       "health": {
         "sourceId": "bsides-events",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-10T03:10:11.455Z",
-        "lastSuccessAt": "2026-12-10T03:10:11.455Z",
-        "responseTimeMs": 1007,
+        "lastAttemptAt": "2026-12-10T22:52:55.629Z",
+        "lastSuccessAt": "2026-12-10T22:52:55.629Z",
+        "responseTimeMs": 1140,
         "itemsFetched": 30,
-        "newItems": 1,
+        "newItems": 0,
         "consecutiveFailures": 0
       }
     },
@@ -1222,10 +1200,10 @@
       "health": {
         "sourceId": "cncf-events",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-10T03:10:11.455Z",
-        "lastSuccessAt": "2026-12-10T03:10:11.455Z",
-        "responseTimeMs": 3972,
-        "itemsFetched": 144,
+        "lastAttemptAt": "2026-12-10T22:52:55.629Z",
+        "lastSuccessAt": "2026-12-10T22:52:55.629Z",
+        "responseTimeMs": 3425,
+        "itemsFetched": 143,
         "newItems": 0,
         "consecutiveFailures": 0
       }
@@ -1240,10 +1218,10 @@
       "health": {
         "sourceId": "fido-events",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-10T03:10:11.455Z",
-        "lastSuccessAt": "2026-12-10T03:10:11.455Z",
-        "responseTimeMs": 635,
-        "itemsFetched": 6,
+        "lastAttemptAt": "2026-12-10T22:52:55.629Z",
+        "lastSuccessAt": "2026-12-10T22:52:55.629Z",
+        "responseTimeMs": 831,
+        "itemsFetched": 5,
         "newItems": 0,
         "consecutiveFailures": 0
       }
@@ -1257,8 +1235,8 @@
       "health": {
         "sourceId": "flagship-conferences",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-10T03:10:11.455Z",
-        "lastSuccessAt": "2026-12-10T03:10:11.455Z",
+        "lastAttemptAt": "2026-12-10T22:52:55.629Z",
+        "lastSuccessAt": "2026-12-10T22:52:55.629Z",
         "responseTimeMs": 0,
         "itemsFetched": 7,
         "newItems": 0,
@@ -1275,10 +1253,10 @@
       "health": {
         "sourceId": "nist-events",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-10T03:10:11.455Z",
-        "lastSuccessAt": "2026-12-10T03:10:11.455Z",
-        "responseTimeMs": 51,
-        "itemsFetched": 28,
+        "lastAttemptAt": "2026-12-10T22:52:55.629Z",
+        "lastSuccessAt": "2026-12-10T22:52:55.629Z",
+        "responseTimeMs": 210,
+        "itemsFetched": 27,
         "newItems": 0,
         "consecutiveFailures": 0
       }
@@ -1293,9 +1271,9 @@
       "health": {
         "sourceId": "observability-360",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-10T03:10:11.455Z",
-        "lastSuccessAt": "2026-12-10T03:10:11.455Z",
-        "responseTimeMs": 331,
+        "lastAttemptAt": "2026-12-10T22:52:55.629Z",
+        "lastSuccessAt": "2026-12-10T22:52:55.629Z",
+        "responseTimeMs": 557,
         "itemsFetched": 4,
         "newItems": 0,
         "consecutiveFailures": 0
@@ -1311,9 +1289,9 @@
       "health": {
         "sourceId": "openssf-events",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-10T03:10:11.455Z",
-        "lastSuccessAt": "2026-12-10T03:10:11.455Z",
-        "responseTimeMs": 598,
+        "lastAttemptAt": "2026-12-10T22:52:55.629Z",
+        "lastSuccessAt": "2026-12-10T22:52:55.629Z",
+        "responseTimeMs": 551,
         "itemsFetched": 4,
         "newItems": 0,
         "consecutiveFailures": 0
@@ -1329,9 +1307,9 @@
       "health": {
         "sourceId": "techconf-ca",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-10T03:10:11.455Z",
-        "lastSuccessAt": "2026-12-10T03:10:11.455Z",
-        "responseTimeMs": 137,
+        "lastAttemptAt": "2026-12-10T22:52:55.629Z",
+        "lastSuccessAt": "2026-12-10T22:52:55.629Z",
+        "responseTimeMs": 382,
         "itemsFetched": 14,
         "newItems": 0,
         "consecutiveFailures": 0
@@ -1347,11 +1325,11 @@
       "health": {
         "sourceId": "tenable-events",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-10T03:10:11.455Z",
-        "lastSuccessAt": "2026-12-10T03:10:11.455Z",
-        "responseTimeMs": 1506,
+        "lastAttemptAt": "2026-12-10T22:52:55.629Z",
+        "lastSuccessAt": "2026-12-10T22:52:55.629Z",
+        "responseTimeMs": 2938,
         "itemsFetched": 13,
-        "newItems": 1,
+        "newItems": 2,
         "consecutiveFailures": 0
       }
     },
@@ -1365,9 +1343,9 @@
       "health": {
         "sourceId": "tenable-webinars",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-10T03:10:11.455Z",
-        "lastSuccessAt": "2026-12-10T03:10:11.455Z",
-        "responseTimeMs": 1074,
+        "lastAttemptAt": "2026-12-10T22:52:55.629Z",
+        "lastSuccessAt": "2026-12-10T22:52:55.629Z",
+        "responseTimeMs": 1834,
         "itemsFetched": 12,
         "newItems": 0,
         "consecutiveFailures": 0
