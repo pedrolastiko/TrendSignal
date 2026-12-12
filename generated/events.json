@@ -1,27 +1,6 @@
 {
-  "generatedAt": "2026-12-11T15:13:17.098Z",
+  "generatedAt": "2026-12-12T09:39:26.894Z",
   "events": [
-    {
-      "id": "bf209910da528e83dd14b2226724f00d8f71716a9464371c8a308365e6fc94e5",
-      "title": "BSides Philly",
-      "url": "https://bsides.org/event/bsides-philly/",
-      "sourceId": "bsides-events",
-      "sourceName": "BSides Global Community Events",
-      "company": "BSides Global Community",
-      "sourceCategory": "cybersecurity",
-      "startsAt": "2026-12-11T08:00:00.000Z",
-      "endsAt": "2026-12-11T18:00:00.000Z",
-      "allDay": false,
-      "kind": "event",
-      "format": "in-person",
-      "location": "Live! Casino & Hotel Philadelphia, 900 Packer Ave, Philadelphia, PA, 19148, United States",
-      "summary": "Philadelphia, PA, USA",
-      "language": "en",
-      "matchedKeywordIds": [],
-      "relevanceScore": 5,
-      "discoveredAt": "2026-11-08T03:54:57.248Z",
-      "dateStatus": "confirmed"
-    },
     {
       "id": "a3d1da4b815e51f30105cda3be239b587bc03884cac2717384ddceb83b3e9513",
       "title": "MDF Refresher: Getting the Most from Your Tenable Funds",
@@ -141,6 +120,25 @@
       "matchedKeywordIds": [],
       "relevanceScore": 6,
       "discoveredAt": "2026-12-08T18:35:06.935Z",
+      "dateStatus": "confirmed"
+    },
+    {
+      "id": "95d1906b9ce4eddb1f2497007423d8607babb2b410ed0aa2dbee33b2f5bee69f",
+      "title": "AIの進化と量子の脅威が早める『暗号解読のXデー』に備える〜第一歩は暗号資産の可視化から",
+      "url": "https://www.tenable.com/webinars/apac-preparing-for-post-quantum-cryptography",
+      "sourceId": "tenable-webinars",
+      "sourceName": "Tenable Webinars",
+      "company": "Tenable",
+      "sourceCategory": "cybersecurity",
+      "startsAt": "2027-01-20T07:00:00.000Z",
+      "allDay": false,
+      "kind": "webinar",
+      "format": "online",
+      "summary": "これまで「量子コンピュータによる暗号解読（Q-Day）はまだ数年先」と考えられてきました。しかし、2026年12月にOpenAIやAnthropicのAIモデルが既存暗号の数学的弱点を発見し、NSAや米テック大手8社がPQC（耐量子計算機暗号）への早期移行を緊急要請したことで、前提は大きく覆されました。さらに、現在の暗号通信を傍受・保存して将来の解読を狙う「Harvest Now, Decrypt…",
+      "language": "en",
+      "matchedKeywordIds": [],
+      "relevanceScore": 6,
+      "discoveredAt": "2026-12-12T09:39:26.894Z",
       "dateStatus": "confirmed"
     },
     {
@@ -564,6 +562,27 @@
       "matchedKeywordIds": [],
       "relevanceScore": 5,
       "discoveredAt": "2026-12-10T03:10:11.455Z",
+      "dateStatus": "confirmed"
+    },
+    {
+      "id": "0e1f00d00170d37b65b43700c4c2277eaeb137fcb8cec648708b3fef2ad73b65",
+      "title": "BSidesNash",
+      "url": "https://bsides.org/event/bsidesnash-2/",
+      "sourceId": "bsides-events",
+      "sourceName": "BSides Global Community Events",
+      "company": "BSides Global Community",
+      "sourceCategory": "cybersecurity",
+      "startsAt": "2027-04-23T00:00:00.000Z",
+      "endsAt": "2027-04-24T00:00:00.000Z",
+      "allDay": true,
+      "kind": "event",
+      "format": "in-person",
+      "location": "BSidesNashville, Nashville, TN, USA",
+      "summary": "Unconfirmed",
+      "language": "en",
+      "matchedKeywordIds": [],
+      "relevanceScore": 5,
+      "discoveredAt": "2026-12-12T09:39:26.894Z",
       "dateStatus": "confirmed"
     },
     {
@@ -1182,11 +1201,11 @@
       "health": {
         "sourceId": "bsides-events",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-11T15:13:17.098Z",
-        "lastSuccessAt": "2026-12-11T15:13:17.098Z",
-        "responseTimeMs": 1064,
+        "lastAttemptAt": "2026-12-12T09:39:26.894Z",
+        "lastSuccessAt": "2026-12-12T09:39:26.894Z",
+        "responseTimeMs": 1180,
         "itemsFetched": 30,
-        "newItems": 0,
+        "newItems": 1,
         "consecutiveFailures": 0
       }
     },
@@ -1200,10 +1219,10 @@
       "health": {
         "sourceId": "cncf-events",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-11T15:13:17.098Z",
-        "lastSuccessAt": "2026-12-11T15:13:17.098Z",
-        "responseTimeMs": 3685,
-        "itemsFetched": 143,
+        "lastAttemptAt": "2026-12-12T09:39:26.894Z",
+        "lastSuccessAt": "2026-12-12T09:39:26.894Z",
+        "responseTimeMs": 3925,
+        "itemsFetched": 141,
         "newItems": 0,
         "consecutiveFailures": 0
       }
@@ -1218,10 +1237,10 @@
       "health": {
         "sourceId": "fido-events",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-11T15:13:17.098Z",
-        "lastSuccessAt": "2026-12-11T15:13:17.098Z",
-        "responseTimeMs": 488,
-        "itemsFetched": 5,
+        "lastAttemptAt": "2026-12-12T09:39:26.894Z",
+        "lastSuccessAt": "2026-12-12T09:39:26.894Z",
+        "responseTimeMs": 493,
+        "itemsFetched": 4,
         "newItems": 0,
         "consecutiveFailures": 0
       }
@@ -1235,8 +1254,8 @@
       "health": {
         "sourceId": "flagship-conferences",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-11T15:13:17.098Z",
-        "lastSuccessAt": "2026-12-11T15:13:17.098Z",
+        "lastAttemptAt": "2026-12-12T09:39:26.894Z",
+        "lastSuccessAt": "2026-12-12T09:39:26.894Z",
         "responseTimeMs": 0,
         "itemsFetched": 7,
         "newItems": 0,
@@ -1253,9 +1272,9 @@
       "health": {
         "sourceId": "nist-events",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-11T15:13:17.098Z",
-        "lastSuccessAt": "2026-12-11T15:13:17.098Z",
-        "responseTimeMs": 86,
+        "lastAttemptAt": "2026-12-12T09:39:26.894Z",
+        "lastSuccessAt": "2026-12-12T09:39:26.894Z",
+        "responseTimeMs": 75,
         "itemsFetched": 25,
         "newItems": 0,
         "consecutiveFailures": 0
@@ -1271,9 +1290,9 @@
       "health": {
         "sourceId": "observability-360",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-11T15:13:17.098Z",
-        "lastSuccessAt": "2026-12-11T15:13:17.098Z",
-        "responseTimeMs": 287,
+        "lastAttemptAt": "2026-12-12T09:39:26.894Z",
+        "lastSuccessAt": "2026-12-12T09:39:26.894Z",
+        "responseTimeMs": 406,
         "itemsFetched": 4,
         "newItems": 0,
         "consecutiveFailures": 0
@@ -1289,9 +1308,9 @@
       "health": {
         "sourceId": "openssf-events",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-11T15:13:17.098Z",
-        "lastSuccessAt": "2026-12-11T15:13:17.098Z",
-        "responseTimeMs": 588,
+        "lastAttemptAt": "2026-12-12T09:39:26.894Z",
+        "lastSuccessAt": "2026-12-12T09:39:26.894Z",
+        "responseTimeMs": 590,
         "itemsFetched": 4,
         "newItems": 0,
         "consecutiveFailures": 0
@@ -1307,9 +1326,9 @@
       "health": {
         "sourceId": "techconf-ca",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-11T15:13:17.098Z",
-        "lastSuccessAt": "2026-12-11T15:13:17.098Z",
-        "responseTimeMs": 222,
+        "lastAttemptAt": "2026-12-12T09:39:26.894Z",
+        "lastSuccessAt": "2026-12-12T09:39:26.894Z",
+        "responseTimeMs": 208,
         "itemsFetched": 14,
         "newItems": 0,
         "consecutiveFailures": 0
@@ -1325,9 +1344,9 @@
       "health": {
         "sourceId": "tenable-events",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-11T15:13:17.098Z",
-        "lastSuccessAt": "2026-12-11T15:13:17.098Z",
-        "responseTimeMs": 2978,
+        "lastAttemptAt": "2026-12-12T09:39:26.894Z",
+        "lastSuccessAt": "2026-12-12T09:39:26.894Z",
+        "responseTimeMs": 3093,
         "itemsFetched": 13,
         "newItems": 1,
         "consecutiveFailures": 0
@@ -1343,11 +1362,11 @@
       "health": {
         "sourceId": "tenable-webinars",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-11T15:13:17.098Z",
-        "lastSuccessAt": "2026-12-11T15:13:17.098Z",
-        "responseTimeMs": 1058,
+        "lastAttemptAt": "2026-12-12T09:39:26.894Z",
+        "lastSuccessAt": "2026-12-12T09:39:26.894Z",
+        "responseTimeMs": 1209,
         "itemsFetched": 12,
-        "newItems": 0,
+        "newItems": 1,
         "consecutiveFailures": 0
       }
     }
