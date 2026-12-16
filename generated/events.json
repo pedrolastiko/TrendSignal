@@ -1,25 +1,6 @@
 {
-  "generatedAt": "2026-12-16T08:38:08.830Z",
+  "generatedAt": "2026-12-16T21:07:59.035Z",
   "events": [
-    {
-      "id": "a3d1da4b815e51f30105cda3be239b587bc03884cac2717384ddceb83b3e9513",
-      "title": "MDF Refresher: Getting the Most from Your Tenable Funds",
-      "url": "https://www.tenable.com/webinars/mdf-refresher-getting-the-most-from-your-tenable-funds",
-      "sourceId": "tenable-webinars",
-      "sourceName": "Tenable Webinars",
-      "company": "Tenable",
-      "sourceCategory": "cybersecurity",
-      "startsAt": "2026-12-16T10:00:00.000Z",
-      "allDay": false,
-      "kind": "webinar",
-      "format": "online",
-      "summary": "A live recap of the MDF guidelines and process, with a look at common questions and tips for smooth requests and claims.What we'll cover:",
-      "language": "en",
-      "matchedKeywordIds": [],
-      "relevanceScore": 6,
-      "discoveredAt": "2026-12-04T07:58:34.435Z",
-      "dateStatus": "confirmed"
-    },
     {
       "id": "cc7b89cd2a7ebe10f2c1c0be0b308817a0fe524461c6b023c350ea8789939388",
       "title": "Post Quantum Readiness - Map your cryptography footprint and quantum vulnerable systems",
@@ -163,6 +144,27 @@
       "dateStatus": "confirmed"
     },
     {
+      "id": "a7511a6aaf86b7db7048825e25103e4bd7699998425ec8e40cd195763faefafe",
+      "title": "Superare lo stallo tra sicurezza e IT: come risolvere il collo di bottiglia delle patch",
+      "url": "https://www.tenable.com/webinars/emea-risolvere-collo-di-bottiglia-delle-patch",
+      "sourceId": "tenable-webinars",
+      "sourceName": "Tenable Webinars",
+      "company": "Tenable",
+      "sourceCategory": "cybersecurity",
+      "startsAt": "2027-02-03T11:00:00.000Z",
+      "allDay": false,
+      "kind": "webinar",
+      "format": "online",
+      "summary": "Oggi i cybercriminali sfruttano modelli di IA generativa di ultima generazione per individuare vulnerabilità e sviluppare exploit funzionanti in meno di un'ora. Se la rilevazione delle minacce è diventata velocissima, le procedure manuali di aggiornamento non riescono più a stare al passo. Nella maggior parte delle…",
+      "language": "en",
+      "matchedKeywordIds": [
+        "artificial-intelligence"
+      ],
+      "relevanceScore": 23,
+      "discoveredAt": "2026-12-16T21:07:59.035Z",
+      "dateStatus": "confirmed"
+    },
+    {
       "id": "db7416f05d612f145620a15bb3822dc216d43375c5de6ce78be32d68599f3057",
       "title": "BSides St. Pete",
       "url": "https://bsides.org/event/bsidesstpete-2/",
@@ -196,7 +198,6 @@
       "allDay": true,
       "kind": "event",
       "format": "in-person",
-      "location": "ME",
       "summary": "Tampa, FL, USA – ICS/OT focused event, not affiliated with BSides Tampa",
       "language": "en",
       "matchedKeywordIds": [],
@@ -329,6 +330,27 @@
       "relevanceScore": 5,
       "discoveredAt": "2026-11-08T03:54:57.248Z",
       "dateStatus": "estimated"
+    },
+    {
+      "id": "33bd05426946cc1bfab8a793cab7117f6f31340938968746b609ef81ba6cf2d5",
+      "title": "BSides Monterrey",
+      "url": "https://bsides.org/event/bsides-monterrey/",
+      "sourceId": "bsides-events",
+      "sourceName": "BSides Global Community Events",
+      "company": "BSides Global Community",
+      "sourceCategory": "cybersecurity",
+      "startsAt": "2027-02-27T00:00:00.000Z",
+      "endsAt": "2027-02-28T00:00:00.000Z",
+      "allDay": true,
+      "kind": "event",
+      "format": "in-person",
+      "location": "BSidesMonterrey, Monterrey, Mexico",
+      "summary": "",
+      "language": "en",
+      "matchedKeywordIds": [],
+      "relevanceScore": 5,
+      "discoveredAt": "2026-12-16T21:07:59.035Z",
+      "dateStatus": "confirmed"
     },
     {
       "id": "692331d66bfcf7ac2c3a652e761c98113072494dac1c9281550fdeb0d8487796",
@@ -603,27 +625,6 @@
       "matchedKeywordIds": [],
       "relevanceScore": 5,
       "discoveredAt": "2026-12-12T09:39:26.894Z",
-      "dateStatus": "confirmed"
-    },
-    {
-      "id": "4c91639f79dd7462995870737d886efeea600bf83ea3bcd2388748148a7b5e1c",
-      "title": "BSidesKC",
-      "url": "https://bsides.org/event/bsideskc-5/",
-      "sourceId": "bsides-events",
-      "sourceName": "BSides Global Community Events",
-      "company": "BSides Global Community",
-      "sourceCategory": "cybersecurity",
-      "startsAt": "2027-04-24T00:00:00.000Z",
-      "endsAt": "2027-04-25T00:00:00.000Z",
-      "allDay": true,
-      "kind": "event",
-      "format": "in-person",
-      "location": "BSidesKC, Kansas City, MO, USA",
-      "summary": "",
-      "language": "en",
-      "matchedKeywordIds": [],
-      "relevanceScore": 5,
-      "discoveredAt": "2026-12-13T04:31:48.586Z",
       "dateStatus": "confirmed"
     },
     {
@@ -1242,11 +1243,11 @@
       "health": {
         "sourceId": "bsides-events",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-16T08:38:08.830Z",
-        "lastSuccessAt": "2026-12-16T08:38:08.830Z",
-        "responseTimeMs": 1240,
+        "lastAttemptAt": "2026-12-16T21:07:59.035Z",
+        "lastSuccessAt": "2026-12-16T21:07:59.035Z",
+        "responseTimeMs": 1307,
         "itemsFetched": 30,
-        "newItems": 0,
+        "newItems": 1,
         "consecutiveFailures": 0
       }
     },
@@ -1260,9 +1261,9 @@
       "health": {
         "sourceId": "cncf-events",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-16T08:38:08.830Z",
-        "lastSuccessAt": "2026-12-16T08:38:08.830Z",
-        "responseTimeMs": 3637,
+        "lastAttemptAt": "2026-12-16T21:07:59.035Z",
+        "lastSuccessAt": "2026-12-16T21:07:59.035Z",
+        "responseTimeMs": 3464,
         "itemsFetched": 141,
         "newItems": 0,
         "consecutiveFailures": 0
@@ -1278,9 +1279,9 @@
       "health": {
         "sourceId": "fido-events",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-16T08:38:08.830Z",
-        "lastSuccessAt": "2026-12-16T08:38:08.830Z",
-        "responseTimeMs": 1808,
+        "lastAttemptAt": "2026-12-16T21:07:59.035Z",
+        "lastSuccessAt": "2026-12-16T21:07:59.035Z",
+        "responseTimeMs": 690,
         "itemsFetched": 5,
         "newItems": 0,
         "consecutiveFailures": 0
@@ -1295,8 +1296,8 @@
       "health": {
         "sourceId": "flagship-conferences",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-16T08:38:08.830Z",
-        "lastSuccessAt": "2026-12-16T08:38:08.830Z",
+        "lastAttemptAt": "2026-12-16T21:07:59.035Z",
+        "lastSuccessAt": "2026-12-16T21:07:59.035Z",
         "responseTimeMs": 0,
         "itemsFetched": 7,
         "newItems": 0,
@@ -1313,9 +1314,9 @@
       "health": {
         "sourceId": "nist-events",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-16T08:38:08.830Z",
-        "lastSuccessAt": "2026-12-16T08:38:08.830Z",
-        "responseTimeMs": 122,
+        "lastAttemptAt": "2026-12-16T21:07:59.035Z",
+        "lastSuccessAt": "2026-12-16T21:07:59.035Z",
+        "responseTimeMs": 235,
         "itemsFetched": 24,
         "newItems": 0,
         "consecutiveFailures": 0
@@ -1331,9 +1332,9 @@
       "health": {
         "sourceId": "observability-360",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-16T08:38:08.830Z",
-        "lastSuccessAt": "2026-12-16T08:38:08.830Z",
-        "responseTimeMs": 526,
+        "lastAttemptAt": "2026-12-16T21:07:59.035Z",
+        "lastSuccessAt": "2026-12-16T21:07:59.035Z",
+        "responseTimeMs": 1043,
         "itemsFetched": 4,
         "newItems": 0,
         "consecutiveFailures": 0
@@ -1349,9 +1350,9 @@
       "health": {
         "sourceId": "openssf-events",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-16T08:38:08.830Z",
-        "lastSuccessAt": "2026-12-16T08:38:08.830Z",
-        "responseTimeMs": 196,
+        "lastAttemptAt": "2026-12-16T21:07:59.035Z",
+        "lastSuccessAt": "2026-12-16T21:07:59.035Z",
+        "responseTimeMs": 653,
         "itemsFetched": 4,
         "newItems": 0,
         "consecutiveFailures": 0
@@ -1367,9 +1368,9 @@
       "health": {
         "sourceId": "techconf-ca",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-16T08:38:08.830Z",
-        "lastSuccessAt": "2026-12-16T08:38:08.830Z",
-        "responseTimeMs": 446,
+        "lastAttemptAt": "2026-12-16T21:07:59.035Z",
+        "lastSuccessAt": "2026-12-16T21:07:59.035Z",
+        "responseTimeMs": 206,
         "itemsFetched": 14,
         "newItems": 0,
         "consecutiveFailures": 0
@@ -1385,9 +1386,9 @@
       "health": {
         "sourceId": "tenable-events",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-16T08:38:08.830Z",
-        "lastSuccessAt": "2026-12-16T08:38:08.830Z",
-        "responseTimeMs": 4470,
+        "lastAttemptAt": "2026-12-16T21:07:59.035Z",
+        "lastSuccessAt": "2026-12-16T21:07:59.035Z",
+        "responseTimeMs": 2199,
         "itemsFetched": 13,
         "newItems": 1,
         "consecutiveFailures": 0
@@ -1403,9 +1404,9 @@
       "health": {
         "sourceId": "tenable-webinars",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-16T08:38:08.830Z",
-        "lastSuccessAt": "2026-12-16T08:38:08.830Z",
-        "responseTimeMs": 2011,
+        "lastAttemptAt": "2026-12-16T21:07:59.035Z",
+        "lastSuccessAt": "2026-12-16T21:07:59.035Z",
+        "responseTimeMs": 2500,
         "itemsFetched": 12,
         "newItems": 1,
         "consecutiveFailures": 0
