@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T13:59:30.153Z",
+  "generatedAt": "2026-12-16T08:38:08.830Z",
   "events": [
     {
       "id": "a3d1da4b815e51f30105cda3be239b587bc03884cac2717384ddceb83b3e9513",
@@ -246,6 +246,25 @@
       ],
       "relevanceScore": 24,
       "discoveredAt": "2026-11-07T20:16:38.914Z",
+      "dateStatus": "confirmed"
+    },
+    {
+      "id": "49d899f15c90d6813b08ad0a9b01ff8f62fa488b32c778aa4e6ba01c708492ba",
+      "title": "脆弱性リストの消化から「攻撃経路の遮断」へ〜Tenable Adversary View が変える脆弱性管理",
+      "url": "https://www.tenable.com/webinars/apac-how-tenable-adversary-view-transforms-vulnerability-management",
+      "sourceId": "tenable-webinars",
+      "sourceName": "Tenable Webinars",
+      "company": "Tenable",
+      "sourceCategory": "cybersecurity",
+      "startsAt": "2027-02-10T07:00:00.000Z",
+      "allDay": false,
+      "kind": "webinar",
+      "format": "online",
+      "summary": "大量のCVEや設定ミスをCVSSスコア順に人手でトリアージし続ける従来の脆弱性管理は、すでに限界を迎えています。実際のサイバー攻撃では、単一の重大な脆弱性だけでなく、一見すると優先度の低い複数の弱点（設定ミスや過剰な権限など）を組み合わせる「脆弱性チェーン（Vulnerability Chaining）」によって、防御の隙間を縫い重要資産へと侵入が行われます。Tenableは2026年後半、高度なサイバー推論能力を持つフロンティアAI（Claude Mythos 5）をプラットフォームに統合し、攻撃者がどのように複数の弱点を連鎖させて侵入経路を組み立てるかをシミュレートする「Tenable Adversary…",
+      "language": "en",
+      "matchedKeywordIds": [],
+      "relevanceScore": 6,
+      "discoveredAt": "2026-12-16T08:38:08.830Z",
       "dateStatus": "confirmed"
     },
     {
@@ -1223,9 +1242,9 @@
       "health": {
         "sourceId": "bsides-events",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-15T13:59:30.153Z",
-        "lastSuccessAt": "2026-12-15T13:59:30.153Z",
-        "responseTimeMs": 1292,
+        "lastAttemptAt": "2026-12-16T08:38:08.830Z",
+        "lastSuccessAt": "2026-12-16T08:38:08.830Z",
+        "responseTimeMs": 1240,
         "itemsFetched": 30,
         "newItems": 0,
         "consecutiveFailures": 0
@@ -1241,9 +1260,9 @@
       "health": {
         "sourceId": "cncf-events",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-15T13:59:30.153Z",
-        "lastSuccessAt": "2026-12-15T13:59:30.153Z",
-        "responseTimeMs": 3598,
+        "lastAttemptAt": "2026-12-16T08:38:08.830Z",
+        "lastSuccessAt": "2026-12-16T08:38:08.830Z",
+        "responseTimeMs": 3637,
         "itemsFetched": 141,
         "newItems": 0,
         "consecutiveFailures": 0
@@ -1259,9 +1278,9 @@
       "health": {
         "sourceId": "fido-events",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-15T13:59:30.153Z",
-        "lastSuccessAt": "2026-12-15T13:59:30.153Z",
-        "responseTimeMs": 647,
+        "lastAttemptAt": "2026-12-16T08:38:08.830Z",
+        "lastSuccessAt": "2026-12-16T08:38:08.830Z",
+        "responseTimeMs": 1808,
         "itemsFetched": 5,
         "newItems": 0,
         "consecutiveFailures": 0
@@ -1276,8 +1295,8 @@
       "health": {
         "sourceId": "flagship-conferences",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-15T13:59:30.153Z",
-        "lastSuccessAt": "2026-12-15T13:59:30.153Z",
+        "lastAttemptAt": "2026-12-16T08:38:08.830Z",
+        "lastSuccessAt": "2026-12-16T08:38:08.830Z",
         "responseTimeMs": 0,
         "itemsFetched": 7,
         "newItems": 0,
@@ -1294,10 +1313,10 @@
       "health": {
         "sourceId": "nist-events",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-15T13:59:30.153Z",
-        "lastSuccessAt": "2026-12-15T13:59:30.153Z",
-        "responseTimeMs": 77,
-        "itemsFetched": 25,
+        "lastAttemptAt": "2026-12-16T08:38:08.830Z",
+        "lastSuccessAt": "2026-12-16T08:38:08.830Z",
+        "responseTimeMs": 122,
+        "itemsFetched": 24,
         "newItems": 0,
         "consecutiveFailures": 0
       }
@@ -1312,9 +1331,9 @@
       "health": {
         "sourceId": "observability-360",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-15T13:59:30.153Z",
-        "lastSuccessAt": "2026-12-15T13:59:30.153Z",
-        "responseTimeMs": 610,
+        "lastAttemptAt": "2026-12-16T08:38:08.830Z",
+        "lastSuccessAt": "2026-12-16T08:38:08.830Z",
+        "responseTimeMs": 526,
         "itemsFetched": 4,
         "newItems": 0,
         "consecutiveFailures": 0
@@ -1330,9 +1349,9 @@
       "health": {
         "sourceId": "openssf-events",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-15T13:59:30.153Z",
-        "lastSuccessAt": "2026-12-15T13:59:30.153Z",
-        "responseTimeMs": 404,
+        "lastAttemptAt": "2026-12-16T08:38:08.830Z",
+        "lastSuccessAt": "2026-12-16T08:38:08.830Z",
+        "responseTimeMs": 196,
         "itemsFetched": 4,
         "newItems": 0,
         "consecutiveFailures": 0
@@ -1348,9 +1367,9 @@
       "health": {
         "sourceId": "techconf-ca",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-15T13:59:30.153Z",
-        "lastSuccessAt": "2026-12-15T13:59:30.153Z",
-        "responseTimeMs": 129,
+        "lastAttemptAt": "2026-12-16T08:38:08.830Z",
+        "lastSuccessAt": "2026-12-16T08:38:08.830Z",
+        "responseTimeMs": 446,
         "itemsFetched": 14,
         "newItems": 0,
         "consecutiveFailures": 0
@@ -1366,9 +1385,9 @@
       "health": {
         "sourceId": "tenable-events",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-15T13:59:30.153Z",
-        "lastSuccessAt": "2026-12-15T13:59:30.153Z",
-        "responseTimeMs": 4128,
+        "lastAttemptAt": "2026-12-16T08:38:08.830Z",
+        "lastSuccessAt": "2026-12-16T08:38:08.830Z",
+        "responseTimeMs": 4470,
         "itemsFetched": 13,
         "newItems": 1,
         "consecutiveFailures": 0
@@ -1384,11 +1403,11 @@
       "health": {
         "sourceId": "tenable-webinars",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-15T13:59:30.153Z",
-        "lastSuccessAt": "2026-12-15T13:59:30.153Z",
-        "responseTimeMs": 1775,
+        "lastAttemptAt": "2026-12-16T08:38:08.830Z",
+        "lastSuccessAt": "2026-12-16T08:38:08.830Z",
+        "responseTimeMs": 2011,
         "itemsFetched": 12,
-        "newItems": 0,
+        "newItems": 1,
         "consecutiveFailures": 0
       }
     }
