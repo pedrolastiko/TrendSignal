@@ -292,7 +292,7 @@
     "tagMatchedIds": [
       "artificial-intelligence"
     ],
-    "relevanceScore": 16
+    "relevanceScore": 13
   },
   {
     "id": "02681837f8b1459b9bc34061826f04aa5ffc42a8f1cfaf19621bae62f79e7be1",
@@ -619,7 +619,7 @@
       "artificial-intelligence"
     ],
     "tagMatchedIds": [],
-    "relevanceScore": 44
+    "relevanceScore": 41
   },
   {
     "id": "0401be39ef302d4a61bdf4772fb18a60535a8932e4b4d53f9ec00411b3109289",
@@ -2325,7 +2325,7 @@
     "tags": [],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
-    "relevanceScore": 13
+    "relevanceScore": 10
   },
   {
     "id": "0ea3691b654364fa4ab2903d2c30a322c8896177f28969d9853d34a706d379f6",
@@ -2871,7 +2871,7 @@
     "tags": [],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
-    "relevanceScore": 13
+    "relevanceScore": 10
   },
   {
     "id": "12b14d4afe3da03accd005bd663570c71f08c6413187c185d57eb326f6bb656d",
@@ -3081,7 +3081,7 @@
     "sourceCategory": "technology",
     "publishedAt": "2026-12-18T16:30:00.000Z",
     "discoveredAt": "2026-12-18T22:03:25.022Z",
-    "summary": "Google Cloud and the Seattle-based Ai2 (Allen Institute for AI) co-designed and trained the next version of Olmo from scratch on Cloud TPUs. Starting before step zero, we ran architecture co-design, custom kernels, 14-trillion-token pretraining with Cloud Pathways, long-context and multimodal mid-training, and…",
+    "summary": "Google Cloud and the Seattle-based Ai2 (Allen Institute for AI) co-designed and trained the next version of Olmo from scratch on Cloud TPUs. Ai2 owned the architecture, Dolma data, training recipe, and evaluations. Google Cloud provided TPU v4 capacity and tuned JAX, MaxText, custom Pallas kernels, Cloud Pathways,…",
     "imageUrl": "https://storage.googleapis.com/gweb-cloudblog-publish/images/1_L19WMva.max-1000x1000.png",
     "language": "en",
     "tags": [
@@ -3732,6 +3732,34 @@
     "relevanceScore": 12
   },
   {
+    "id": "167c705623fc5bd040ab6ef0d1fe32c7673be732895747609521405a4bbb2496",
+    "title": "Cybersecurity leaders are not alright",
+    "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
+    "canonicalUrl": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright",
+    "sourceId": "techcrunch",
+    "sourceName": "TechCrunch",
+    "company": "TechCrunch",
+    "sourceCategory": "media",
+    "publishedAt": "2026-12-19T02:45:00.000Z",
+    "discoveredAt": "2026-12-19T05:18:19.304Z",
+    "summary": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
+    "language": "en",
+    "tags": [
+      "Security",
+      "cybersecurity",
+      "data breaches",
+      "national security"
+    ],
+    "matchedKeywordIds": [
+      "artificial-intelligence",
+      "cybersecurity"
+    ],
+    "tagMatchedIds": [
+      "cybersecurity"
+    ],
+    "relevanceScore": 48
+  },
+  {
     "id": "167cc122864d48b1c744ab35a65e8e3c7879add63ac6feb4ffbd9950ca3c9e62",
     "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
     "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
@@ -4018,7 +4046,7 @@
       "artificial-intelligence"
     ],
     "tagMatchedIds": [],
-    "relevanceScore": 32
+    "relevanceScore": 29
   },
   {
     "id": "17f367c67b05c1c39c68030dc91ca8d09a090ca08dd393c82e5d43537de3aacd",
@@ -5076,7 +5104,7 @@
     ],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
-    "relevanceScore": 15
+    "relevanceScore": 12
   },
   {
     "id": "1d273ae1bd01845088aa1e7e1459595c4d5b3c70d0f73962b01f2c987488fe28",
@@ -5973,7 +6001,7 @@
     "tags": [],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
-    "relevanceScore": 14
+    "relevanceScore": 11
   },
   {
     "id": "227cc7531f91ba329ec0cb52b84216692c125f8d9f3c099323749a13f77a1b01",
@@ -6309,7 +6337,7 @@
       "artificial-intelligence"
     ],
     "tagMatchedIds": [],
-    "relevanceScore": 40
+    "relevanceScore": 37
   },
   {
     "id": "24de8b658c512d0584d9f26ed167910347d16eab3bace350ae767c199e3eb878",
@@ -6864,7 +6892,7 @@
     "tags": [],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
-    "relevanceScore": 16
+    "relevanceScore": 13
   },
   {
     "id": "28c7ca9edba1ef55ac8ea7486c262b8987c9f66fa7dd0fbdd583c1f0ca97c387",
@@ -7335,7 +7363,7 @@
     "tagMatchedIds": [
       "artificial-intelligence"
     ],
-    "relevanceScore": 48
+    "relevanceScore": 45
   },
   {
     "id": "2a708e0db308f5be9421818809fbea3502639a7b0c730a85fb2b65335ee228c1",
@@ -8198,6 +8226,24 @@
     "relevanceScore": 11
   },
   {
+    "id": "30bc467cf00aa22895aa281c0ff961cff00c559abb4cd26957464d22fe0b9183",
+    "title": "From better models to faster inference with Etched",
+    "url": "https://openai.com/index/faster-inference-with-etched",
+    "canonicalUrl": "https://openai.com/index/faster-inference-with-etched",
+    "sourceId": "openai-news",
+    "sourceName": "OpenAI News",
+    "company": "OpenAI",
+    "sourceCategory": "artificial-intelligence",
+    "publishedAt": "2026-12-18T00:00:00.000Z",
+    "discoveredAt": "2026-12-19T05:18:19.304Z",
+    "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+    "language": "en",
+    "tags": [],
+    "matchedKeywordIds": [],
+    "tagMatchedIds": [],
+    "relevanceScore": 15
+  },
+  {
     "id": "30cbf4d3ed69ee7d097abd9157b6d8b1101b062bde0ad9ec22e3913cb5ccdb58",
     "title": "LG 조사로 인해 한국의 산업 사이버 방어 체계가 면밀히 검토되고 있다",
     "url": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses-korean",
@@ -8214,7 +8260,7 @@
     "tags": [],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
-    "relevanceScore": 16
+    "relevanceScore": 13
   },
   {
     "id": "30f88ba2883c0dd409bdedc08202467a8da0808b480854cf61f78915c080e06f",
@@ -11409,7 +11455,7 @@
     "tagMatchedIds": [
       "artificial-intelligence"
     ],
-    "relevanceScore": 13
+    "relevanceScore": 10
   },
   {
     "id": "422d5eee7de2ad277f22fc1809a227bbbc7f4d1195ee5bdc9b18f0e88071829d",
@@ -13328,7 +13374,7 @@
       "ransomware"
     ],
     "tagMatchedIds": [],
-    "relevanceScore": 41
+    "relevanceScore": 38
   },
   {
     "id": "4c187f11e1840e0592c79b5f0e30ac57259bd8803e7ad27b8b753b7085669abb",
@@ -13830,6 +13876,32 @@
     ],
     "tagMatchedIds": [],
     "relevanceScore": 27
+  },
+  {
+    "id": "4f5141162926b6560ce464897bab88b2e6d86f1e935376d0261f91a265605e50",
+    "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+    "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+    "canonicalUrl": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension",
+    "sourceId": "techcrunch",
+    "sourceName": "TechCrunch",
+    "company": "TechCrunch",
+    "sourceCategory": "media",
+    "publishedAt": "2026-12-18T22:19:44.000Z",
+    "discoveredAt": "2026-12-19T05:18:19.304Z",
+    "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+    "language": "en",
+    "tags": [
+      "AI",
+      "Electronic Frontier Foundation",
+      "Google"
+    ],
+    "matchedKeywordIds": [
+      "artificial-intelligence"
+    ],
+    "tagMatchedIds": [
+      "artificial-intelligence"
+    ],
+    "relevanceScore": 48
   },
   {
     "id": "4f74d0be62886077cb1d859622bdec2c22b9832b418ad52b8cde67587f0e9e4c",
@@ -15487,6 +15559,27 @@
     "relevanceScore": 11
   },
   {
+    "id": "5847de9b28c5f81e4781190b7eaf7458ed9021322a43001c255c9cda3c5cfc1a",
+    "title": "What Colossal didn’t say about its dire wolves",
+    "url": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/",
+    "canonicalUrl": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves",
+    "sourceId": "techcrunch",
+    "sourceName": "TechCrunch",
+    "company": "TechCrunch",
+    "sourceCategory": "media",
+    "publishedAt": "2026-12-19T01:10:18.000Z",
+    "discoveredAt": "2026-12-19T05:18:19.304Z",
+    "summary": "The dire wolf story is coming apart.",
+    "language": "en",
+    "tags": [
+      "Biotech & Health",
+      "Colossal Biosciences"
+    ],
+    "matchedKeywordIds": [],
+    "tagMatchedIds": [],
+    "relevanceScore": 16
+  },
+  {
     "id": "58819ba6129de7e8c96da53c9d5e8173c9780b63c4bb20fd4edeb83d290ffa35",
     "title": "NemesIIS worm comes alive, hunts and infects unpatched Microsoft IIS servers",
     "url": "https://www.theregister.com/security/2026/12/15/nemesiis-worm-comes-alive-hunts-and-infects-unpatched-microsoft-iis-servers/5316807",
@@ -15547,7 +15640,7 @@
     "tags": [],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
-    "relevanceScore": 13
+    "relevanceScore": 10
   },
   {
     "id": "58d7fa41be5817fe35c341992cfa9a9285d3a2775f4f498522a845da9b822530",
@@ -16048,7 +16141,7 @@
       "post-quantum-cryptography"
     ],
     "tagMatchedIds": [],
-    "relevanceScore": 46
+    "relevanceScore": 43
   },
   {
     "id": "5b22ccd64b12dc8ba3028b10ff7c0d0abc079811260791aa7aff637c9ee9054a",
@@ -16251,6 +16344,26 @@
       "cybersecurity"
     ],
     "relevanceScore": 43
+  },
+  {
+    "id": "5bd559d3620895a8d14f1b8d6d49da251f77dd161633872d0d346daa4bad5349",
+    "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+    "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+    "canonicalUrl": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+    "sourceId": "openai-news",
+    "sourceName": "OpenAI News",
+    "company": "OpenAI",
+    "sourceCategory": "artificial-intelligence",
+    "publishedAt": "2026-12-18T00:00:00.000Z",
+    "discoveredAt": "2026-12-19T05:18:19.304Z",
+    "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+    "language": "en",
+    "tags": [],
+    "matchedKeywordIds": [
+      "artificial-intelligence"
+    ],
+    "tagMatchedIds": [],
+    "relevanceScore": 32
   },
   {
     "id": "5bdd1fed8e65a3fae1f89ee98c410a939997f9f6212359492853a421a57bee89",
@@ -16565,7 +16678,7 @@
     "tagMatchedIds": [
       "artificial-intelligence"
     ],
-    "relevanceScore": 16
+    "relevanceScore": 13
   },
   {
     "id": "5dff13fe48ca80d50a63346672ace1de35c9c8e1572c09b4e7783a315bb41fd0",
@@ -17056,7 +17169,7 @@
       "cybersecurity"
     ],
     "tagMatchedIds": [],
-    "relevanceScore": 69
+    "relevanceScore": 66
   },
   {
     "id": "5fabc9d897fc7da3acce8ad3d19b0c73d26fa6804b3f01915ee3eb92a489fa23",
@@ -17599,7 +17712,7 @@
     "tags": [],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
-    "relevanceScore": 15
+    "relevanceScore": 12
   },
   {
     "id": "622589079e57581648f99031c78ec3c05843f737544c448814dbbdd5217aba61",
@@ -18619,7 +18732,7 @@
     "tags": [],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
-    "relevanceScore": 12
+    "relevanceScore": 9
   },
   {
     "id": "66e3763e1e9c90cbfe92cb4b8376656cfaec664cd39a675e26ec276ac3be5a35",
@@ -19061,7 +19174,7 @@
     "tags": [],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
-    "relevanceScore": 17
+    "relevanceScore": 14
   },
   {
     "id": "698cf4be909cc6dc39f2f10efe0ba2f86154f8ec1433dd6901d4d3ad40ac3f8d",
@@ -19431,7 +19544,7 @@
   },
   {
     "id": "6b8acd2a1d0146d5aea6219f8ad84b376a287cc7822b49280d85957f50ae8048",
-    "title": "Why people aren’t always onboard with longevity research",
+    "title": "Why people aren’t always on board with longevity research",
     "url": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
     "canonicalUrl": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research",
     "sourceId": "mit-technology-review",
@@ -20338,7 +20451,7 @@
     ],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
-    "relevanceScore": 15
+    "relevanceScore": 12
   },
   {
     "id": "705b4dfdfd482f6844364a2909c77a6de8632cb54b66abcb97cf04b74a329a7c",
@@ -20527,7 +20640,7 @@
     "tagMatchedIds": [
       "artificial-intelligence"
     ],
-    "relevanceScore": 16
+    "relevanceScore": 13
   },
   {
     "id": "711fed9e260115567f2f887f907db7c32545487e4693b75082223f969ae438a9",
@@ -20724,7 +20837,7 @@
     "tagMatchedIds": [
       "artificial-intelligence"
     ],
-    "relevanceScore": 16
+    "relevanceScore": 13
   },
   {
     "id": "725df4eb37f79e50da3b8141f9b02d06170fd39dd6c139096aed97897e8e4467",
@@ -21289,7 +21402,7 @@
     "tagMatchedIds": [
       "artificial-intelligence"
     ],
-    "relevanceScore": 47
+    "relevanceScore": 44
   },
   {
     "id": "7519d97cf0b344f0e3f68549521740ed2890cc7785ab085e1b756538bc667439",
@@ -23320,7 +23433,7 @@
     "tagMatchedIds": [
       "artificial-intelligence"
     ],
-    "relevanceScore": 39
+    "relevanceScore": 36
   },
   {
     "id": "7fb3d9e122975ff7804f9dc0786f054a186d7122ac3b5063c3b13a264f8d9432",
@@ -23515,7 +23628,7 @@
     ],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
-    "relevanceScore": 16
+    "relevanceScore": 13
   },
   {
     "id": "81106dcab0f23cdb789492601f8fa72416ce57dfa3863483786983239beaf1dd",
@@ -23572,7 +23685,7 @@
     ],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
-    "relevanceScore": 15
+    "relevanceScore": 12
   },
   {
     "id": "823240663777f88d99cecfa805591c2ad97f4c584e83993c6698491f65220d6d",
@@ -24551,7 +24664,7 @@
     ],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
-    "relevanceScore": 16
+    "relevanceScore": 13
   },
   {
     "id": "87aa74e5fc5bdbd07c162a19a452511aba5f95ca36b9c4a583059c7df7bd8cb6",
@@ -24882,7 +24995,7 @@
     "tags": [],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
-    "relevanceScore": 16
+    "relevanceScore": 13
   },
   {
     "id": "8934f940f1473a425b1a07fa5060342bd98c3943d98ce4f71e2d88bf5b510282",
@@ -25167,7 +25280,7 @@
     "tags": [],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
-    "relevanceScore": 15
+    "relevanceScore": 12
   },
   {
     "id": "8a8043d404a3cf5d188d36e604e748a8f0a49007b0dbc283b578775e65c7709f",
@@ -28290,7 +28403,7 @@
     "tagMatchedIds": [
       "artificial-intelligence"
     ],
-    "relevanceScore": 34
+    "relevanceScore": 31
   },
   {
     "id": "9ceb0ac837bc6bb3d43838fcb98a839c3a91c60e77674ecf2add2a03443d2e6e",
@@ -28629,7 +28742,7 @@
       "artificial-intelligence"
     ],
     "tagMatchedIds": [],
-    "relevanceScore": 47
+    "relevanceScore": 44
   },
   {
     "id": "9f5409430b8e4d3395ff608e2110151d6e689e34b02cfe82195aa81485f84f1e",
@@ -28687,7 +28800,7 @@
     "tags": [],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
-    "relevanceScore": 16
+    "relevanceScore": 13
   },
   {
     "id": "9f9e4109d13affd692593fd8b8a5c4e94662ef3f8de0a261d17e628f1105c535",
@@ -29828,7 +29941,7 @@
     "tags": [],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
-    "relevanceScore": 12
+    "relevanceScore": 9
   },
   {
     "id": "a7217cf8e0bda1d4e8e52657dc4f5176ad224714ac4f464c56ee4a10855996db",
@@ -30294,7 +30407,7 @@
     "tags": [],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
-    "relevanceScore": 15
+    "relevanceScore": 12
   },
   {
     "id": "a9033e069333686e941f7d22e70b6a8ef0ffc66fc01d3883073f28a192bc140b",
@@ -31388,7 +31501,7 @@
     "tagMatchedIds": [
       "cybersecurity"
     ],
-    "relevanceScore": 37
+    "relevanceScore": 34
   },
   {
     "id": "af66304ec1c2aeebeeeae9ac858ba70c7196c99820f83860e7f84b6f1d4366c1",
@@ -33266,7 +33379,7 @@
       "artificial-intelligence"
     ],
     "tagMatchedIds": [],
-    "relevanceScore": 32
+    "relevanceScore": 29
   },
   {
     "id": "ba2f1e18098711e817079ad36c2e07b50a865bf5f0230d776dcbfbd459684571",
@@ -33680,6 +33793,27 @@
     "relevanceScore": 11
   },
   {
+    "id": "bddf97344797569be7bcafe77f14aa7feeb4b0585266785bd9ec3be4ef9ac3ee",
+    "title": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
+    "url": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/",
+    "canonicalUrl": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates",
+    "sourceId": "techcrunch",
+    "sourceName": "TechCrunch",
+    "company": "TechCrunch",
+    "sourceCategory": "media",
+    "publishedAt": "2026-12-18T22:30:13.000Z",
+    "discoveredAt": "2026-12-19T05:18:19.304Z",
+    "summary": "In venture, one great fund rarely guarantees the next, and breaking up with a manager is a lot harder than it sounds.",
+    "language": "en",
+    "tags": [
+      "Venture",
+      "Sequoia Capital"
+    ],
+    "matchedKeywordIds": [],
+    "tagMatchedIds": [],
+    "relevanceScore": 16
+  },
+  {
     "id": "be0257c5900033eaa958892be28f26b890f9cd858d3e1f20d1dc7946b5962383",
     "title": "Pirated book search index Anna's Archive sunk after 'enforcement action'",
     "url": "https://www.theregister.com/offbeat/2026/12/17/pirated-book-search-index-annas-archive-sunk-after-enforcement-action/5317504",
@@ -34038,7 +34172,7 @@
     "tags": [],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
-    "relevanceScore": 17
+    "relevanceScore": 14
   },
   {
     "id": "bfb90c4e807ad617f3d6e3991395acbda02fa10fdd333af9306f1b2a20e9fd4f",
@@ -34748,7 +34882,7 @@
       "post-quantum-cryptography"
     ],
     "tagMatchedIds": [],
-    "relevanceScore": 33
+    "relevanceScore": 30
   },
   {
     "id": "c3b7aac3aa796e209be193ac843c7a4b5165a26c58cdae3786738f0c8b629a45",
@@ -36453,6 +36587,26 @@
     "relevanceScore": 48
   },
   {
+    "id": "cafa28babd98a68fd2cb6f83841fc1d7e16563efa689b10a0551cb830f073b84",
+    "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+    "url": "https://openai.com/business/customer-stories/qodo",
+    "canonicalUrl": "https://openai.com/business/customer-stories/qodo",
+    "sourceId": "openai-news",
+    "sourceName": "OpenAI News",
+    "company": "OpenAI",
+    "sourceCategory": "artificial-intelligence",
+    "publishedAt": "2026-12-18T00:00:00.000Z",
+    "discoveredAt": "2026-12-19T05:18:19.304Z",
+    "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+    "language": "en",
+    "tags": [
+      "Startup"
+    ],
+    "matchedKeywordIds": [],
+    "tagMatchedIds": [],
+    "relevanceScore": 15
+  },
+  {
     "id": "cb0be675e5d0824c4dfacb6cc1b331832997426b1fb403ca5084a2844eeb7e38",
     "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
     "url": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
@@ -36750,7 +36904,7 @@
     ],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
-    "relevanceScore": 16
+    "relevanceScore": 13
   },
   {
     "id": "ccff98609472e203e704777121052ae2b4f0805c64eedae6a6d2b2ef03c52957",
@@ -36831,7 +36985,7 @@
     "tagMatchedIds": [
       "threat-intelligence"
     ],
-    "relevanceScore": 32
+    "relevanceScore": 29
   },
   {
     "id": "cd2e87280e9aafc4c82940b2f14d474991c539daefa60f70f3af9d152bc273f2",
@@ -36938,6 +37092,25 @@
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
     "relevanceScore": 13
+  },
+  {
+    "id": "cdb51c6a021e0f48bc6f96af7eb216122a5dfe4fba7a66864424ec665d21d183",
+    "title": "Episode 130: Canada’s transfer pricing compliance countdown",
+    "url": "https://www.pwc.com/gx/en/services/tax/transfer-pricing/podcasts/canadas-transfer-pricing-reforms-and-compliance.html",
+    "canonicalUrl": "https://www.pwc.com/gx/en/services/tax/transfer-pricing/podcasts/canadas-transfer-pricing-reforms-and-compliance.html",
+    "sourceId": "pwc-insights",
+    "sourceName": "PwC Insights",
+    "company": "PwC",
+    "sourceCategory": "consulting",
+    "publishedAt": "2026-12-18T03:34:00.000Z",
+    "discoveredAt": "2026-12-19T05:18:19.304Z",
+    "summary": "Canada’s transfer pricing reforms bring greater focus on commercial practices, new documentation requirements, and audit and compliance implications.",
+    "imageUrl": "https://www.pwc.com/gx/en/transfer-pricing/assets/tp-talks-ep-130.jpg",
+    "language": "en",
+    "tags": [],
+    "matchedKeywordIds": [],
+    "tagMatchedIds": [],
+    "relevanceScore": 12
   },
   {
     "id": "cdb6e37951893a89951a8579cf4392999d4ac267d1756b41fa1fb79f2630a605",
@@ -37128,7 +37301,7 @@
       "artificial-intelligence"
     ],
     "tagMatchedIds": [],
-    "relevanceScore": 44
+    "relevanceScore": 41
   },
   {
     "id": "ceddae29be074b6675be6dcc6ee0aa0a58884ab3e8d63ea682e9b0bb6fd54240",
@@ -37571,7 +37744,7 @@
     "tagMatchedIds": [
       "cybersecurity"
     ],
-    "relevanceScore": 37
+    "relevanceScore": 34
   },
   {
     "id": "d0c18a1b7896d205d1250a18d4e9b929362bc92d016114c8a1dd0f24a68b6817",
@@ -37870,7 +38043,7 @@
     "tagMatchedIds": [
       "artificial-intelligence"
     ],
-    "relevanceScore": 30
+    "relevanceScore": 27
   },
   {
     "id": "d27922c61bc38013694b38877a92f0154d3e51b5b2ff5765fa2160924198a249",
@@ -39054,7 +39227,7 @@
     ],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
-    "relevanceScore": 18
+    "relevanceScore": 15
   },
   {
     "id": "d8a54963b8d38506ef09eee842dfcba6ac5cf6df39f5addd4194400bb40abefa",
@@ -42078,6 +42251,37 @@
     "relevanceScore": 30
   },
   {
+    "id": "ea2adad4b04c46929953a001e8b9666e15b958c64b311caae36fd045028488bb",
+    "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+    "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+    "canonicalUrl": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse",
+    "sourceId": "techcrunch",
+    "sourceName": "TechCrunch",
+    "company": "TechCrunch",
+    "sourceCategory": "media",
+    "publishedAt": "2026-12-18T23:43:27.000Z",
+    "discoveredAt": "2026-12-19T05:18:19.304Z",
+    "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+    "language": "en",
+    "tags": [
+      "AI",
+      "Security",
+      "TC",
+      "Venture",
+      "a16z"
+    ],
+    "matchedKeywordIds": [
+      "ai-security",
+      "artificial-intelligence",
+      "cybersecurity"
+    ],
+    "tagMatchedIds": [
+      "artificial-intelligence",
+      "cybersecurity"
+    ],
+    "relevanceScore": 73
+  },
+  {
     "id": "ea2d07e4b62db59faaf2daaeef8d97db8009b3002b11e04f5d4a6b8894335892",
     "title": "How Agents Will Work with Salesforce, and What It Will Cost",
     "url": "https://www.salesforce.com/news/stories/agents-pricing-packaging-update/",
@@ -43184,7 +43388,7 @@
     "tagMatchedIds": [
       "artificial-intelligence"
     ],
-    "relevanceScore": 30
+    "relevanceScore": 27
   },
   {
     "id": "f0a3a819ef2f3ffe11521c77db8839d3144a4ee0d1ca12109d001c4a871aad14",
@@ -45258,6 +45462,29 @@
     ],
     "tagMatchedIds": [],
     "relevanceScore": 25
+  },
+  {
+    "id": "fcd8bf9322510167f8672c9752f9b72c505fdc9d15bad6921994ffc12a99289a",
+    "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+    "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+    "canonicalUrl": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients",
+    "sourceId": "bleepingcomputer",
+    "sourceName": "BleepingComputer",
+    "company": "BleepingComputer",
+    "sourceCategory": "media",
+    "publishedAt": "2026-12-18T22:41:27.000Z",
+    "discoveredAt": "2026-12-19T05:18:19.304Z",
+    "summary": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
+    "language": "en",
+    "tags": [
+      "Security",
+      "Healthcare"
+    ],
+    "matchedKeywordIds": [],
+    "tagMatchedIds": [
+      "cybersecurity"
+    ],
+    "relevanceScore": 16
   },
   {
     "id": "fd08749e762e044dc3090c604990397e0b86450f9335edfb985cccbcce1adf25",

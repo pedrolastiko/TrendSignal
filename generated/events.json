@@ -1,27 +1,6 @@
 {
-  "generatedAt": "2026-12-18T22:03:25.022Z",
+  "generatedAt": "2026-12-19T05:18:19.304Z",
   "events": [
-    {
-      "id": "7230bd29aab59ec6a0c60a34129c197de050e2aa4e599ac18d6a431dab078c4d",
-      "title": "BSidesRDU",
-      "url": "https://bsides.org/event/bsidesrdu-2/",
-      "sourceId": "bsides-events",
-      "sourceName": "BSides Global Community Events",
-      "company": "BSides Global Community",
-      "sourceCategory": "cybersecurity",
-      "startsAt": "2026-12-18T00:00:00.000Z",
-      "endsAt": "2026-12-19T00:00:00.000Z",
-      "allDay": true,
-      "kind": "event",
-      "format": "in-person",
-      "location": "BSidesRDU, Raleigh/Durham, NC, USA",
-      "summary": "Unconfirmed",
-      "language": "en",
-      "matchedKeywordIds": [],
-      "relevanceScore": 5,
-      "discoveredAt": "2026-11-08T03:54:57.248Z",
-      "dateStatus": "confirmed"
-    },
     {
       "id": "bb605796a0d3c52cc75104fdb8256fbe52e06227dfc698d8e48f9cd6114c07f9",
       "title": "Live Deminar: Tenable Vulnerability Management",
@@ -604,6 +583,27 @@
       "matchedKeywordIds": [],
       "relevanceScore": 5,
       "discoveredAt": "2026-12-12T09:39:26.894Z",
+      "dateStatus": "confirmed"
+    },
+    {
+      "id": "4c91639f79dd7462995870737d886efeea600bf83ea3bcd2388748148a7b5e1c",
+      "title": "BSidesKC",
+      "url": "https://bsides.org/event/bsideskc-5/",
+      "sourceId": "bsides-events",
+      "sourceName": "BSides Global Community Events",
+      "company": "BSides Global Community",
+      "sourceCategory": "cybersecurity",
+      "startsAt": "2027-04-24T00:00:00.000Z",
+      "endsAt": "2027-04-25T00:00:00.000Z",
+      "allDay": true,
+      "kind": "event",
+      "format": "in-person",
+      "location": "BSidesKC, Kansas City, MO, USA",
+      "summary": "",
+      "language": "en",
+      "matchedKeywordIds": [],
+      "relevanceScore": 5,
+      "discoveredAt": "2026-12-19T05:18:19.304Z",
       "dateStatus": "confirmed"
     },
     {
@@ -1222,11 +1222,11 @@
       "health": {
         "sourceId": "bsides-events",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-18T22:03:25.022Z",
-        "lastSuccessAt": "2026-12-18T22:03:25.022Z",
-        "responseTimeMs": 1119,
+        "lastAttemptAt": "2026-12-19T05:18:19.304Z",
+        "lastSuccessAt": "2026-12-19T05:18:19.304Z",
+        "responseTimeMs": 1062,
         "itemsFetched": 30,
-        "newItems": 0,
+        "newItems": 1,
         "consecutiveFailures": 0
       }
     },
@@ -1240,9 +1240,9 @@
       "health": {
         "sourceId": "cncf-events",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-18T22:03:25.022Z",
-        "lastSuccessAt": "2026-12-18T22:03:25.022Z",
-        "responseTimeMs": 3181,
+        "lastAttemptAt": "2026-12-19T05:18:19.304Z",
+        "lastSuccessAt": "2026-12-19T05:18:19.304Z",
+        "responseTimeMs": 3475,
         "itemsFetched": 141,
         "newItems": 0,
         "consecutiveFailures": 0
@@ -1258,9 +1258,9 @@
       "health": {
         "sourceId": "fido-events",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-18T22:03:25.022Z",
-        "lastSuccessAt": "2026-12-18T22:03:25.022Z",
-        "responseTimeMs": 168,
+        "lastAttemptAt": "2026-12-19T05:18:19.304Z",
+        "lastSuccessAt": "2026-12-19T05:18:19.304Z",
+        "responseTimeMs": 536,
         "itemsFetched": 5,
         "newItems": 0,
         "consecutiveFailures": 0
@@ -1275,8 +1275,8 @@
       "health": {
         "sourceId": "flagship-conferences",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-18T22:03:25.022Z",
-        "lastSuccessAt": "2026-12-18T22:03:25.022Z",
+        "lastAttemptAt": "2026-12-19T05:18:19.304Z",
+        "lastSuccessAt": "2026-12-19T05:18:19.304Z",
         "responseTimeMs": 0,
         "itemsFetched": 7,
         "newItems": 0,
@@ -1293,9 +1293,9 @@
       "health": {
         "sourceId": "nist-events",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-18T22:03:25.022Z",
-        "lastSuccessAt": "2026-12-18T22:03:25.022Z",
-        "responseTimeMs": 142,
+        "lastAttemptAt": "2026-12-19T05:18:19.304Z",
+        "lastSuccessAt": "2026-12-19T05:18:19.304Z",
+        "responseTimeMs": 153,
         "itemsFetched": 24,
         "newItems": 0,
         "consecutiveFailures": 0
@@ -1311,9 +1311,9 @@
       "health": {
         "sourceId": "observability-360",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-18T22:03:25.022Z",
-        "lastSuccessAt": "2026-12-18T22:03:25.022Z",
-        "responseTimeMs": 824,
+        "lastAttemptAt": "2026-12-19T05:18:19.304Z",
+        "lastSuccessAt": "2026-12-19T05:18:19.304Z",
+        "responseTimeMs": 465,
         "itemsFetched": 4,
         "newItems": 0,
         "consecutiveFailures": 0
@@ -1329,9 +1329,9 @@
       "health": {
         "sourceId": "openssf-events",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-18T22:03:25.022Z",
-        "lastSuccessAt": "2026-12-18T22:03:25.022Z",
-        "responseTimeMs": 504,
+        "lastAttemptAt": "2026-12-19T05:18:19.304Z",
+        "lastSuccessAt": "2026-12-19T05:18:19.304Z",
+        "responseTimeMs": 137,
         "itemsFetched": 4,
         "newItems": 0,
         "consecutiveFailures": 0
@@ -1347,9 +1347,9 @@
       "health": {
         "sourceId": "techconf-ca",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-18T22:03:25.022Z",
-        "lastSuccessAt": "2026-12-18T22:03:25.022Z",
-        "responseTimeMs": 83,
+        "lastAttemptAt": "2026-12-19T05:18:19.304Z",
+        "lastSuccessAt": "2026-12-19T05:18:19.304Z",
+        "responseTimeMs": 102,
         "itemsFetched": 14,
         "newItems": 0,
         "consecutiveFailures": 0
@@ -1365,9 +1365,9 @@
       "health": {
         "sourceId": "tenable-events",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-18T22:03:25.022Z",
-        "lastSuccessAt": "2026-12-18T22:03:25.022Z",
-        "responseTimeMs": 2441,
+        "lastAttemptAt": "2026-12-19T05:18:19.304Z",
+        "lastSuccessAt": "2026-12-19T05:18:19.304Z",
+        "responseTimeMs": 1429,
         "itemsFetched": 13,
         "newItems": 1,
         "consecutiveFailures": 0
@@ -1383,9 +1383,9 @@
       "health": {
         "sourceId": "tenable-webinars",
         "status": "healthy",
-        "lastAttemptAt": "2026-12-18T22:03:25.022Z",
-        "lastSuccessAt": "2026-12-18T22:03:25.022Z",
-        "responseTimeMs": 915,
+        "lastAttemptAt": "2026-12-19T05:18:19.304Z",
+        "lastSuccessAt": "2026-12-19T05:18:19.304Z",
+        "responseTimeMs": 1179,
         "itemsFetched": 12,
         "newItems": 0,
         "consecutiveFailures": 0
