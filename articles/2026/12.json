@@ -1044,7 +1044,7 @@
     "tags": [],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
-    "relevanceScore": 13
+    "relevanceScore": 10
   },
   {
     "id": "06176bf5ea91b6e56f585f0f98937708371c7813b1fb3bccac31953e35001197",
@@ -2563,6 +2563,29 @@
     "relevanceScore": 42
   },
   {
+    "id": "105b3d9c81fbd079d8fc1e904ea7bf73da54e69b21cf6c9f58c8ab35a1dfb5e1",
+    "title": "Never-before-seen cyberweapon used in US water system attacks",
+    "url": "https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848",
+    "canonicalUrl": "https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848",
+    "sourceId": "theregister",
+    "sourceName": "The Register",
+    "company": "The Register",
+    "sourceCategory": "media",
+    "publishedAt": "2026-12-19T10:39:00.000Z",
+    "discoveredAt": "2026-12-19T12:17:13.533Z",
+    "summary": "Turntag is the tenth known strain of ICS malware",
+    "imageUrl": "https://image.theregister.com/?imageId=5294407&width=800",
+    "language": "en",
+    "tags": [
+      "security"
+    ],
+    "matchedKeywordIds": [],
+    "tagMatchedIds": [
+      "cybersecurity"
+    ],
+    "relevanceScore": 15
+  },
+  {
     "id": "1082ea802212d4edce8e3a7b5c6e0da0a3ba4c183fb158d9504b9065d37ff35d",
     "title": "Built for What’s Next: The Customers Transforming Industry",
     "url": "https://blogs.cisco.com/industrial-iot/built-for-whats-next-the-customers-transforming-industry",
@@ -3448,7 +3471,7 @@
       "artificial-intelligence"
     ],
     "tagMatchedIds": [],
-    "relevanceScore": 29
+    "relevanceScore": 26
   },
   {
     "id": "1501987fea74513da28fd0a465bce18f64f703169f6f54f41b09c69578a0eb8d",
@@ -4230,9 +4253,9 @@
     "imageUrl": "https://res.infoq.com/podcasts/why-technical-people-struggle-communicate/en/smallimage/engineering-culture-500-1796649482455.jpg",
     "language": "en",
     "tags": [
+      "Communication",
       "StoryTeller",
       "Management",
-      "Communication",
       "Engineering Culture Podcast",
       "Leadership",
       "Culture & Methods",
@@ -4240,7 +4263,7 @@
     ],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
-    "relevanceScore": 14
+    "relevanceScore": 11
   },
   {
     "id": "18a8f2f67d7b8ddc1b871f538d390e2274250d9aadace5417b844deafe4f727a",
@@ -5211,7 +5234,7 @@
     "tags": [],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
-    "relevanceScore": 13
+    "relevanceScore": 10
   },
   {
     "id": "1d81972618967979a5ac2338f3acd771f76c61387f325987e374e88d28053dc4",
@@ -6022,6 +6045,28 @@
     "relevanceScore": 17
   },
   {
+    "id": "22bb1e8e4f74a8ab4b7908642d749461a9af361777cd4e87a904047b7e54760d",
+    "title": "When AI acts on its own, who is responsible for mistakes?",
+    "url": "https://www.deloitte.com/global/en/services/legal/perspectives/when-ai-acts-on-its-own.html",
+    "canonicalUrl": "https://www.deloitte.com/global/en/services/legal/perspectives/when-ai-acts-on-its-own.html",
+    "sourceId": "deloitte-insights",
+    "sourceName": "Deloitte Insights",
+    "company": "Deloitte",
+    "sourceCategory": "consulting",
+    "publishedAt": "2026-12-18T00:00:00.000Z",
+    "discoveredAt": "2026-08-23T00:06:42.583Z",
+    "summary": "By embedding legal oversight and clear accountability into agentic AI from the outset, businesses can harness autonomous technology with confidence and control.",
+    "imageUrl": "https://media.deloitte.com/is/image/deloitte/gx-legal-ai-acts:660-x-660?$Responsive$&fmt=webp&fit=stretch,1&dpr=off",
+    "language": "en",
+    "tags": [],
+    "matchedKeywordIds": [
+      "agentic-ai",
+      "artificial-intelligence"
+    ],
+    "tagMatchedIds": [],
+    "relevanceScore": 56
+  },
+  {
     "id": "22d9284f36ddf391b97b1ef08d0b3d8ec5d69ad395f68afad7dde47b2d45789d",
     "title": "Woolworths discloses data breach affecting up to 14 million Australians",
     "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
@@ -6128,6 +6173,25 @@
       "cybersecurity"
     ],
     "relevanceScore": 13
+  },
+  {
+    "id": "237f9ceaedca1265a4ba401210d38b2d7ce87231cbee8f498aaead91838fcdf6",
+    "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+    "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+    "canonicalUrl": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+    "sourceId": "thehackernews",
+    "sourceName": "The Hacker News",
+    "company": "The Hacker News",
+    "sourceCategory": "media",
+    "publishedAt": "2026-12-19T07:23:54.000Z",
+    "discoveredAt": "2026-12-19T12:17:13.533Z",
+    "summary": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a server is not out of the flaw's reach just because Multipath TCP is switched off. A kernel fix has been…",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg1-f8jWAlpgO2yNXevoT48AZpPpg7bi8Ti4mrMpa2JB_amf2oHKqPnXxrIqvlLFe_5DtLWhTMKGJ5BGCsPyjvFcpax21IpFf5Yk4l3sA3ahcu7uo1AGapPjoVDmg2fpi1bg-_sfui7xqVsyje2rGLZv3MW0JdaXWqbVTUXbY116b_J0uJGfjr8wfd4F6c/s1600/linux-tcp%20%281%29.png",
+    "language": "en",
+    "tags": [],
+    "matchedKeywordIds": [],
+    "tagMatchedIds": [],
+    "relevanceScore": 16
   },
   {
     "id": "239ed9af6691c3b01343706cc0ed74e6aa1f6652a878457f5e61646745256e2c",
@@ -7527,7 +7591,7 @@
     "tagMatchedIds": [
       "devsecops"
     ],
-    "relevanceScore": 14
+    "relevanceScore": 11
   },
   {
     "id": "2bd0dd0e30b9f55b96b0830bd4eac2214dd70e54188e9f9f87b4ecd2f8007211",
@@ -7567,7 +7631,7 @@
     "tags": [],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
-    "relevanceScore": 16
+    "relevanceScore": 13
   },
   {
     "id": "2c0ba312cb92a1828faf238a6900bd7802e8e1d66e5d4df5cf42c3cecf59358e",
@@ -7736,8 +7800,8 @@
     "imageUrl": "https://res.infoq.com/news/2026/12/grafana-ai-agent-observability/en/headerimage/generatedHeaderImage-1797502006633.jpg",
     "language": "en",
     "tags": [
-      "Observability",
       "Agents",
+      "Observability",
       "Grafana",
       "DevOps"
     ],
@@ -7749,7 +7813,7 @@
       "agentic-ai",
       "devsecops"
     ],
-    "relevanceScore": 41
+    "relevanceScore": 38
   },
   {
     "id": "2d16e97e66d32ab62d21795d6da85e3b4ffc6cd9f3e39a5c07dd16bba73046dc",
@@ -7833,6 +7897,30 @@
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
     "relevanceScore": 8
+  },
+  {
+    "id": "2da152a324bf132e8ddb2087749a00d0cf0a5e7830de2deeb075db125484494f",
+    "title": "Investigate AI Threats with Falcon Guardian and CrowdStrike MCP",
+    "url": "https://www.crowdstrike.com/en-us/blog/investigate-ai-threats-falcon-guardian-crowdstrike-mcp/",
+    "canonicalUrl": "https://www.crowdstrike.com/en-us/blog/investigate-ai-threats-falcon-guardian-crowdstrike-mcp",
+    "sourceId": "crowdstrike-blog",
+    "sourceName": "CrowdStrike Blog",
+    "company": "CrowdStrike",
+    "sourceCategory": "cybersecurity",
+    "publishedAt": "2026-12-18T06:00:00.000Z",
+    "discoveredAt": "2026-12-19T12:17:13.533Z",
+    "summary": "",
+    "language": "en",
+    "tags": [
+      "Securing AI"
+    ],
+    "matchedKeywordIds": [
+      "artificial-intelligence"
+    ],
+    "tagMatchedIds": [
+      "ai-security"
+    ],
+    "relevanceScore": 36
   },
   {
     "id": "2db87ce377c284289d6b91ec14e2e4e9110e44024476608943f3d3497940c80a",
@@ -8349,21 +8437,21 @@
     "imageUrl": "https://res.infoq.com/presentations/rust-lifetimes-polonius-variance-guide/en/mediumimage/medium-1794403627435.jpg",
     "language": "en",
     "tags": [
+      "Rust",
+      "System Programming",
+      "Compilers",
+      "Transcripts",
       "API",
       "QCon London 2026",
-      "Memory Safety",
-      "System Programming",
-      "Transcripts",
-      "Rust",
       "variance",
-      "Compilers",
+      "Memory Safety",
       "Development",
       "Architecture & Design",
       "presentation"
     ],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
-    "relevanceScore": 14
+    "relevanceScore": 11
   },
   {
     "id": "31a2dfeae00ed0c959d6d58e9bb62d47c1451736801bd258fe3f0962c505c1a7",
@@ -9936,7 +10024,7 @@
     "tagMatchedIds": [
       "cybersecurity"
     ],
-    "relevanceScore": 16
+    "relevanceScore": 13
   },
   {
     "id": "3ab3767b19a24c0f5e041670fcb10cabe78c13611beddd48ec8d04433d2f95c9",
@@ -11208,18 +11296,18 @@
     "imageUrl": "https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg",
     "language": "en",
     "tags": [
-      "Oracle",
-      "Software Engineering",
-      "Deployment / Datacenter",
-      "Algorithms",
-      "Infrastructure",
-      "migration",
-      "MySQL",
-      "Evolutionary Architecture",
-      "Downtime",
       "Database",
+      "Oracle",
+      "Deployment / Datacenter",
+      "Evolutionary Architecture",
+      "Software Engineering",
+      "migration",
+      "Distributed Systems",
+      "Database Design",
       "Consistency",
-      "Database Design"
+      "MySQL",
+      "Downtime",
+      "Algorithms"
     ],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
@@ -11366,7 +11454,7 @@
       "artificial-intelligence"
     ],
     "tagMatchedIds": [],
-    "relevanceScore": 33
+    "relevanceScore": 30
   },
   {
     "id": "41c4dda662c82cf39fcd10454f7b57f281eda22a7c985383ebd5ecce484347cc",
@@ -11630,8 +11718,8 @@
     "language": "en",
     "tags": [
       "TypeScript",
-      "Web Development",
       "React",
+      "Web Development",
       "CLI",
       "Development"
     ],
@@ -12053,7 +12141,7 @@
     "tags": [],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
-    "relevanceScore": 16
+    "relevanceScore": 13
   },
   {
     "id": "4629ec0ebbd2b1be546d88461939dbea91cfd6db9c77feb2f65f09b3ef506049",
@@ -12794,6 +12882,27 @@
       "artificial-intelligence"
     ],
     "relevanceScore": 13
+  },
+  {
+    "id": "492f9b46b46e28d3ce7da650cfe723e568f7a885244d3caff6d97849009a0a81",
+    "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+    "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+    "canonicalUrl": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+    "sourceId": "thehackernews",
+    "sourceName": "The Hacker News",
+    "company": "The Hacker News",
+    "sourceCategory": "media",
+    "publishedAt": "2026-12-19T06:57:04.000Z",
+    "discoveredAt": "2026-12-19T12:17:13.533Z",
+    "summary": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram. \"This will help personalise your experience and show you better content, including more relevant ads and shopping…",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjwoo4Wap-jwbcwy1IStNORHtrjfliSjkLrvdKoOZqfdkJCcMMbxAtjht0QEt5aD-3CUw2cKFgQEBGR6_UJ0ECE_K2mygff9o5wnkkaTnDz9jfM7lhGJ2dwfjHj3xP-L7TEESsFHNb7ighp6pICPDj66UMQeHl5hNmIVOgTJzFyHXQi8HUpidty6rS0w0E/s1600/muse-agen.png",
+    "language": "en",
+    "tags": [],
+    "matchedKeywordIds": [
+      "artificial-intelligence"
+    ],
+    "tagMatchedIds": [],
+    "relevanceScore": 33
   },
   {
     "id": "493aee4e882c08c5ed7c76897b7c0b707c4a9c5dd9b5c6108c47d811ceeeb4a1",
@@ -14214,6 +14323,36 @@
     "relevanceScore": 40
   },
   {
+    "id": "516fea0809fa4216cc2cb58e9575284c3e3ad05e339b5e1c6d14e4ab4b61c4b7",
+    "title": "Cloudflare Introduces Spending Limits for Workers and Durable Objects",
+    "url": "https://www.infoq.com/news/2026/12/cloudflare-spending-limits/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "canonicalUrl": "https://www.infoq.com/news/2026/12/cloudflare-spending-limits",
+    "sourceId": "infoq",
+    "sourceName": "InfoQ",
+    "company": "InfoQ",
+    "sourceCategory": "media",
+    "publishedAt": "2026-12-19T10:29:00.000Z",
+    "discoveredAt": "2026-12-19T12:17:13.533Z",
+    "summary": "Cloudflare has recently introduced Spend Management in beta, allowing pay-as-you-go customers to set spending limits and receive alerts when usage approaches predefined thresholds. Initially available for Workers and Durable Objects, the feature can automatically pause billable activity once a limit is reached,…",
+    "imageUrl": "https://res.infoq.com/news/2026/12/cloudflare-spending-limits/en/headerimage/generatedHeaderImage-1795210347164.jpg",
+    "language": "en",
+    "tags": [
+      "Cloud Computing",
+      "Serverless",
+      "Cost Optimization",
+      "FinOps",
+      "Cloudflare",
+      "Cloud",
+      "DevOps",
+      "Development"
+    ],
+    "matchedKeywordIds": [],
+    "tagMatchedIds": [
+      "devsecops"
+    ],
+    "relevanceScore": 14
+  },
+  {
     "id": "517491a7bc93fb655aa4f73b5bf19198dae66add3b69025b3861168f0f9e267f",
     "title": "Fjords, Sagas and AI: AGNTCY at NDC AI 2026",
     "url": "https://blogs.cisco.com/cisco-devnet/fjords-sagas-and-ai-agntcy-at-ndc-ai-2026",
@@ -15496,7 +15635,7 @@
     ],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
-    "relevanceScore": 15
+    "relevanceScore": 12
   },
   {
     "id": "57c6edcbbcd46b865562073bb5ca6207d1cd810a9be643dee9c934371822b409",
@@ -15895,7 +16034,7 @@
     ],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
-    "relevanceScore": 18
+    "relevanceScore": 15
   },
   {
     "id": "59bc889e8b95300072b5c59c9372646886efb24e4fc3e8613497e42a63c4465d",
@@ -15985,7 +16124,7 @@
       "data-protection-privacy"
     ],
     "tagMatchedIds": [],
-    "relevanceScore": 33
+    "relevanceScore": 30
   },
   {
     "id": "5a2f6b251d194e16489399daf23edf8aa68f3d62a070873b37a881c0c25cb390",
@@ -16539,7 +16678,7 @@
     ],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
-    "relevanceScore": 16
+    "relevanceScore": 13
   },
   {
     "id": "5d849b8932b9769592124b845ec7ad1d576119d7b6196120fcf740678f60839c",
@@ -17598,7 +17737,7 @@
       "artificial-intelligence"
     ],
     "tagMatchedIds": [],
-    "relevanceScore": 44
+    "relevanceScore": 41
   },
   {
     "id": "61c2d53483995818eb8f66d8bd9710825cc3ef5fc3f6bda58cf7467b9b83e9f9",
@@ -20668,6 +20807,27 @@
     "relevanceScore": 38
   },
   {
+    "id": "712f9ddd456c9f3fb9197e3a6c733622ecb8160e146c6b61f0c4189af11217d9",
+    "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+    "canonicalUrl": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+    "sourceId": "thehackernews",
+    "sourceName": "The Hacker News",
+    "company": "The Hacker News",
+    "sourceCategory": "media",
+    "publishedAt": "2026-12-19T06:49:06.000Z",
+    "discoveredAt": "2026-12-19T12:17:13.533Z",
+    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active exploitation. The pair of…",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6C_sZ2CzzYizrj3pXzfsG56pdn_O9BNXwI8LtgFoCEuSK_lqoWII3akszeDsuZ4xD4L_O_Vr5Btw0xpiSPsEbdUhpPXVdpH640En2yV-0dVMKQpSCxkySJ_9G9WHQPygmhU6Y94oTZgBAqpu2S0NN0Ve1yl2NPD0RI5KMTgfpGTyHwQg8QLFosGDH5uzT/s1600/whm.jpg",
+    "language": "en",
+    "tags": [],
+    "matchedKeywordIds": [
+      "cybersecurity"
+    ],
+    "tagMatchedIds": [],
+    "relevanceScore": 33
+  },
+  {
     "id": "71376833feb315a550d314d94efe419bbd526afc2bec5d1b229a3f41a21a90aa",
     "title": "How a Shared Platform Is Changing the Way Cisco Reaches Regulated Markets",
     "url": "https://blogs.cisco.com/security/how-a-shared-platform-is-changing-the-way-cisco-reaches-regulated-markets",
@@ -20856,7 +21016,7 @@
     "tags": [],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
-    "relevanceScore": 16
+    "relevanceScore": 13
   },
   {
     "id": "7291451a83b38309061d8eb889828c283e43c311a8dca9fe28bb9a28a8c97204",
@@ -21377,7 +21537,7 @@
     "tagMatchedIds": [
       "cybersecurity"
     ],
-    "relevanceScore": 15
+    "relevanceScore": 12
   },
   {
     "id": "7506f35c89debf457c58fd8cb9c97e411b5ed3e7191ace70bf1751482bcc13ef",
@@ -21656,7 +21816,7 @@
     "tags": [],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
-    "relevanceScore": 16
+    "relevanceScore": 13
   },
   {
     "id": "77ac020b8d2a47e18022e921fb0c8d63612f1809096e9be5bb2dc70a056bc17d",
@@ -22769,7 +22929,7 @@
     ],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
-    "relevanceScore": 15
+    "relevanceScore": 12
   },
   {
     "id": "7cf1325b033f5551e01924b7431c430f4c5cf444b64fed8f155c5621e51bfd76",
@@ -23947,7 +24107,7 @@
       "artificial-intelligence"
     ],
     "tagMatchedIds": [],
-    "relevanceScore": 44
+    "relevanceScore": 41
   },
   {
     "id": "83ef7335154539dc1e58f106d1d6340518c166714a70bafd8ee91ec8305622fc",
@@ -24620,7 +24780,7 @@
     "tags": [],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
-    "relevanceScore": 13
+    "relevanceScore": 10
   },
   {
     "id": "877d433e53769b0369ccf792164881d8ff1ef5ad7140550534e0be9df523a694",
@@ -24847,7 +25007,7 @@
     ],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
-    "relevanceScore": 18
+    "relevanceScore": 15
   },
   {
     "id": "886c0717ee0ecc5e2d3c2b0f1490dcb95700c91bf555f163591d7bf9f350194e",
@@ -24917,7 +25077,7 @@
     "tags": [],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
-    "relevanceScore": 13
+    "relevanceScore": 10
   },
   {
     "id": "88f5bfc0a828ea1a25fbd3dade3d11c31c145a64263a73f382c8a996f73bbf1b",
@@ -24939,7 +25099,7 @@
       "artificial-intelligence"
     ],
     "tagMatchedIds": [],
-    "relevanceScore": 50
+    "relevanceScore": 47
   },
   {
     "id": "890e72d84cb9e68417d82df386edde757d5b93d959342ba413cfb4192baae460",
@@ -24989,7 +25149,7 @@
     "sourceCategory": "media",
     "publishedAt": "2026-12-18T05:18:19.000Z",
     "discoveredAt": "2026-12-18T12:52:38.689Z",
-    "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to execute arbitrary code on the system. The vulnerabilities are listed below - CVE-2026-149556 (CVSS…",
+    "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to execute arbitrary code on the system. Four of the 13 vulnerabilities can lead to code execution on…",
     "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg0m0O_3vZbG-BtOTGRibAnWhkTWs3OlIXkcY3n6rVhVzDGgHYxklvb-bq8fhZ8j2H60yL5nAibG4bKwu2HD1HVGJo6Foscb-O_Dl95wjUoJ6IneTJATQocVpehyphenhyphenuyibC5dC4AWRm3aLnpNQLK-j_n3XEeUXy3jnPma7Xp1DY4fYxyOt9SlOpaffkIB86on/s1600/vmware-flaws.png",
     "language": "en",
     "tags": [],
@@ -26550,17 +26710,17 @@
     "imageUrl": "https://res.infoq.com/articles/large-json-payloads-async-fan-out-gc-spikes/en/headerimage/header-1797332956006.jpg",
     "language": "en",
     "tags": [
-      "Performance",
-      "Java",
-      "JVM",
-      "GarbageCollection",
       "Concurrency",
+      "Performance",
+      "JVM",
+      "Java",
+      "GarbageCollection",
       "Development",
       "article"
     ],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
-    "relevanceScore": 14
+    "relevanceScore": 11
   },
   {
     "id": "91d9baee229091881dca6a60e756c2697cc9dc2f46d3d3e4937cf97cbbc97f81",
@@ -26676,7 +26836,7 @@
     "tagMatchedIds": [
       "cybersecurity"
     ],
-    "relevanceScore": 15
+    "relevanceScore": 12
   },
   {
     "id": "9320e06b9b19d0ff696ae96c24a6024d28da441208c64002cf3b2074f07527ab",
@@ -28181,12 +28341,12 @@
     "language": "en",
     "tags": [
       "Agentic Development Lifecycle",
-      "Agentic AI Architecture",
-      "GitLab",
       "AI Development",
-      "DevOps",
+      "GitLab",
+      "Agentic AI Architecture",
       "AI",
-      "ML & Data Engineering"
+      "ML & Data Engineering",
+      "DevOps"
     ],
     "matchedKeywordIds": [
       "artificial-intelligence"
@@ -28195,7 +28355,7 @@
       "artificial-intelligence",
       "devsecops"
     ],
-    "relevanceScore": 31
+    "relevanceScore": 28
   },
   {
     "id": "9ba76b79524c4cbccd0b50440d9d12cffb999af7c942215b86f5bad4d0b345a9",
@@ -28551,7 +28711,7 @@
       "artificial-intelligence"
     ],
     "tagMatchedIds": [],
-    "relevanceScore": 48
+    "relevanceScore": 45
   },
   {
     "id": "9d9823e93f22dcd61429d201f04c2608fbd34daff3296a2ba580357cd9a4a51c",
@@ -28980,7 +29140,7 @@
     "tags": [],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
-    "relevanceScore": 13
+    "relevanceScore": 10
   },
   {
     "id": "a0fb9b3e4b4ff77abe4b4602b4e28be858987368138a8038648df38c3b231bb2",
@@ -29356,7 +29516,7 @@
     "tags": [],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
-    "relevanceScore": 13
+    "relevanceScore": 10
   },
   {
     "id": "a2f7537448b477c9fb7b1f27232bf8d67d7ca16044fe44e259e5f63cd47a5069",
@@ -30159,7 +30319,7 @@
       "cybersecurity"
     ],
     "tagMatchedIds": [],
-    "relevanceScore": 33
+    "relevanceScore": 30
   },
   {
     "id": "a80bc6c7fcfcdcd328607d113a80ef9f20230e681207642bdfa7e4b2d4765d79",
@@ -32152,7 +32312,7 @@
     ],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
-    "relevanceScore": 15
+    "relevanceScore": 12
   },
   {
     "id": "b2c844cd22f2e2b63babb516ddb2cfdd317ae43806dbf78319c914c2e9fa7eaf",
@@ -32431,9 +32591,9 @@
     "imageUrl": "https://res.infoq.com/news/2026/12/google-ml-kit-decisions-alpha/en/headerimage/google-adk-java-1-0-1797533089586.jpeg",
     "language": "en",
     "tags": [
+      "Machine Learning",
       "Mobile",
       "Large language models",
-      "Machine Learning",
       "On-Device Inference",
       "Google",
       "Architecture & Design",
@@ -32702,7 +32862,7 @@
     "tagMatchedIds": [
       "cybersecurity"
     ],
-    "relevanceScore": 16
+    "relevanceScore": 13
   },
   {
     "id": "b5f58e271363ceb17d8c0587825694301fcf5e1941f09d699b5c95705c752cf0",
@@ -34521,7 +34681,7 @@
     "tagMatchedIds": [
       "cybersecurity"
     ],
-    "relevanceScore": 16
+    "relevanceScore": 13
   },
   {
     "id": "c130cdd36f7b6367de7ba331c0b2564d57d012bb52d896a5513a401e8f0e985a",
@@ -34724,7 +34884,7 @@
       "artificial-intelligence"
     ],
     "tagMatchedIds": [],
-    "relevanceScore": 48
+    "relevanceScore": 45
   },
   {
     "id": "c3358efc3d78d9491f78d60456497d44bd79ae9dedfac2000a5148f77a948eef",
@@ -34853,9 +35013,9 @@
     "imageUrl": "https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg",
     "language": "en",
     "tags": [
+      "Rust",
       "Rewrite",
       "Automated Transcoding",
-      "Rust",
       "AI Harness",
       "Development",
       "Architecture & Design"
@@ -35290,7 +35450,7 @@
     ],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
-    "relevanceScore": 15
+    "relevanceScore": 12
   },
   {
     "id": "c6287c7bb6546c5826a32f366747a967b1b33c59b3d29da359776c2998de2107",
@@ -35742,7 +35902,7 @@
       "artificial-intelligence"
     ],
     "tagMatchedIds": [],
-    "relevanceScore": 44
+    "relevanceScore": 41
   },
   {
     "id": "c7a18160f7125d5bd1b2f176846e86f1d5e6fc3b711f512c9610bba7155da005",
@@ -36203,7 +36363,7 @@
       "artificial-intelligence"
     ],
     "tagMatchedIds": [],
-    "relevanceScore": 44
+    "relevanceScore": 41
   },
   {
     "id": "c938233b0b2d15ac9696d9ac5da45ebad4472365c71e2f367183a73009c2074b",
@@ -36815,7 +36975,7 @@
       "artificial-intelligence"
     ],
     "tagMatchedIds": [],
-    "relevanceScore": 48
+    "relevanceScore": 45
   },
   {
     "id": "cc2b04bff32fdacedc46ca81c1cf51dcc567957f8249c40c5680c91fdfa5b056",
@@ -37849,7 +38009,7 @@
     "tagMatchedIds": [
       "cybersecurity"
     ],
-    "relevanceScore": 16
+    "relevanceScore": 13
   },
   {
     "id": "d142a8b4b6a1ecd5071e4a2fce7f6f7176bb0f45ef11dd84bec7675cf9fe6ec9",
@@ -38174,7 +38334,7 @@
     ],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
-    "relevanceScore": 15
+    "relevanceScore": 12
   },
   {
     "id": "d31e58d9e5e77c553fbf62098e41189b8aacb09e69603ed27d1aa19b33de1d89",
@@ -39168,9 +39328,9 @@
     "language": "en",
     "tags": [
       "TypeScript",
+      "React",
       "JavaScript",
       "Web Development",
-      "React",
       "Development"
     ],
     "matchedKeywordIds": [],
@@ -39301,6 +39461,27 @@
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
     "relevanceScore": 8
+  },
+  {
+    "id": "d91e3460f58e16af6be85634cad25e577a33046191e7d5b5868f76fabb8b0b14",
+    "title": "British space worms splash down to help long-term space missions",
+    "url": "https://www.theregister.com/science/2026/12/19/british-space-worms-splash-down-to-help-long-term-space-missions/5317706",
+    "canonicalUrl": "https://www.theregister.com/science/2026/12/19/british-space-worms-splash-down-to-help-long-term-space-missions/5317706",
+    "sourceId": "theregister",
+    "sourceName": "The Register",
+    "company": "The Register",
+    "sourceCategory": "media",
+    "publishedAt": "2026-12-19T09:19:00.000Z",
+    "discoveredAt": "2026-12-19T12:17:13.533Z",
+    "summary": "Tiny wrigglers return from ISS as part of UK project to help improve human health in space flight",
+    "imageUrl": "https://image.theregister.com/?imageId=5225714&width=800",
+    "language": "en",
+    "tags": [
+      "science"
+    ],
+    "matchedKeywordIds": [],
+    "tagMatchedIds": [],
+    "relevanceScore": 15
   },
   {
     "id": "d93486b9c69741251e2377aa25f425cf0058df3059b73ac60d32c0a418b838e6",
@@ -39561,11 +39742,11 @@
     "language": "en",
     "tags": [
       "Collaboration",
-      "Trust",
       "Agile Conferences",
       "Psychological Safety",
-      "Model",
+      "Trust",
       "Human in the Loop",
+      "Model",
       "Artificial Intelligence",
       "Culture & Methods",
       "AI",
@@ -40314,9 +40495,9 @@
       "Security",
       "Agents",
       "QCon AI New York 2026",
-      "Architecture & Design",
       "AI",
-      "ML & Data Engineering"
+      "ML & Data Engineering",
+      "Architecture & Design"
     ],
     "matchedKeywordIds": [
       "artificial-intelligence"
@@ -41602,7 +41783,7 @@
     "sourceName": "Deloitte Insights",
     "company": "Deloitte",
     "sourceCategory": "consulting",
-    "publishedAt": "2026-12-11T00:00:00.000Z",
+    "publishedAt": "2026-12-18T00:00:00.000Z",
     "discoveredAt": "2026-08-23T00:06:42.583Z",
     "summary": "World Tax Advisor presents tax news, commentary & insights from around the world focusing on analyses of cross-border tax developments reflecting the dynamic business environment faced by multinationals. Beginning 7 Sept 2018, the weekly schedule links readers directly to top stories on Deloitte tax@hand.",
     "imageUrl": "https://media.deloitte.com/is/image/deloitte/gx-tax-world-tax-advisor:660-x-660?$Responsive$&fmt=webp&fit=stretch,1&dpr=off",
@@ -41610,7 +41791,7 @@
     "tags": [],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
-    "relevanceScore": 8
+    "relevanceScore": 13
   },
   {
     "id": "e687043e9f49685670a03bcee915e854ee83a926a6bc597010616754196d5058",
@@ -43753,7 +43934,7 @@
     "tags": [],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
-    "relevanceScore": 16
+    "relevanceScore": 13
   },
   {
     "id": "f2e7ee81e8db5870bad5d7c42a464886ad98fb232551b1ded76f700d44dab4fd",
@@ -44110,7 +44291,7 @@
       "artificial-intelligence"
     ],
     "tagMatchedIds": [],
-    "relevanceScore": 45
+    "relevanceScore": 42
   },
   {
     "id": "f513367d418b4634c29e68fd53d25b35d7781b9bf466e5017d74cf5726b7bc51",
@@ -44313,7 +44494,7 @@
     "tags": [],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
-    "relevanceScore": 13
+    "relevanceScore": 10
   },
   {
     "id": "f642e73b356e1bd2aa6bc04c4d59a341bd3749ccdf087537717193872ca6dd0a",
@@ -44331,7 +44512,7 @@
     "tags": [],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
-    "relevanceScore": 12
+    "relevanceScore": 9
   },
   {
     "id": "f669e8d7c5e8cc6e8af99e4143fa7a2249b89893abeb0781334f31245ed20c87",
@@ -44701,11 +44882,11 @@
     "imageUrl": "https://res.infoq.com/news/2026/12/cisco-openai-shirudo/en/headerimage/generatedHeaderImage-1797121755845.jpg",
     "language": "en",
     "tags": [
+      "Cisco",
+      "eBPF",
+      "Application Security",
       "OpenAI",
       "Runtimes",
-      "Application Security",
-      "eBPF",
-      "Cisco",
       "DevOps"
     ],
     "matchedKeywordIds": [
@@ -44735,7 +44916,7 @@
       "artificial-intelligence"
     ],
     "tagMatchedIds": [],
-    "relevanceScore": 48
+    "relevanceScore": 45
   },
   {
     "id": "f88361433356c112cf87935d73c10cc0d634591735987931a14b5ef626346eba",
