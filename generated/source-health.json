@@ -2,39 +2,39 @@
   {
     "sourceId": "aws-news-blog",
     "status": "healthy",
-    "lastAttemptAt": "2026-12-26T13:12:58.278Z",
-    "lastSuccessAt": "2026-12-26T13:12:58.278Z",
-    "responseTimeMs": 193,
+    "lastAttemptAt": "2026-12-26T21:54:46.978Z",
+    "lastSuccessAt": "2026-12-26T21:54:46.978Z",
+    "responseTimeMs": 276,
     "itemsFetched": 0,
     "newItems": 0,
     "consecutiveFailures": 0
   },
   {
     "sourceId": "bearingpoint-insights",
-    "status": "warning",
-    "lastAttemptAt": "2026-12-26T13:12:58.278Z",
+    "status": "error",
+    "lastAttemptAt": "2026-12-26T21:54:46.978Z",
     "lastSuccessAt": "2026-12-25T22:58:52.316Z",
     "itemsFetched": 0,
     "newItems": 0,
-    "consecutiveFailures": 2,
+    "consecutiveFailures": 3,
     "lastError": "HTTP 503 for https:[path]"
   },
   {
     "sourceId": "bleepingcomputer",
     "status": "healthy",
-    "lastAttemptAt": "2026-12-26T13:12:58.278Z",
-    "lastSuccessAt": "2026-12-26T13:12:58.278Z",
-    "responseTimeMs": 196,
+    "lastAttemptAt": "2026-12-26T21:54:46.978Z",
+    "lastSuccessAt": "2026-12-26T21:54:46.978Z",
+    "responseTimeMs": 216,
     "itemsFetched": 15,
-    "newItems": 0,
+    "newItems": 3,
     "consecutiveFailures": 0
   },
   {
     "sourceId": "capgemini-blog",
     "status": "healthy",
-    "lastAttemptAt": "2026-12-26T13:12:58.278Z",
-    "lastSuccessAt": "2026-12-26T13:12:58.278Z",
-    "responseTimeMs": 101,
+    "lastAttemptAt": "2026-12-26T21:54:46.978Z",
+    "lastSuccessAt": "2026-12-26T21:54:46.978Z",
+    "responseTimeMs": 233,
     "itemsFetched": 10,
     "newItems": 0,
     "consecutiveFailures": 0
@@ -42,9 +42,9 @@
   {
     "sourceId": "cgi-blog",
     "status": "healthy",
-    "lastAttemptAt": "2026-12-26T13:12:58.278Z",
-    "lastSuccessAt": "2026-12-26T13:12:58.278Z",
-    "responseTimeMs": 997,
+    "lastAttemptAt": "2026-12-26T21:54:46.978Z",
+    "lastSuccessAt": "2026-12-26T21:54:46.978Z",
+    "responseTimeMs": 877,
     "itemsFetched": 0,
     "newItems": 0,
     "consecutiveFailures": 0
@@ -52,29 +52,29 @@
   {
     "sourceId": "checkpoint-blog",
     "status": "healthy",
-    "lastAttemptAt": "2026-12-26T13:12:58.278Z",
-    "lastSuccessAt": "2026-12-26T13:12:58.278Z",
-    "responseTimeMs": 89,
-    "itemsFetched": 0,
+    "lastAttemptAt": "2026-12-26T21:54:46.978Z",
+    "lastSuccessAt": "2026-12-26T21:54:46.978Z",
+    "responseTimeMs": 277,
+    "itemsFetched": 10,
     "newItems": 0,
     "consecutiveFailures": 0
   },
   {
     "sourceId": "cisco-blogs",
     "status": "healthy",
-    "lastAttemptAt": "2026-12-26T13:12:58.278Z",
-    "lastSuccessAt": "2026-12-26T13:12:58.278Z",
-    "responseTimeMs": 579,
-    "itemsFetched": 0,
-    "newItems": 0,
+    "lastAttemptAt": "2026-12-26T21:54:46.978Z",
+    "lastSuccessAt": "2026-12-26T21:54:46.978Z",
+    "responseTimeMs": 796,
+    "itemsFetched": 9,
+    "newItems": 1,
     "consecutiveFailures": 0
   },
   {
     "sourceId": "cloudflare-blog",
     "status": "healthy",
-    "lastAttemptAt": "2026-12-26T13:12:58.278Z",
-    "lastSuccessAt": "2026-12-26T13:12:58.278Z",
-    "responseTimeMs": 92,
+    "lastAttemptAt": "2026-12-26T21:54:46.978Z",
+    "lastSuccessAt": "2026-12-26T21:54:46.978Z",
+    "responseTimeMs": 255,
     "itemsFetched": 20,
     "newItems": 0,
     "consecutiveFailures": 0
@@ -82,9 +82,9 @@
   {
     "sourceId": "crowdstrike-blog",
     "status": "healthy",
-    "lastAttemptAt": "2026-12-26T13:12:58.278Z",
-    "lastSuccessAt": "2026-12-26T13:12:58.278Z",
-    "responseTimeMs": 226,
+    "lastAttemptAt": "2026-12-26T21:54:46.978Z",
+    "lastSuccessAt": "2026-12-26T21:54:46.978Z",
+    "responseTimeMs": 207,
     "itemsFetched": 10,
     "newItems": 0,
     "consecutiveFailures": 0
@@ -92,9 +92,9 @@
   {
     "sourceId": "darkreading",
     "status": "healthy",
-    "lastAttemptAt": "2026-12-26T13:12:58.278Z",
-    "lastSuccessAt": "2026-12-26T13:12:58.278Z",
-    "responseTimeMs": 379,
+    "lastAttemptAt": "2026-12-26T21:54:46.978Z",
+    "lastSuccessAt": "2026-12-26T21:54:46.978Z",
+    "responseTimeMs": 2684,
     "itemsFetched": 40,
     "newItems": 0,
     "consecutiveFailures": 0
@@ -102,9 +102,9 @@
   {
     "sourceId": "databricks-blog",
     "status": "healthy",
-    "lastAttemptAt": "2026-12-26T13:12:58.278Z",
-    "lastSuccessAt": "2026-12-26T13:12:58.278Z",
-    "responseTimeMs": 172,
+    "lastAttemptAt": "2026-12-26T21:54:46.978Z",
+    "lastSuccessAt": "2026-12-26T21:54:46.978Z",
+    "responseTimeMs": 138,
     "itemsFetched": 0,
     "newItems": 0,
     "consecutiveFailures": 0
@@ -112,19 +112,19 @@
   {
     "sourceId": "deloitte-insights",
     "status": "healthy",
-    "lastAttemptAt": "2026-12-26T13:12:58.278Z",
-    "lastSuccessAt": "2026-12-26T13:12:58.278Z",
-    "responseTimeMs": 380,
-    "itemsFetched": 30,
+    "lastAttemptAt": "2026-12-26T21:54:46.978Z",
+    "lastSuccessAt": "2026-12-26T21:54:46.978Z",
+    "responseTimeMs": 526,
+    "itemsFetched": 0,
     "newItems": 0,
     "consecutiveFailures": 0
   },
   {
     "sourceId": "fortinet-blog",
     "status": "healthy",
-    "lastAttemptAt": "2026-12-26T13:12:58.278Z",
-    "lastSuccessAt": "2026-12-26T13:12:58.278Z",
-    "responseTimeMs": 505,
+    "lastAttemptAt": "2026-12-26T21:54:46.978Z",
+    "lastSuccessAt": "2026-12-26T21:54:46.978Z",
+    "responseTimeMs": 460,
     "itemsFetched": 0,
     "newItems": 0,
     "consecutiveFailures": 0
@@ -132,9 +132,9 @@
   {
     "sourceId": "fti-consulting-insights",
     "status": "healthy",
-    "lastAttemptAt": "2026-12-26T13:12:58.278Z",
-    "lastSuccessAt": "2026-12-26T13:12:58.278Z",
-    "responseTimeMs": 135,
+    "lastAttemptAt": "2026-12-26T21:54:46.978Z",
+    "lastSuccessAt": "2026-12-26T21:54:46.978Z",
+    "responseTimeMs": 171,
     "itemsFetched": 30,
     "newItems": 1,
     "consecutiveFailures": 0
@@ -142,9 +142,9 @@
   {
     "sourceId": "github-blog",
     "status": "healthy",
-    "lastAttemptAt": "2026-12-26T13:12:58.278Z",
-    "lastSuccessAt": "2026-12-26T13:12:58.278Z",
-    "responseTimeMs": 223,
+    "lastAttemptAt": "2026-12-26T21:54:46.978Z",
+    "lastSuccessAt": "2026-12-26T21:54:46.978Z",
+    "responseTimeMs": 270,
     "itemsFetched": 10,
     "newItems": 0,
     "consecutiveFailures": 0
@@ -152,9 +152,9 @@
   {
     "sourceId": "google-cloud-blog",
     "status": "healthy",
-    "lastAttemptAt": "2026-12-26T13:12:58.278Z",
-    "lastSuccessAt": "2026-12-26T13:12:58.278Z",
-    "responseTimeMs": 1275,
+    "lastAttemptAt": "2026-12-26T21:54:46.978Z",
+    "lastSuccessAt": "2026-12-26T21:54:46.978Z",
+    "responseTimeMs": 1466,
     "itemsFetched": 18,
     "newItems": 0,
     "consecutiveFailures": 0
@@ -162,9 +162,9 @@
   {
     "sourceId": "huggingface-blog",
     "status": "healthy",
-    "lastAttemptAt": "2026-12-26T13:12:58.278Z",
-    "lastSuccessAt": "2026-12-26T13:12:58.278Z",
-    "responseTimeMs": 151,
+    "lastAttemptAt": "2026-12-26T21:54:46.978Z",
+    "lastSuccessAt": "2026-12-26T21:54:46.978Z",
+    "responseTimeMs": 139,
     "itemsFetched": 30,
     "newItems": 0,
     "consecutiveFailures": 0
@@ -172,19 +172,19 @@
   {
     "sourceId": "infoq",
     "status": "healthy",
-    "lastAttemptAt": "2026-12-26T13:12:58.278Z",
-    "lastSuccessAt": "2026-12-26T13:12:58.278Z",
-    "responseTimeMs": 277,
+    "lastAttemptAt": "2026-12-26T21:54:46.978Z",
+    "lastSuccessAt": "2026-12-26T21:54:46.978Z",
+    "responseTimeMs": 410,
     "itemsFetched": 15,
-    "newItems": 2,
+    "newItems": 1,
     "consecutiveFailures": 0
   },
   {
     "sourceId": "lek-insights",
     "status": "healthy",
-    "lastAttemptAt": "2026-12-26T13:12:58.278Z",
-    "lastSuccessAt": "2026-12-26T13:12:58.278Z",
-    "responseTimeMs": 278,
+    "lastAttemptAt": "2026-12-26T21:54:46.978Z",
+    "lastSuccessAt": "2026-12-26T21:54:46.978Z",
+    "responseTimeMs": 322,
     "itemsFetched": 10,
     "newItems": 0,
     "consecutiveFailures": 0
@@ -192,9 +192,9 @@
   {
     "sourceId": "mckinsey-insights",
     "status": "healthy",
-    "lastAttemptAt": "2026-12-26T13:12:58.278Z",
-    "lastSuccessAt": "2026-12-26T13:12:58.278Z",
-    "responseTimeMs": 480,
+    "lastAttemptAt": "2026-12-26T21:54:46.978Z",
+    "lastSuccessAt": "2026-12-26T21:54:46.978Z",
+    "responseTimeMs": 688,
     "itemsFetched": 30,
     "newItems": 0,
     "consecutiveFailures": 0
@@ -202,9 +202,9 @@
   {
     "sourceId": "microsoft-blog",
     "status": "healthy",
-    "lastAttemptAt": "2026-12-26T13:12:58.278Z",
-    "lastSuccessAt": "2026-12-26T13:12:58.278Z",
-    "responseTimeMs": 84,
+    "lastAttemptAt": "2026-12-26T21:54:46.978Z",
+    "lastSuccessAt": "2026-12-26T21:54:46.978Z",
+    "responseTimeMs": 173,
     "itemsFetched": 0,
     "newItems": 0,
     "consecutiveFailures": 0
@@ -212,9 +212,9 @@
   {
     "sourceId": "microsoft-security-blog",
     "status": "healthy",
-    "lastAttemptAt": "2026-12-26T13:12:58.278Z",
-    "lastSuccessAt": "2026-12-26T13:12:58.278Z",
-    "responseTimeMs": 161,
+    "lastAttemptAt": "2026-12-26T21:54:46.978Z",
+    "lastSuccessAt": "2026-12-26T21:54:46.978Z",
+    "responseTimeMs": 101,
     "itemsFetched": 0,
     "newItems": 0,
     "consecutiveFailures": 0
@@ -222,9 +222,9 @@
   {
     "sourceId": "mistral-ai-news",
     "status": "healthy",
-    "lastAttemptAt": "2026-12-26T13:12:58.278Z",
-    "lastSuccessAt": "2026-12-26T13:12:58.278Z",
-    "responseTimeMs": 355,
+    "lastAttemptAt": "2026-12-26T21:54:46.978Z",
+    "lastSuccessAt": "2026-12-26T21:54:46.978Z",
+    "responseTimeMs": 215,
     "itemsFetched": 0,
     "newItems": 0,
     "consecutiveFailures": 0
@@ -232,9 +232,9 @@
   {
     "sourceId": "mit-technology-review",
     "status": "healthy",
-    "lastAttemptAt": "2026-12-26T13:12:58.278Z",
-    "lastSuccessAt": "2026-12-26T13:12:58.278Z",
-    "responseTimeMs": 72,
+    "lastAttemptAt": "2026-12-26T21:54:46.978Z",
+    "lastSuccessAt": "2026-12-26T21:54:46.978Z",
+    "responseTimeMs": 52,
     "itemsFetched": 0,
     "newItems": 0,
     "consecutiveFailures": 0
@@ -242,9 +242,9 @@
   {
     "sourceId": "mongodb-blog",
     "status": "healthy",
-    "lastAttemptAt": "2026-12-26T13:12:58.278Z",
-    "lastSuccessAt": "2026-12-26T13:12:58.278Z",
-    "responseTimeMs": 678,
+    "lastAttemptAt": "2026-12-26T21:54:46.978Z",
+    "lastSuccessAt": "2026-12-26T21:54:46.978Z",
+    "responseTimeMs": 534,
     "itemsFetched": 30,
     "newItems": 1,
     "consecutiveFailures": 0
@@ -252,9 +252,9 @@
   {
     "sourceId": "nvidia-blog",
     "status": "healthy",
-    "lastAttemptAt": "2026-12-26T13:12:58.278Z",
-    "lastSuccessAt": "2026-12-26T13:12:58.278Z",
-    "responseTimeMs": 209,
+    "lastAttemptAt": "2026-12-26T21:54:46.978Z",
+    "lastSuccessAt": "2026-12-26T21:54:46.978Z",
+    "responseTimeMs": 204,
     "itemsFetched": 0,
     "newItems": 0,
     "consecutiveFailures": 0
@@ -262,9 +262,9 @@
   {
     "sourceId": "okta-blog",
     "status": "healthy",
-    "lastAttemptAt": "2026-12-26T13:12:58.278Z",
-    "lastSuccessAt": "2026-12-26T13:12:58.278Z",
-    "responseTimeMs": 147,
+    "lastAttemptAt": "2026-12-26T21:54:46.978Z",
+    "lastSuccessAt": "2026-12-26T21:54:46.978Z",
+    "responseTimeMs": 205,
     "itemsFetched": 0,
     "newItems": 0,
     "consecutiveFailures": 0
@@ -272,9 +272,9 @@
   {
     "sourceId": "oliver-wyman-insights",
     "status": "healthy",
-    "lastAttemptAt": "2026-12-26T13:12:58.278Z",
-    "lastSuccessAt": "2026-12-26T13:12:58.278Z",
-    "responseTimeMs": 167,
+    "lastAttemptAt": "2026-12-26T21:54:46.978Z",
+    "lastSuccessAt": "2026-12-26T21:54:46.978Z",
+    "responseTimeMs": 280,
     "itemsFetched": 0,
     "newItems": 0,
     "consecutiveFailures": 0
@@ -282,9 +282,9 @@
   {
     "sourceId": "openai-news",
     "status": "healthy",
-    "lastAttemptAt": "2026-12-26T13:12:58.278Z",
-    "lastSuccessAt": "2026-12-26T13:12:58.278Z",
-    "responseTimeMs": 84,
+    "lastAttemptAt": "2026-12-26T21:54:46.978Z",
+    "lastSuccessAt": "2026-12-26T21:54:46.978Z",
+    "responseTimeMs": 157,
     "itemsFetched": 30,
     "newItems": 0,
     "consecutiveFailures": 0
@@ -292,9 +292,9 @@
   {
     "sourceId": "paloaltonetworks-blog",
     "status": "healthy",
-    "lastAttemptAt": "2026-12-26T13:12:58.278Z",
-    "lastSuccessAt": "2026-12-26T13:12:58.278Z",
-    "responseTimeMs": 169,
+    "lastAttemptAt": "2026-12-26T21:54:46.978Z",
+    "lastSuccessAt": "2026-12-26T21:54:46.978Z",
+    "responseTimeMs": 269,
     "itemsFetched": 0,
     "newItems": 0,
     "consecutiveFailures": 0
@@ -302,9 +302,9 @@
   {
     "sourceId": "proofpoint-blog",
     "status": "healthy",
-    "lastAttemptAt": "2026-12-26T13:12:58.278Z",
-    "lastSuccessAt": "2026-12-26T13:12:58.278Z",
-    "responseTimeMs": 192,
+    "lastAttemptAt": "2026-12-26T21:54:46.978Z",
+    "lastSuccessAt": "2026-12-26T21:54:46.978Z",
+    "responseTimeMs": 178,
     "itemsFetched": 10,
     "newItems": 0,
     "consecutiveFailures": 0
@@ -312,9 +312,9 @@
   {
     "sourceId": "pwc-insights",
     "status": "healthy",
-    "lastAttemptAt": "2026-12-26T13:12:58.278Z",
-    "lastSuccessAt": "2026-12-26T13:12:58.278Z",
-    "responseTimeMs": 527,
+    "lastAttemptAt": "2026-12-26T21:54:46.978Z",
+    "lastSuccessAt": "2026-12-26T21:54:46.978Z",
+    "responseTimeMs": 737,
     "itemsFetched": 30,
     "newItems": 0,
     "consecutiveFailures": 0
@@ -322,9 +322,9 @@
   {
     "sourceId": "rapid7-blog",
     "status": "healthy",
-    "lastAttemptAt": "2026-12-26T13:12:58.278Z",
-    "lastSuccessAt": "2026-12-26T13:12:58.278Z",
-    "responseTimeMs": 163,
+    "lastAttemptAt": "2026-12-26T21:54:46.978Z",
+    "lastSuccessAt": "2026-12-26T21:54:46.978Z",
+    "responseTimeMs": 210,
     "itemsFetched": 20,
     "newItems": 0,
     "consecutiveFailures": 0
@@ -332,9 +332,9 @@
   {
     "sourceId": "redhat-blog",
     "status": "healthy",
-    "lastAttemptAt": "2026-12-26T13:12:58.278Z",
-    "lastSuccessAt": "2026-12-26T13:12:58.278Z",
-    "responseTimeMs": 167,
+    "lastAttemptAt": "2026-12-26T21:54:46.978Z",
+    "lastSuccessAt": "2026-12-26T21:54:46.978Z",
+    "responseTimeMs": 161,
     "itemsFetched": 10,
     "newItems": 0,
     "consecutiveFailures": 0
@@ -342,9 +342,9 @@
   {
     "sourceId": "salesforce-news",
     "status": "healthy",
-    "lastAttemptAt": "2026-12-26T13:12:58.278Z",
-    "lastSuccessAt": "2026-12-26T13:12:58.278Z",
-    "responseTimeMs": 236,
+    "lastAttemptAt": "2026-12-26T21:54:46.978Z",
+    "lastSuccessAt": "2026-12-26T21:54:46.978Z",
+    "responseTimeMs": 1761,
     "itemsFetched": 0,
     "newItems": 0,
     "consecutiveFailures": 0
@@ -352,9 +352,9 @@
   {
     "sourceId": "sentinelone-blog",
     "status": "healthy",
-    "lastAttemptAt": "2026-12-26T13:12:58.278Z",
-    "lastSuccessAt": "2026-12-26T13:12:58.278Z",
-    "responseTimeMs": 237,
+    "lastAttemptAt": "2026-12-26T21:54:46.978Z",
+    "lastSuccessAt": "2026-12-26T21:54:46.978Z",
+    "responseTimeMs": 405,
     "itemsFetched": 10,
     "newItems": 0,
     "consecutiveFailures": 0
@@ -362,9 +362,9 @@
   {
     "sourceId": "simon-kucher-insights",
     "status": "healthy",
-    "lastAttemptAt": "2026-12-26T13:12:58.278Z",
-    "lastSuccessAt": "2026-12-26T13:12:58.278Z",
-    "responseTimeMs": 679,
+    "lastAttemptAt": "2026-12-26T21:54:46.978Z",
+    "lastSuccessAt": "2026-12-26T21:54:46.978Z",
+    "responseTimeMs": 317,
     "itemsFetched": 10,
     "newItems": 0,
     "consecutiveFailures": 0
@@ -372,9 +372,9 @@
   {
     "sourceId": "snyk-blog",
     "status": "healthy",
-    "lastAttemptAt": "2026-12-26T13:12:58.278Z",
-    "lastSuccessAt": "2026-12-26T13:12:58.278Z",
-    "responseTimeMs": 526,
+    "lastAttemptAt": "2026-12-26T21:54:46.978Z",
+    "lastSuccessAt": "2026-12-26T21:54:46.978Z",
+    "responseTimeMs": 366,
     "itemsFetched": 30,
     "newItems": 0,
     "consecutiveFailures": 0
@@ -382,19 +382,19 @@
   {
     "sourceId": "techcrunch",
     "status": "healthy",
-    "lastAttemptAt": "2026-12-26T13:12:58.278Z",
-    "lastSuccessAt": "2026-12-26T13:12:58.278Z",
-    "responseTimeMs": 101,
-    "itemsFetched": 0,
-    "newItems": 0,
+    "lastAttemptAt": "2026-12-26T21:54:46.978Z",
+    "lastSuccessAt": "2026-12-26T21:54:46.978Z",
+    "responseTimeMs": 118,
+    "itemsFetched": 20,
+    "newItems": 5,
     "consecutiveFailures": 0
   },
   {
     "sourceId": "tenable-blog",
     "status": "healthy",
-    "lastAttemptAt": "2026-12-26T13:12:58.278Z",
-    "lastSuccessAt": "2026-12-26T13:12:58.278Z",
-    "responseTimeMs": 208,
+    "lastAttemptAt": "2026-12-26T21:54:46.978Z",
+    "lastSuccessAt": "2026-12-26T21:54:46.978Z",
+    "responseTimeMs": 201,
     "itemsFetched": 10,
     "newItems": 0,
     "consecutiveFailures": 0
@@ -402,29 +402,29 @@
   {
     "sourceId": "thehackernews",
     "status": "healthy",
-    "lastAttemptAt": "2026-12-26T13:12:58.278Z",
-    "lastSuccessAt": "2026-12-26T13:12:58.278Z",
-    "responseTimeMs": 256,
+    "lastAttemptAt": "2026-12-26T21:54:46.978Z",
+    "lastSuccessAt": "2026-12-26T21:54:46.978Z",
+    "responseTimeMs": 310,
     "itemsFetched": 40,
-    "newItems": 2,
+    "newItems": 0,
     "consecutiveFailures": 0
   },
   {
     "sourceId": "theregister",
     "status": "healthy",
-    "lastAttemptAt": "2026-12-26T13:12:58.278Z",
-    "lastSuccessAt": "2026-12-26T13:12:58.278Z",
-    "responseTimeMs": 705,
+    "lastAttemptAt": "2026-12-26T21:54:46.978Z",
+    "lastSuccessAt": "2026-12-26T21:54:46.978Z",
+    "responseTimeMs": 547,
     "itemsFetched": 40,
-    "newItems": 1,
+    "newItems": 0,
     "consecutiveFailures": 0
   },
   {
     "sourceId": "thoughtworks-insights",
     "status": "healthy",
-    "lastAttemptAt": "2026-12-26T13:12:58.278Z",
-    "lastSuccessAt": "2026-12-26T13:12:58.278Z",
-    "responseTimeMs": 318,
+    "lastAttemptAt": "2026-12-26T21:54:46.978Z",
+    "lastSuccessAt": "2026-12-26T21:54:46.978Z",
+    "responseTimeMs": 243,
     "itemsFetched": 0,
     "newItems": 0,
     "consecutiveFailures": 0
@@ -432,19 +432,19 @@
   {
     "sourceId": "venturebeat",
     "status": "error",
-    "lastAttemptAt": "2026-12-26T13:12:58.278Z",
+    "lastAttemptAt": "2026-12-26T21:54:46.978Z",
     "lastSuccessAt": "2026-09-03T18:56:38.179Z",
     "itemsFetched": 0,
     "newItems": 0,
-    "consecutiveFailures": 340,
+    "consecutiveFailures": 341,
     "lastError": "HTTP 429 for https:[path]"
   },
   {
     "sourceId": "wiz-blog",
     "status": "healthy",
-    "lastAttemptAt": "2026-12-26T13:12:58.278Z",
-    "lastSuccessAt": "2026-12-26T13:12:58.278Z",
-    "responseTimeMs": 147,
+    "lastAttemptAt": "2026-12-26T21:54:46.978Z",
+    "lastSuccessAt": "2026-12-26T21:54:46.978Z",
+    "responseTimeMs": 133,
     "itemsFetched": 30,
     "newItems": 0,
     "consecutiveFailures": 0
