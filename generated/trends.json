@@ -21,8 +21,8 @@
     "score": 41,
     "status": "stable",
     "articleCount": 64,
-    "previousArticleCount": 94,
-    "growthRate": -32,
+    "previousArticleCount": 92,
+    "growthRate": -30,
     "distinctSourceCount": 23,
     "leadingSourceIds": [
       "techcrunch",
@@ -197,18 +197,17 @@
     "timeframe": "24h",
     "score": 53,
     "status": "rising",
-    "articleCount": 3,
-    "previousArticleCount": 18,
-    "growthRate": -83,
+    "articleCount": 2,
+    "previousArticleCount": 13,
+    "growthRate": -85,
     "distinctSourceCount": 2,
     "leadingSourceIds": [
-      "infoq",
-      "techcrunch"
+      "techcrunch",
+      "infoq"
     ],
     "relatedArticleIds": [
       "b41328d61c54e820632350440d9d929af2ccc320f5814c4aea281292962d0495",
-      "84ece1eca718adfd7823698640739925e9f280b5f5604925c8f3fad7f20bf590",
-      "0f61f03871cb6415c6bdc7e5901d068afc42388e1c2be727fe7d3fdd369039a8"
+      "42508ba3872b5b280d9583c167a62ac3c2e117b270e28707ec037f0810cca39c"
     ]
   },
   {
@@ -218,9 +217,9 @@
     "timeframe": "30d",
     "score": 77,
     "status": "emerging",
-    "articleCount": 901,
-    "previousArticleCount": 1022,
-    "growthRate": -12,
+    "articleCount": 900,
+    "previousArticleCount": 1010,
+    "growthRate": -11,
     "distinctSourceCount": 40,
     "leadingSourceIds": [
       "techcrunch",
@@ -245,16 +244,16 @@
     "label": "Artificial intelligence",
     "keywordId": "artificial-intelligence",
     "timeframe": "7d",
-    "score": 71,
+    "score": 70,
     "status": "emerging",
     "articleCount": 128,
-    "previousArticleCount": 242,
+    "previousArticleCount": 241,
     "growthRate": -47,
     "distinctSourceCount": 22,
     "leadingSourceIds": [
       "techcrunch",
-      "theregister",
-      "thehackernews"
+      "infoq",
+      "theregister"
     ],
     "relatedArticleIds": [
       "f03cc2c0be5aefc65c95b07de94457a28133bd29f7c00bf153efab9c8b74809b",
@@ -386,20 +385,19 @@
     "label": "Cybersecurity",
     "keywordId": "cybersecurity",
     "timeframe": "24h",
-    "score": 63,
+    "score": 62,
     "status": "rising",
-    "articleCount": 3,
-    "previousArticleCount": 4,
-    "growthRate": -25,
+    "articleCount": 2,
+    "previousArticleCount": 3,
+    "growthRate": -33,
     "distinctSourceCount": 2,
     "leadingSourceIds": [
-      "thehackernews",
-      "sentinelone-blog"
+      "sentinelone-blog",
+      "thehackernews"
     ],
     "relatedArticleIds": [
       "88a422e4fb72240d7fdae5253bc8461337249291e0c7394b643fd03afa7a6df0",
-      "b06e0d0936265cd6b40d2c6ee48dc7727858091b257269b46692d163fff6e358",
-      "1a034c3c76a420e8c96fd4e477d8be50db06060b48284455ffb6198e1c880622"
+      "b06e0d0936265cd6b40d2c6ee48dc7727858091b257269b46692d163fff6e358"
     ]
   },
   {
@@ -409,9 +407,9 @@
     "timeframe": "30d",
     "score": 48,
     "status": "rising",
-    "articleCount": 110,
-    "previousArticleCount": 111,
-    "growthRate": -1,
+    "articleCount": 109,
+    "previousArticleCount": 108,
+    "growthRate": 1,
     "distinctSourceCount": 16,
     "leadingSourceIds": [
       "thehackernews",
@@ -436,11 +434,11 @@
     "label": "Cybersecurity",
     "keywordId": "cybersecurity",
     "timeframe": "7d",
-    "score": 49,
+    "score": 48,
     "status": "rising",
-    "articleCount": 25,
-    "previousArticleCount": 28,
-    "growthRate": -11,
+    "articleCount": 24,
+    "previousArticleCount": 29,
+    "growthRate": -17,
     "distinctSourceCount": 7,
     "leadingSourceIds": [
       "thehackernews",
@@ -558,10 +556,10 @@
     "keywordId": "digital-sovereignty",
     "timeframe": "24h",
     "score": 0,
-    "status": "declining",
+    "status": "stable",
     "articleCount": 0,
-    "previousArticleCount": 2,
-    "growthRate": -100,
+    "previousArticleCount": 0,
+    "growthRate": null,
     "distinctSourceCount": 0,
     "leadingSourceIds": [],
     "relatedArticleIds": []
@@ -618,25 +616,29 @@
     "label": "Generative AI",
     "keywordId": "generative-ai",
     "timeframe": "24h",
-    "score": 0,
+    "score": 43,
     "status": "stable",
-    "articleCount": 0,
+    "articleCount": 1,
     "previousArticleCount": 0,
     "growthRate": null,
-    "distinctSourceCount": 0,
-    "leadingSourceIds": [],
-    "relatedArticleIds": []
+    "distinctSourceCount": 1,
+    "leadingSourceIds": [
+      "infoq"
+    ],
+    "relatedArticleIds": [
+      "42508ba3872b5b280d9583c167a62ac3c2e117b270e28707ec037f0810cca39c"
+    ]
   },
   {
     "id": "generative-ai-30d",
     "label": "Generative AI",
     "keywordId": "generative-ai",
     "timeframe": "30d",
-    "score": 50,
+    "score": 51,
     "status": "rising",
     "articleCount": 37,
-    "previousArticleCount": 27,
-    "growthRate": 37,
+    "previousArticleCount": 26,
+    "growthRate": 42,
     "distinctSourceCount": 15,
     "leadingSourceIds": [
       "infoq",
@@ -661,21 +663,22 @@
     "label": "Generative AI",
     "keywordId": "generative-ai",
     "timeframe": "7d",
-    "score": 28,
+    "score": 31,
     "status": "stable",
-    "articleCount": 3,
+    "articleCount": 4,
     "previousArticleCount": 6,
-    "growthRate": -50,
+    "growthRate": -33,
     "distinctSourceCount": 3,
     "leadingSourceIds": [
-      "thehackernews",
       "infoq",
+      "thehackernews",
       "cisco-blogs"
     ],
     "relatedArticleIds": [
       "02c455e249e08c9af7aa025b65f93861141d77d8abc61613c89c482732d7faf2",
       "11b09475ac19536f82ddc2b5921bdf8574d5ccc0af0739d4f2dd9e7b964d0c9a",
-      "434228ccbaaffc2860f8f389b22e7f41858a17d62b25abd9e13f14e5b10c6646"
+      "434228ccbaaffc2860f8f389b22e7f41858a17d62b25abd9e13f14e5b10c6646",
+      "42508ba3872b5b280d9583c167a62ac3c2e117b270e28707ec037f0810cca39c"
     ]
   },
   {
@@ -834,10 +837,10 @@
     "keywordId": "ransomware",
     "timeframe": "24h",
     "score": 0,
-    "status": "declining",
+    "status": "stable",
     "articleCount": 0,
-    "previousArticleCount": 1,
-    "growthRate": -100,
+    "previousArticleCount": 0,
+    "growthRate": null,
     "distinctSourceCount": 0,
     "leadingSourceIds": [],
     "relatedArticleIds": []
