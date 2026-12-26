@@ -862,7 +862,7 @@
       "artificial-intelligence"
     ],
     "tagMatchedIds": [],
-    "relevanceScore": 32
+    "relevanceScore": 29
   },
   {
     "id": "0401be39ef302d4a61bdf4772fb18a60535a8932e4b4d53f9ec00411b3109289",
@@ -2127,13 +2127,13 @@
     "sourceCategory": "cybersecurity",
     "publishedAt": "2026-12-25T04:49:21.000Z",
     "discoveredAt": "2026-12-25T06:09:06.367Z",
-    "summary": "Zero-day vulnerabilities in PaperCut NG/MF are being exploited in targeted attacks on internet-facing servers. Fixes are scheduled for December 28, and PaperCut advises customers to block internet access to these servers until then. Key takeaways PaperCut says it knows of targeted attacks on internet-facing NG/MF…",
+    "summary": "Zero-day vulnerabilities in PaperCut NG/MF are being exploited in targeted attacks on internet-facing servers. Fixes are scheduled for December 28, and PaperCut advises customers to block internet access to these servers until then. Change log Update December 25: The blog has been updated to include Tenable plugins…",
     "imageUrl": "https://www.tenable.com/sites/default/files/images/articles/papercut-ng-mf-zero-day-vulnerabilities-exploited.png",
     "language": "en",
     "tags": [],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
-    "relevanceScore": 16
+    "relevanceScore": 13
   },
   {
     "id": "0a1e204eba1eefb0704d42c3974c275edf220351a5e9108bc14be028c5862723",
@@ -3040,16 +3040,16 @@
     "tags": [
       "Management",
       "Transcripts",
-      "Prioritization",
+      "Refactoring",
       "QCon London 2026",
+      "Prioritization",
       "Code Generation",
       "Technical Debt",
-      "Refactoring",
-      "Architecture",
-      "Artificial Intelligence",
       "Leadership",
-      "Culture & Methods",
-      "Development"
+      "Artificial Intelligence",
+      "Architecture",
+      "Development",
+      "Architecture & Design"
     ],
     "matchedKeywordIds": [
       "artificial-intelligence"
@@ -3623,7 +3623,7 @@
     "tagMatchedIds": [
       "artificial-intelligence"
     ],
-    "relevanceScore": 48
+    "relevanceScore": 45
   },
   {
     "id": "1275d9a358d9f7db2ddaed1bd6b2241c6f5b4944d216063c4f5b71bfe1ad5237",
@@ -6444,12 +6444,12 @@
     "imageUrl": "https://res.infoq.com/news/2026/12/databricks-software-factory/en/headerimage/header-1797977264978.jpeg",
     "language": "en",
     "tags": [
-      "QCon AI New York 2026",
       "Agentic AI Architecture",
-      "AI",
-      "ML & Data Engineering",
+      "QCon AI New York 2026",
+      "Development",
       "Architecture & Design",
-      "Development"
+      "AI",
+      "ML & Data Engineering"
     ],
     "matchedKeywordIds": [
       "artificial-intelligence"
@@ -8208,7 +8208,7 @@
     "sourceCategory": "cybersecurity",
     "publishedAt": "2026-12-25T08:58:32.000Z",
     "discoveredAt": "2026-12-25T13:54:24.455Z",
-    "summary": "Google Security disclosed a backdoor in anacron, a Linux job scheduler packaged by Debian, that can run one specific payload as root. Affected versions reached Kali Linux and shipped with Ubuntu 26.10 Desktop. Debian's stable releases and Ubuntu's LTS releases are not affected. Key takeaways CVE-2026-159651 is a…",
+    "summary": "Google Security disclosed a backdoor in anacron, a Linux job scheduler packaged by Debian, that can run one specific payload as root. Affected versions reached Kali Linux and shipped with Ubuntu 26.10 Desktop. Debian’s stable releases and Ubuntu’s LTS releases are not affected. Change log Update December 25: The blog…",
     "imageUrl": "https://www.tenable.com/sites/default/files/images/articles/cve-2026-159651-anacron-supply-chain-backdoor.png",
     "language": "en",
     "tags": [],
@@ -9456,7 +9456,7 @@
     ],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
-    "relevanceScore": 14
+    "relevanceScore": 11
   },
   {
     "id": "2e28d4a22d5803d165a53298cdd7523987ab4cfc3a08002077595834fc38c0d7",
@@ -11015,12 +11015,12 @@
     "imageUrl": "https://res.infoq.com/news/2026/12/skullet-skeleton-loader-react/en/headerimage/generatedHeaderImage-1798014100855.jpg",
     "language": "en",
     "tags": [
-      "Vue.js",
-      "TypeScript",
       "Svelte",
-      "React",
+      "TypeScript",
+      "Vue.js",
       "JavaScript",
       "Web Development",
+      "React",
       "Development"
     ],
     "matchedKeywordIds": [],
@@ -14693,16 +14693,16 @@
     "imageUrl": "https://res.infoq.com/news/2026/12/aurora-database-cluster-groups/en/headerimage/generatedHeaderImage-1797707525184.jpg",
     "language": "en",
     "tags": [
-      "Amazon RDS",
-      "MySQL",
       "Sharding",
-      "Postgres",
-      "Relational Databases",
       "AWS",
+      "MySQL",
+      "Postgres",
       "Cloud",
+      "Amazon RDS",
+      "Relational Databases",
+      "Architecture & Design",
       "AI",
-      "ML & Data Engineering",
-      "Architecture & Design"
+      "ML & Data Engineering"
     ],
     "matchedKeywordIds": [],
     "tagMatchedIds": [
@@ -15208,7 +15208,7 @@
     "tagMatchedIds": [
       "artificial-intelligence"
     ],
-    "relevanceScore": 45
+    "relevanceScore": 42
   },
   {
     "id": "491ca8157d3b32635963a603f5022ceffe394f29b9c8e91d61acfc6cb8e04a1f",
@@ -15235,6 +15235,37 @@
       "artificial-intelligence"
     ],
     "relevanceScore": 13
+  },
+  {
+    "id": "492c8d2e759cab67f2def95ea43e4dd9c9dffa0e4013c464c88ab766a0ef98b7",
+    "title": "AWS Introduces Usage-Based EBS Storage and Multi-AZ Volumes",
+    "url": "https://www.infoq.com/news/2026/12/aws-ebs-adaptive-volumes/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "canonicalUrl": "https://www.infoq.com/news/2026/12/aws-ebs-adaptive-volumes",
+    "sourceId": "infoq",
+    "sourceName": "InfoQ",
+    "company": "InfoQ",
+    "sourceCategory": "media",
+    "publishedAt": "2026-12-26T05:09:00.000Z",
+    "discoveredAt": "2026-12-26T05:58:31.211Z",
+    "summary": "AWS has introduced two new features for Amazon EBS: Adaptive Volumes (gp3a and io2a), which charge based on the actual data stored rather than provisioned capacity, reducing storage costs for underutilized volumes. Multi-AZ volumes synchronously replicate data across two Availability Zones, providing zero data loss…",
+    "imageUrl": "https://res.infoq.com/news/2026/12/aws-ebs-adaptive-volumes/en/headerimage/generatedHeaderImage-1797174792261.jpg",
+    "language": "en",
+    "tags": [
+      "Elastic Block Storage",
+      "Cloud Architecture",
+      "AWS",
+      "Cloud",
+      "Elasticity",
+      "Availability",
+      "FinOps",
+      "DevOps",
+      "Architecture & Design"
+    ],
+    "matchedKeywordIds": [],
+    "tagMatchedIds": [
+      "devsecops"
+    ],
+    "relevanceScore": 14
   },
   {
     "id": "492f9b46b46e28d3ce7da650cfe723e568f7a885244d3caff6d97849009a0a81",
@@ -16640,7 +16671,7 @@
       "artificial-intelligence"
     ],
     "tagMatchedIds": [],
-    "relevanceScore": 32
+    "relevanceScore": 29
   },
   {
     "id": "4fad988d940cbbef6095f516462f9f86c116ece3375a44b8087ca39cf8a515d9",
@@ -21280,7 +21311,7 @@
     ],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
-    "relevanceScore": 16
+    "relevanceScore": 13
   },
   {
     "id": "62f2a6ec947ce4125830cd2e256b350ca2854fbb301159d8c1baf232fff6a586",
@@ -22103,7 +22134,7 @@
     "tagMatchedIds": [
       "artificial-intelligence"
     ],
-    "relevanceScore": 30
+    "relevanceScore": 27
   },
   {
     "id": "66280944f583c07418e13422e9fb8f31a879c2ad3b29d6146f9d5e7db0eec7d5",
@@ -26750,7 +26781,7 @@
     ],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
-    "relevanceScore": 13
+    "relevanceScore": 10
   },
   {
     "id": "7bbbb31517cedfc78a02472e6ac2c5250c3579b72b18011a18bf123b10d4b541",
@@ -26982,7 +27013,7 @@
       "artificial-intelligence"
     ],
     "tagMatchedIds": [],
-    "relevanceScore": 32
+    "relevanceScore": 29
   },
   {
     "id": "7ca703c93895d4ea3a409d845b7d92d62a2516a8de73834162cfa92a29d8f9af",
@@ -28557,16 +28588,16 @@
     "imageUrl": "https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg",
     "language": "en",
     "tags": [
-      "S3",
+      "Data Lake",
       "Java",
       "AI Coding",
-      "Performance & Scalability",
       "Apache Parquet",
-      "Data Lake",
-      "AI",
-      "ML & Data Engineering",
+      "S3",
+      "Performance & Scalability",
       "Architecture & Design",
-      "Development"
+      "Development",
+      "AI",
+      "ML & Data Engineering"
     ],
     "matchedKeywordIds": [
       "artificial-intelligence"
@@ -30091,11 +30122,11 @@
     "imageUrl": "https://res.infoq.com/news/2026/12/microsoft-winapp-cli-09/en/headerimage/generatedHeaderImage-1798055406893.jpg",
     "language": "en",
     "tags": [
-      ".NET Core",
       ".NET 10",
+      ".NET Core",
       ".NET 9",
-      ".NET",
       ".NET 11",
+      ".NET",
       "Development"
     ],
     "matchedKeywordIds": [],
@@ -32119,7 +32150,7 @@
     ],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
-    "relevanceScore": 13
+    "relevanceScore": 10
   },
   {
     "id": "97968dfa9470279c82b0d132b961c2ca51ed52bddc29c24814540276c444710e",
@@ -33922,7 +33953,7 @@
       "artificial-intelligence"
     ],
     "tagMatchedIds": [],
-    "relevanceScore": 30
+    "relevanceScore": 27
   },
   {
     "id": "a05132543a45826558897604d27e13ca29c9279cb83c4c227c1790ebfe67e8e7",
@@ -34180,7 +34211,7 @@
       "agentic-ai",
       "artificial-intelligence"
     ],
-    "relevanceScore": 33
+    "relevanceScore": 30
   },
   {
     "id": "a1aca16857ec81b8234cc947acda65c714405c4b7f3b0ef74943401b68b74f5e",
@@ -37510,6 +37541,25 @@
       "cybersecurity",
       "data-protection-privacy"
     ],
+    "relevanceScore": 13
+  },
+  {
+    "id": "b1b86a7fbec937cba901c49591780aa14d46f2223a5cfd29f0e5f40a705c866b",
+    "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+    "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+    "canonicalUrl": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+    "sourceId": "thehackernews",
+    "sourceName": "The Hacker News",
+    "company": "The Hacker News",
+    "sourceCategory": "media",
+    "publishedAt": "2026-12-25T22:10:54.000Z",
+    "discoveredAt": "2026-12-26T05:58:31.211Z",
+    "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long effort, dubbed Operation HAECHI-VII, took place between July and November 2026 and targeted various…",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha71F6gEIq3KLJzbk5w4PMcjDpVN5Dx6Lf_dwRSQZfAg-78sWmGbcYJdefTaZXK70mWMKnATdcLr0WIwnetOghUVFI3lL1WRd7lrTomhy59uT5__oADJLWPXEv5mbVo7wyMzHBIDYGACCKrZlp3WLGZyz_aFJCdD3sgv02YSgYPxIS1nOdsJaGvbTPTr5H/s1600/1000132574.png",
+    "language": "en",
+    "tags": [],
+    "matchedKeywordIds": [],
+    "tagMatchedIds": [],
     "relevanceScore": 16
   },
   {
@@ -37980,7 +38030,7 @@
     "tagMatchedIds": [
       "artificial-intelligence"
     ],
-    "relevanceScore": 45
+    "relevanceScore": 42
   },
   {
     "id": "b3c8df720cee7c1597497bceae8575142775cef8d1ff5e00941efaad35cf0597",
@@ -38074,6 +38124,36 @@
     "relevanceScore": 16
   },
   {
+    "id": "b41328d61c54e820632350440d9d929af2ccc320f5814c4aea281292962d0495",
+    "title": "2026 was the year AI pace-quitting became a thing",
+    "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+    "canonicalUrl": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing",
+    "sourceId": "techcrunch",
+    "sourceName": "TechCrunch",
+    "company": "TechCrunch",
+    "sourceCategory": "media",
+    "publishedAt": "2026-12-25T23:25:29.000Z",
+    "discoveredAt": "2026-12-26T05:58:31.211Z",
+    "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+    "language": "en",
+    "tags": [
+      "AI",
+      "Government & Policy",
+      "ai safety",
+      "Anthropic",
+      "google deepmind",
+      "OpenAI"
+    ],
+    "matchedKeywordIds": [
+      "artificial-intelligence"
+    ],
+    "tagMatchedIds": [
+      "ai-security",
+      "artificial-intelligence"
+    ],
+    "relevanceScore": 48
+  },
+  {
     "id": "b42acdc6afca5f30a2be7478aba704d794e3766e7e9098d2cc218396f12c033f",
     "title": "The Commodore Callback is the coolest and most functional flip phone",
     "url": "https://techcrunch.com/2026/12/08/the-commodore-callback-is-the-coolest-and-most-functional-flip-phone/",
@@ -38125,6 +38205,29 @@
       "generative-ai"
     ],
     "relevanceScore": 8
+  },
+  {
+    "id": "b45f6d284ed2ea57e85067df64cad3c155bca38874d0f40d22f71d34d8ff632f",
+    "title": "A look back at the European unicorns of 2026",
+    "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
+    "canonicalUrl": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026",
+    "sourceId": "techcrunch",
+    "sourceName": "TechCrunch",
+    "company": "TechCrunch",
+    "sourceCategory": "media",
+    "publishedAt": "2026-12-25T23:45:00.000Z",
+    "discoveredAt": "2026-12-26T05:58:31.211Z",
+    "summary": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
+    "language": "en",
+    "tags": [
+      "Fundraising",
+      "Startups",
+      "evergreens",
+      "unicorns"
+    ],
+    "matchedKeywordIds": [],
+    "tagMatchedIds": [],
+    "relevanceScore": 16
   },
   {
     "id": "b4630c6f8c34f2dd4f3c995b69824b243538e3e750c4cd78d8abe52615141431",
@@ -38522,7 +38625,7 @@
     ],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
-    "relevanceScore": 13
+    "relevanceScore": 10
   },
   {
     "id": "b63be8ae138dbd99f726b2adb8ca8c2a01966b090888b4fb02fe5f3afb6aca2d",
@@ -38737,12 +38840,12 @@
     "imageUrl": "https://res.infoq.com/news/2026/12/openfrognano-4b-coding-agent/en/headerimage/openfrognano-4b-1798142675192.jpeg",
     "language": "en",
     "tags": [
-      "AI coding agents",
       "Large language models",
+      "AI coding agents",
       "AI Harness",
+      "Development",
       "AI",
-      "ML & Data Engineering",
-      "Development"
+      "ML & Data Engineering"
     ],
     "matchedKeywordIds": [],
     "tagMatchedIds": [
@@ -39155,8 +39258,8 @@
     "imageUrl": "https://res.infoq.com/news/2026/12/claude-code-playbook/en/headerimage/generatedHeaderImage-1798026589820.jpg",
     "language": "en",
     "tags": [
-      "AI coding agents",
       "Claude",
+      "AI coding agents",
       "Best Practices",
       "Development"
     ],
@@ -39294,7 +39397,7 @@
       "cybersecurity"
     ],
     "tagMatchedIds": [],
-    "relevanceScore": 33
+    "relevanceScore": 30
   },
   {
     "id": "b9ccc82edf434c203effea2c604e2fe0c5834deded7a886550d2c64b335df38c",
@@ -39670,25 +39773,23 @@
     "imageUrl": "https://res.infoq.com/articles/architecture-trends-2026/en/headerimage/architecture-design-graph-2026-1797936302627.jpg",
     "language": "en",
     "tags": [
-      "Green Software",
-      "AI Assisted Coding",
-      "Cell-Based Architecture",
-      "Context Engineering",
-      "Spec Driven Development",
-      "Sociotechnical Architecture",
-      "Privacy",
-      "Architecture Decision Records",
-      "Large language models",
-      "Model Context Protocol (MCP)",
+      "InfoQ Trends Report",
       "Quantum Computing",
-      "OpenTelemetry"
+      "Retrieval-Augmented Generation",
+      "Micro Frontends",
+      "Durable Execution",
+      "OpenTelemetry",
+      "InfoQ Trends Report 2026",
+      "Modular Monolith",
+      "Architecture as Code",
+      "Spec Driven Development",
+      "Agentic AI Architecture",
+      "AI Harness"
     ],
     "matchedKeywordIds": [
       "artificial-intelligence"
     ],
     "tagMatchedIds": [
-      "data-protection-privacy",
-      "generative-ai",
       "post-quantum-cryptography"
     ],
     "relevanceScore": 28
@@ -46097,18 +46198,18 @@
     "imageUrl": "https://res.infoq.com/news/2026/12/testing-AI-systems/en/headerimage/header-1797858314418.jpg",
     "language": "en",
     "tags": [
-      "Metrics",
-      "Testing",
-      "Monitoring",
-      "Risk",
-      "Agile Conferences",
-      "Agile",
-      "Patterns and Practices",
       "Statistics",
+      "Agile",
+      "Testing",
+      "Agile Conferences",
+      "Risk",
+      "Patterns and Practices",
+      "Monitoring",
       "Agile Practices",
+      "Metrics",
       "Artificial Intelligence",
-      "Culture & Methods",
-      "Development"
+      "Development",
+      "Culture & Methods"
     ],
     "matchedKeywordIds": [
       "artificial-intelligence"
@@ -47936,7 +48037,7 @@
     "tags": [],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
-    "relevanceScore": 12
+    "relevanceScore": 9
   },
   {
     "id": "e11445e2e26af9f6db17789b763cdd722fe56856c0fc1512eb6fa97f7de715cf",
@@ -50913,7 +51014,7 @@
     "tagMatchedIds": [
       "artificial-intelligence"
     ],
-    "relevanceScore": 33
+    "relevanceScore": 30
   },
   {
     "id": "f052391d4d42d6975e68e905c933685632bbcb315c878f1a64bae6aa6ecee897",
@@ -51737,17 +51838,17 @@
     "imageUrl": "https://res.infoq.com/news/2026/12/exact-cross-platform-apps/en/headerimage/google-gemma-scope-2-1798058309810.jpeg",
     "language": "en",
     "tags": [
-      "MacOS",
-      "AI coding agents",
-      "Rust",
+      "Android",
       "Cross Platform",
-      "React",
-      "Linux",
+      "MacOS",
       "Mobile",
       "Windows",
-      "Android",
-      "React Native",
+      "Linux",
       "iOS",
+      "Rust",
+      "AI coding agents",
+      "React",
+      "React Native",
       "Architecture & Design"
     ],
     "matchedKeywordIds": [
@@ -51919,16 +52020,16 @@
     "imageUrl": "https://res.infoq.com/news/2026/12/hashicorp-terraform-ibm-concert/en/headerimage/generatedHeaderImage-1797333856340.jpg",
     "language": "en",
     "tags": [
-      "Hashicorp",
-      "AI Security",
-      "Terraform",
+      "IBM",
       "AI Policy",
       "Policy as Code",
-      "IBM",
+      "Terraform",
+      "AI Security",
+      "Hashicorp",
       "Infrastructure as Code",
+      "DevOps",
       "AI",
-      "ML & Data Engineering",
-      "DevOps"
+      "ML & Data Engineering"
     ],
     "matchedKeywordIds": [],
     "tagMatchedIds": [
@@ -52179,14 +52280,14 @@
     "imageUrl": "https://res.infoq.com/presentations/operationalizing-sboms-eu-cra-compliance/en/mediumimage/medium-1795610013967.jpeg",
     "language": "en",
     "tags": [
-      "Continuous Integration",
-      "DevSecOps",
-      "Governance",
-      "Compliance",
-      "QCon London 2026",
       "Transcripts",
-      "Software Supply Chain",
+      "DevSecOps",
+      "Compliance",
+      "Continuous Integration",
+      "QCon London 2026",
+      "Governance",
       "Continuous Delivery",
+      "Software Supply Chain",
       "DevOps",
       "Architecture & Design",
       "Development",
@@ -53849,7 +53950,7 @@
     "tagMatchedIds": [
       "artificial-intelligence"
     ],
-    "relevanceScore": 35
+    "relevanceScore": 32
   },
   {
     "id": "fe5c5e3930d6ec3b67c936f3cc0c74c78c872d046c7cc3ffd6ae6032d8aae256",
@@ -54125,7 +54226,7 @@
       "artificial-intelligence"
     ],
     "tagMatchedIds": [],
-    "relevanceScore": 38
+    "relevanceScore": 35
   },
   {
     "id": "ff7299a6206c7f6c60c816ebce39bc52941760cd2765f5a2b1b943c697f302c2",
