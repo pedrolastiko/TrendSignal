@@ -3,20 +3,27 @@
     "sourceId": "aws-news-blog",
     "knownUrls": [],
     "consecutiveFailures": 0,
-    "lastAttemptAt": "2026-12-28T06:43:54.670Z",
-    "lastSuccessAt": "2026-12-28T06:43:54.670Z"
+    "lastAttemptAt": "2026-12-28T22:32:12.182Z",
+    "lastSuccessAt": "2026-12-28T22:32:12.182Z"
   },
   {
     "sourceId": "bearingpoint-insights",
     "knownUrls": [],
-    "consecutiveFailures": 7,
-    "lastAttemptAt": "2026-12-28T06:43:54.670Z",
+    "consecutiveFailures": 8,
+    "lastAttemptAt": "2026-12-28T22:32:12.182Z",
     "lastSuccessAt": "2026-12-25T22:58:52.316Z",
     "lastError": "HTTP 503 for https://www.bearingpoint.com/sitemap.xml"
   },
   {
     "sourceId": "bleepingcomputer",
     "knownUrls": [
+      "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage",
+      "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks",
+      "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach",
+      "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash",
+      "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january",
+      "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions",
+      "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack",
       "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers",
       "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers",
       "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack",
@@ -24,18 +31,11 @@
       "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51",
       "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux",
       "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people",
-      "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers",
-      "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks",
-      "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw",
-      "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords",
-      "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records",
-      "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers",
-      "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems",
-      "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards"
+      "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers"
     ],
     "consecutiveFailures": 0,
-    "lastAttemptAt": "2026-12-28T06:43:54.670Z",
-    "lastSuccessAt": "2026-12-28T06:43:54.670Z"
+    "lastAttemptAt": "2026-12-28T22:32:12.182Z",
+    "lastSuccessAt": "2026-12-28T22:32:12.182Z"
   },
   {
     "sourceId": "capgemini-blog",
@@ -52,19 +52,20 @@
       "https://www.capgemini.com/insights/expert-perspectives/when-your-biggest-customers-agent-calls-can-your-operations-keep-up"
     ],
     "consecutiveFailures": 0,
-    "lastAttemptAt": "2026-12-28T06:43:54.670Z",
-    "lastSuccessAt": "2026-12-28T06:43:54.670Z"
+    "lastAttemptAt": "2026-12-28T22:32:12.182Z",
+    "lastSuccessAt": "2026-12-28T22:32:12.182Z"
   },
   {
     "sourceId": "cgi-blog",
     "knownUrls": [],
     "consecutiveFailures": 0,
-    "lastAttemptAt": "2026-12-28T06:43:54.670Z",
-    "lastSuccessAt": "2026-12-28T06:43:54.670Z"
+    "lastAttemptAt": "2026-12-28T22:32:12.182Z",
+    "lastSuccessAt": "2026-12-28T22:32:12.182Z"
   },
   {
     "sourceId": "checkpoint-blog",
     "knownUrls": [
+      "https://blog.checkpoint.com/exposure-management/cloaked-shopping-scam-hides-fake-stores-behind-ordinary-looking-ads",
       "https://blog.checkpoint.com/security/zero-day-response-and-safe-remediation-check-point",
       "https://blog.checkpoint.com/security/ransomware-as-a-business-model-inside-the-cybercrime-economy",
       "https://blog.checkpoint.com/security/would-you-hear-about-your-suppliers-breach-from-the-news-half-of-uk-security-leaders-say-yes",
@@ -73,19 +74,28 @@
       "https://blog.checkpoint.com/security/is-your-security-stack-really-in-sync",
       "https://blog.checkpoint.com/email-security/the-phish-that-passed-every-check-what-softseal-means-for-your-security-strategy",
       "https://blog.checkpoint.com/ai-security/ai-security-predictions-2027",
-      "https://blog.checkpoint.com/security/check-points-cybersecurity-predictions-2027-security-at-machine-speed-and-the-ten-shifts-cisos-and-boards-must-prepare-for",
-      "https://blog.checkpoint.com/security/zero-trust-is-not-enough-for-ai-security-how-agents-fail-together"
+      "https://blog.checkpoint.com/security/check-points-cybersecurity-predictions-2027-security-at-machine-speed-and-the-ten-shifts-cisos-and-boards-must-prepare-for"
     ],
     "consecutiveFailures": 0,
-    "lastAttemptAt": "2026-12-28T06:43:54.670Z",
-    "lastSuccessAt": "2026-12-28T06:43:54.670Z"
+    "lastAttemptAt": "2026-12-28T22:32:12.182Z",
+    "lastSuccessAt": "2026-12-28T22:32:12.182Z"
   },
   {
     "sourceId": "cisco-blogs",
-    "knownUrls": [],
+    "knownUrls": [
+      "https://blogs.cisco.com/learning/12-days-of-learning-2026-day-8",
+      "https://blogs.cisco.com/learning/12-days-of-learning-2026-day-7",
+      "https://blogs.cisco.com/learning/12-days-of-learning-2026-day-6",
+      "https://blogs.cisco.com/learning/12-days-of-learning-2026-day-5",
+      "https://blogs.cisco.com/learning/12-days-of-learning-2026-day-4",
+      "https://blogs.cisco.com/ai/notestradamus-notes-to-predict-closed-llm-behavior",
+      "https://blogs.cisco.com/ai/project-quarry-expands-to-detecting-memory-poisoning-in-ai-agents",
+      "https://blogs.cisco.com/learning/12-days-of-learning-2026-day-3",
+      "https://blogs.cisco.com/security/the-exploitation-gap-is-widening"
+    ],
     "consecutiveFailures": 0,
-    "lastAttemptAt": "2026-12-28T06:43:54.670Z",
-    "lastSuccessAt": "2026-12-28T06:43:54.670Z"
+    "lastAttemptAt": "2026-12-28T22:32:12.182Z",
+    "lastSuccessAt": "2026-12-28T22:32:12.182Z"
   },
   {
     "sourceId": "cloudflare-blog",
@@ -112,12 +122,13 @@
       "https://blog.cloudflare.com/ai-discovery"
     ],
     "consecutiveFailures": 0,
-    "lastAttemptAt": "2026-12-28T06:43:54.670Z",
-    "lastSuccessAt": "2026-12-28T06:43:54.670Z"
+    "lastAttemptAt": "2026-12-28T22:32:12.182Z",
+    "lastSuccessAt": "2026-12-28T22:32:12.182Z"
   },
   {
     "sourceId": "crowdstrike-blog",
     "knownUrls": [
+      "https://www.crowdstrike.com/en-us/blog/crowdstrike-leader-frost-radar-exposure-management",
       "https://www.crowdstrike.com/en-us/blog/artex-has-called-in-your-access-debt",
       "https://www.crowdstrike.com/en-us/blog/investigate-ai-threats-falcon-guardian-crowdstrike-mcp",
       "https://www.crowdstrike.com/en-us/blog/crowdstrike-cisa-logging-reference-architecture",
@@ -126,17 +137,17 @@
       "https://www.crowdstrike.com/en-us/blog/crowdstrike-openclaw-research-exposes-llm-self-enforced-security-limitations",
       "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-market-shaper-gartner-emerging-market-quadrant-ai-trism-services",
       "https://www.crowdstrike.com/en-us/blog/rise-of-artex-how-security-leaders-must-respond",
-      "https://www.crowdstrike.com/en-us/blog/crowdstrike-responds-to-exploitation-nemesiis",
-      "https://www.crowdstrike.com/en-us/blog/crowdstrike-and-carnegie-mellon-cylab-autonomous-cyber-defense"
+      "https://www.crowdstrike.com/en-us/blog/crowdstrike-responds-to-exploitation-nemesiis"
     ],
     "consecutiveFailures": 0,
-    "lastAttemptAt": "2026-12-28T06:43:54.670Z",
-    "lastSuccessAt": "2026-12-28T06:43:54.670Z"
+    "lastAttemptAt": "2026-12-28T22:32:12.182Z",
+    "lastSuccessAt": "2026-12-28T22:32:12.182Z"
   },
   {
     "sourceId": "darkreading",
     "knownUrls": [
       "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
+      "https://www.darkreading.com/threat-intelligence/cyber-crystal-ball-2026-expectation",
       "https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting",
       "https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk",
       "https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control",
@@ -174,33 +185,43 @@
       "https://www.darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365",
       "https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers",
       "https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks",
-      "https://www.darkreading.com/cyberattacks-data-breaches/stormbamboo-nepali-disaster-phish-tibetans",
-      "https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents"
+      "https://www.darkreading.com/cyberattacks-data-breaches/stormbamboo-nepali-disaster-phish-tibetans"
     ],
     "consecutiveFailures": 0,
-    "lastAttemptAt": "2026-12-28T06:43:54.670Z",
-    "lastSuccessAt": "2026-12-28T06:43:54.670Z"
+    "lastAttemptAt": "2026-12-28T22:32:12.182Z",
+    "lastSuccessAt": "2026-12-28T22:32:12.182Z"
   },
   {
     "sourceId": "databricks-blog",
-    "knownUrls": [],
+    "knownUrls": [
+      "https://www.databricks.com/blog/mind-gap-between-rocket-ships-and-reality",
+      "https://www.databricks.com/blog/insights-powered-diagnostics",
+      "https://www.databricks.com/blog/ai-insurance-underwriting-built-your-own-data",
+      "https://www.databricks.com/blog/multi-ai-databricks-2026-models-and-how-choose",
+      "https://www.databricks.com/blog/production-ml-agentic-era-2026-review",
+      "https://www.databricks.com/blog/using-lakebase-make-lakebase-more-reliable",
+      "https://www.databricks.com/blog/accelerating-full-text-search-lakehouse-search-optimization",
+      "https://www.databricks.com/blog/databricks-decisions-api-now-generally-available-28x-faster-and-10x-cheaper-frontier-llms",
+      "https://www.databricks.com/blog/how-we-swap-paxos-quorum-behind-every-lakebase-postgres-commit",
+      "https://www.databricks.com/blog/beyond-retrieval-improving-document-reasoning-databricks-and-nvidia"
+    ],
     "consecutiveFailures": 0,
-    "lastAttemptAt": "2026-12-28T06:43:54.670Z",
-    "lastSuccessAt": "2026-12-28T06:43:54.670Z"
+    "lastAttemptAt": "2026-12-28T22:32:12.182Z",
+    "lastSuccessAt": "2026-12-28T22:32:12.182Z"
   },
   {
     "sourceId": "deloitte-insights",
     "knownUrls": [],
     "consecutiveFailures": 0,
-    "lastAttemptAt": "2026-12-28T06:43:54.670Z",
-    "lastSuccessAt": "2026-12-28T06:43:54.670Z"
+    "lastAttemptAt": "2026-12-28T22:32:12.182Z",
+    "lastSuccessAt": "2026-12-28T22:32:12.182Z"
   },
   {
     "sourceId": "fortinet-blog",
     "knownUrls": [],
     "consecutiveFailures": 0,
-    "lastAttemptAt": "2026-12-28T06:43:54.670Z",
-    "lastSuccessAt": "2026-12-28T06:43:54.670Z"
+    "lastAttemptAt": "2026-12-28T22:32:12.182Z",
+    "lastSuccessAt": "2026-12-28T22:32:12.182Z"
   },
   {
     "sourceId": "fti-consulting-insights",
@@ -237,12 +258,13 @@
       "https://www.fticonsulting.com/insights/articles/human-intelligence-belongs-investigations-toolkit"
     ],
     "consecutiveFailures": 0,
-    "lastAttemptAt": "2026-12-28T06:43:54.670Z",
-    "lastSuccessAt": "2026-12-28T06:43:54.670Z"
+    "lastAttemptAt": "2026-12-28T22:32:12.182Z",
+    "lastSuccessAt": "2026-12-28T22:32:12.182Z"
   },
   {
     "sourceId": "github-blog",
     "knownUrls": [
+      "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack",
       "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
       "https://blog.github.com/open-source/git/highlights-from-git-2-98",
       "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day",
@@ -251,16 +273,16 @@
       "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective",
       "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks",
       "https://blog.github.com/security/update-on-the-may-2026-github-security-incident",
-      "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026",
-      "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing"
+      "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026"
     ],
     "consecutiveFailures": 0,
-    "lastAttemptAt": "2026-12-28T06:43:54.670Z",
-    "lastSuccessAt": "2026-12-28T06:43:54.670Z"
+    "lastAttemptAt": "2026-12-28T22:32:12.182Z",
+    "lastSuccessAt": "2026-12-28T22:32:12.182Z"
   },
   {
     "sourceId": "google-cloud-blog",
     "knownUrls": [
+      "https://cloud.google.com/blog/products/chrome-enterprise/celebrating-our-google-intelligent-endpoints-champions-and-partners",
       "https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month",
       "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-3-cloud-security-lessons-from-2026",
       "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
@@ -277,12 +299,11 @@
       "https://cloud.google.com/blog/products/devops-sre/automate-fault-experiments-with-cloud-workflows",
       "https://cloud.google.com/blog/topics/ai-infrastructure/scaling-agent-substrate-on-gke-1m-rl-sandboxes-in-28s",
       "https://cloud.google.com/blog/topics/developers-practitioners/from-24-hours-to-6-seconds-support-agents-with-adk-and-cloud-sql",
-      "https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud",
-      "https://cloud.google.com/blog/topics/public-sector/from-fragmented-to-fluid-connecting-data-to-build-the-agentic-future"
+      "https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud"
     ],
     "consecutiveFailures": 0,
-    "lastAttemptAt": "2026-12-28T06:43:54.670Z",
-    "lastSuccessAt": "2026-12-28T06:43:54.670Z"
+    "lastAttemptAt": "2026-12-28T22:32:12.182Z",
+    "lastSuccessAt": "2026-12-28T22:32:12.182Z"
   },
   {
     "sourceId": "huggingface-blog",
@@ -319,12 +340,18 @@
       "https://huggingface.co/blog/agent-evals-on-the-hub"
     ],
     "consecutiveFailures": 0,
-    "lastAttemptAt": "2026-12-28T06:43:54.670Z",
-    "lastSuccessAt": "2026-12-28T06:43:54.670Z"
+    "lastAttemptAt": "2026-12-28T22:32:12.182Z",
+    "lastSuccessAt": "2026-12-28T22:32:12.182Z"
   },
   {
     "sourceId": "infoq",
     "knownUrls": [
+      "https://www.infoq.com/news/2026/12/java-news-roundup-dec21-2026",
+      "https://www.infoq.com/news/2026/12/grab-merchant-data-resilience",
+      "https://www.infoq.com/news/2026/12/uber-failover-testing",
+      "https://www.infoq.com/news/2026/12/design-AI-interaction",
+      "https://www.infoq.com/articles/java-trends-report-2026",
+      "https://www.infoq.com/podcasts/java-trends-report-2026",
       "https://www.infoq.com/news/2026/12/lean-code-verification",
       "https://www.infoq.com/news/2026/12/android-cli-skills-updates",
       "https://www.infoq.com/news/2026/12/bend-formal-autoresearch-loops",
@@ -333,17 +360,11 @@
       "https://www.infoq.com/news/2026/12/netflix-ml-inference-platform",
       "https://www.infoq.com/news/2026/12/cloudflare-infire-rust-inference",
       "https://www.infoq.com/news/2026/12/cloudflare-radar-2026",
-      "https://www.infoq.com/news/2026/12/aws-ebs-adaptive-volumes",
-      "https://www.infoq.com/presentations/prioritizing-technical-debt-business-case",
-      "https://www.infoq.com/news/2026/12/aurora-database-cluster-groups",
-      "https://www.infoq.com/news/2026/12/java-parquet-writer",
-      "https://www.infoq.com/news/2026/12/openfrognano-4b-coding-agent",
-      "https://www.infoq.com/news/2026/12/hashicorp-terraform-ibm-concert",
-      "https://www.infoq.com/news/2026/12/testing-AI-systems"
+      "https://www.infoq.com/news/2026/12/aws-ebs-adaptive-volumes"
     ],
     "consecutiveFailures": 0,
-    "lastAttemptAt": "2026-12-28T06:43:54.670Z",
-    "lastSuccessAt": "2026-12-28T06:43:54.670Z"
+    "lastAttemptAt": "2026-12-28T22:32:12.182Z",
+    "lastSuccessAt": "2026-12-28T22:32:12.182Z"
   },
   {
     "sourceId": "lek-insights",
@@ -360,16 +381,17 @@
       "https://www.lek.com/insights/consumer-products/nothing-new-plma-look-again"
     ],
     "consecutiveFailures": 0,
-    "lastAttemptAt": "2026-12-28T06:43:54.670Z",
-    "lastSuccessAt": "2026-12-28T06:43:54.670Z"
+    "lastAttemptAt": "2026-12-28T22:32:12.182Z",
+    "lastSuccessAt": "2026-12-28T22:32:12.182Z"
   },
   {
     "sourceId": "mckinsey-insights",
     "knownUrls": [
+      "https://www.mckinsey.com/cn/our-insights/our-insights/five-ecommerce-trends-in-2027-how-agentic-ai-will-reshape-the-way-we-shop",
       "https://www.mckinsey.com/uk/our-insights/2026-the-year-in-charts-uk-edition",
-      "https://www.mckinsey.com/cn/our-insights/our-insights/chinese-fashion-brands-rise-from-domestic-champions-to-global-challengers",
       "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/leading-change-at-a-legacy-institution-lessons-from-the-world-bank",
       "https://www.mckinsey.com/mgi/our-research/economic-conditions-outlook",
+      "https://www.mckinsey.com/cn/our-insights/our-insights/chinese-fashion-brands-rise-from-domestic-champions-to-global-challengers",
       "https://www.mckinsey.com/industries/financial-services/our-insights/pricing-to-win-in-corporate-and-commercial-banking",
       "https://www.mckinsey.com/industries/financial-services/our-insights/beyond-the-balance-sheet-technology-is-reshaping-commercial-deposits",
       "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/how-agentic-modernization-can-break-the-tech-debt-spiral-to-enable-ai-at-scale",
@@ -384,9 +406,9 @@
       "https://www.mckinsey.com/featured-insights/insights-on-europe/podcasts-and-videos/europe-on-the-move-a-conversation-with-eqts-christian-sinding",
       "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/the-trust-imperative-getting-ai-era-financial-metrics-right",
       "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/rethinking-work-for-the-ai-era-a-conversation-with-ukgs-prakash-kota",
+      "https://www.mckinsey.com/capabilities/operations/our-insights/state-of-customer-care-2027-leaders-pull-ahead-in-race-to-agentic-value",
       "https://www.mckinsey.com/capabilities/m-and-a/our-insights/how-visma-is-building-a-software-business-for-the-ai-era",
       "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/a-new-way-to-forecast-and-shape-the-future",
-      "https://www.mckinsey.com/capabilities/operations/our-insights/state-of-customer-care-2027-leaders-pull-ahead-in-race-to-agentic-value",
       "https://www.mckinsey.com/quarterly/the-five-fifty/five-fifty-high-five-scrolling-through-2026",
       "https://www.mckinsey.com/industries/healthcare/our-insights/brian-g-donley-md-on-inspiring-purpose-and-embracing-innovation",
       "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/the-more-ai-can-do-the-more-purpose-matters",
@@ -394,40 +416,61 @@
       "https://www.mckinsey.com/industries/healthcare/our-insights/scaling-agentic-ai-across-the-healthcare-revenue-cycle",
       "https://www.mckinsey.com/industries/semiconductors/our-insights/supply-chain-resilience-in-a-semiconductor-powered-world",
       "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/how-ai-labs-at-salesforce-is-putting-ai-to-work-across-the-enterprise",
-      "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/the-future-of-marketing-unlocking-enterprise-growth-with-ai",
-      "https://www.mckinsey.com/mgi/our-research/business-value-and-disruption-from-ai"
+      "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/the-future-of-marketing-unlocking-enterprise-growth-with-ai"
     ],
     "consecutiveFailures": 0,
-    "lastAttemptAt": "2026-12-28T06:43:54.670Z",
-    "lastSuccessAt": "2026-12-28T06:43:54.670Z"
+    "lastAttemptAt": "2026-12-28T22:32:12.182Z",
+    "lastSuccessAt": "2026-12-28T22:32:12.182Z"
   },
   {
     "sourceId": "microsoft-blog",
     "knownUrls": [],
     "consecutiveFailures": 0,
-    "lastAttemptAt": "2026-12-28T06:43:54.670Z",
-    "lastSuccessAt": "2026-12-28T06:43:54.670Z"
+    "lastAttemptAt": "2026-12-28T22:32:12.182Z",
+    "lastSuccessAt": "2026-12-28T22:32:12.182Z"
   },
   {
     "sourceId": "microsoft-security-blog",
-    "knownUrls": [],
+    "knownUrls": [
+      "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal",
+      "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access",
+      "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js",
+      "https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex",
+      "https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks",
+      "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography",
+      "https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code",
+      "https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd",
+      "https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026",
+      "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds"
+    ],
     "consecutiveFailures": 0,
-    "lastAttemptAt": "2026-12-28T06:43:54.670Z",
-    "lastSuccessAt": "2026-12-28T06:43:54.670Z"
+    "lastAttemptAt": "2026-12-28T22:32:12.182Z",
+    "lastSuccessAt": "2026-12-28T22:32:12.182Z"
   },
   {
     "sourceId": "mistral-ai-news",
     "knownUrls": [],
     "consecutiveFailures": 0,
-    "lastAttemptAt": "2026-12-28T06:43:54.670Z",
-    "lastSuccessAt": "2026-12-28T06:43:54.670Z"
+    "lastAttemptAt": "2026-12-28T22:32:12.182Z",
+    "lastSuccessAt": "2026-12-28T22:32:12.182Z"
   },
   {
     "sourceId": "mit-technology-review",
-    "knownUrls": [],
+    "knownUrls": [
+      "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer",
+      "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027",
+      "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects",
+      "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock",
+      "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf",
+      "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border",
+      "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out",
+      "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records",
+      "https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars",
+      "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning"
+    ],
     "consecutiveFailures": 0,
-    "lastAttemptAt": "2026-12-28T06:43:54.670Z",
-    "lastSuccessAt": "2026-12-28T06:43:54.670Z"
+    "lastAttemptAt": "2026-12-28T22:32:12.182Z",
+    "lastSuccessAt": "2026-12-28T22:32:12.182Z"
   },
   {
     "sourceId": "mongodb-blog",
@@ -464,29 +507,48 @@
       "https://www.mongodb.com/company/blog/technical/diagnosing-mongodb-search-performance-with-atlas-metrics"
     ],
     "consecutiveFailures": 0,
-    "lastAttemptAt": "2026-12-28T06:43:54.670Z",
-    "lastSuccessAt": "2026-12-28T06:43:54.670Z"
+    "lastAttemptAt": "2026-12-28T22:32:12.182Z",
+    "lastSuccessAt": "2026-12-28T22:32:12.182Z"
   },
   {
     "sourceId": "nvidia-blog",
-    "knownUrls": [],
+    "knownUrls": [
+      "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents",
+      "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better",
+      "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity",
+      "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains",
+      "https://blogs.nvidia.com/blog/neurips-open-models-research",
+      "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer",
+      "https://blogs.nvidia.com/blog/grid-data-centers",
+      "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum",
+      "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare",
+      "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26",
+      "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian",
+      "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models",
+      "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security",
+      "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26",
+      "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai",
+      "https://blogs.nvidia.com/blog/wireless-networks-physical-ai",
+      "https://blogs.nvidia.com/blog/geonemo-open-toolkit",
+      "https://blogs.nvidia.com/blog/genesis-mission-fusion-research"
+    ],
     "consecutiveFailures": 0,
-    "lastAttemptAt": "2026-12-28T06:43:54.670Z",
-    "lastSuccessAt": "2026-12-28T06:43:54.670Z"
+    "lastAttemptAt": "2026-12-28T22:32:12.182Z",
+    "lastSuccessAt": "2026-12-28T22:32:12.182Z"
   },
   {
     "sourceId": "okta-blog",
     "knownUrls": [],
     "consecutiveFailures": 0,
-    "lastAttemptAt": "2026-12-28T06:43:54.670Z",
-    "lastSuccessAt": "2026-12-28T06:43:54.670Z"
+    "lastAttemptAt": "2026-12-28T22:32:12.182Z",
+    "lastSuccessAt": "2026-12-28T22:32:12.182Z"
   },
   {
     "sourceId": "oliver-wyman-insights",
     "knownUrls": [],
     "consecutiveFailures": 0,
-    "lastAttemptAt": "2026-12-28T06:43:54.670Z",
-    "lastSuccessAt": "2026-12-28T06:43:54.670Z"
+    "lastAttemptAt": "2026-12-28T22:32:12.182Z",
+    "lastSuccessAt": "2026-12-28T22:32:12.182Z"
   },
   {
     "sourceId": "openai-news",
@@ -523,19 +585,31 @@
       "https://openai.com/business/customer-stories/coderabbit-design-production-codex"
     ],
     "consecutiveFailures": 0,
-    "lastAttemptAt": "2026-12-28T06:43:54.670Z",
-    "lastSuccessAt": "2026-12-28T06:43:54.670Z"
+    "lastAttemptAt": "2026-12-28T22:32:12.182Z",
+    "lastSuccessAt": "2026-12-28T22:32:12.182Z"
   },
   {
     "sourceId": "paloaltonetworks-blog",
-    "knownUrls": [],
+    "knownUrls": [
+      "https://www.paloaltonetworks.com/blog/2026/12/seven-themes-that-will-shape-cybersecurity-in-2027",
+      "https://www.paloaltonetworks.com/blog/2026/12/defenders-guide-to-frontier-ai-how-to-accelerate-your-organizations-move-to-post-quantum-cryptography",
+      "https://www.paloaltonetworks.com/blog/2026/12/announcing-prisma-airs-in-australia-ai-security-for-the-agentic-enterprise",
+      "https://www.paloaltonetworks.com/blog/2026/12/making-ai-governance-enforceable-a-7-step-roadmap-for-the-agentic-era",
+      "https://www.paloaltonetworks.com/blog/2026/12/when-cyber-shifts-at-ai-speed-why-prisma-browser-is-a-smart-first-step-for-education-and-now-e-rate-eligible",
+      "https://www.paloaltonetworks.com/blog/2026/12/uk-ncap-a-new-era-of-collective-defence",
+      "https://www.paloaltonetworks.com/blog/2026/12/built-in-protection-how-australias-public-safety-legacy-and-proposed-new-ai-laws-offer-a-global-blueprint-for-cyber-defence",
+      "https://www.paloaltonetworks.com/blog/2026/12/the-artex-wake-up-call-why-response-speed-is-cybersecuritys-new-metric",
+      "https://www.paloaltonetworks.com/blog/2026/12/securing-critical-national-infrastructure-in-the-age-of-hybrid-warfare",
+      "https://www.paloaltonetworks.com/blog/2026/12/mythos-moment-coming-for-cryptography"
+    ],
     "consecutiveFailures": 0,
-    "lastAttemptAt": "2026-12-28T06:43:54.670Z",
-    "lastSuccessAt": "2026-12-28T06:43:54.670Z"
+    "lastAttemptAt": "2026-12-28T22:32:12.182Z",
+    "lastSuccessAt": "2026-12-28T22:32:12.182Z"
   },
   {
     "sourceId": "proofpoint-blog",
     "knownUrls": [
+      "https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-completes-acquisition-varonis",
       "https://www.proofpoint.com/us/newsroom/news/uae-saudi-institutions-targeted-hackers-hire",
       "https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-announces-pricing-320-million-additional-8500-senior-secured",
       "https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-launches-offer-320-million-additional-8500-senior-secured-notes",
@@ -544,12 +618,11 @@
       "https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-named-leader-2026-gartner-magic-quadrant-email-security",
       "https://www.proofpoint.com/us/newsroom/news/crns-2026-products-year-security-email-and-web-security",
       "https://www.proofpoint.com/us/newsroom/news/ai-speeds-patching-raises-outage-risks-expert",
-      "https://www.proofpoint.com/us/newsroom/news/designing-resilience-ai-era",
-      "https://www.proofpoint.com/us/newsroom/news/trump-goes-china-ai-tensions-surge-amid-spying-and-safety-fears"
+      "https://www.proofpoint.com/us/newsroom/news/designing-resilience-ai-era"
     ],
     "consecutiveFailures": 0,
-    "lastAttemptAt": "2026-12-28T06:43:54.670Z",
-    "lastSuccessAt": "2026-12-28T06:43:54.670Z"
+    "lastAttemptAt": "2026-12-28T22:32:12.182Z",
+    "lastSuccessAt": "2026-12-28T22:32:12.182Z"
   },
   {
     "sourceId": "pwc-insights",
@@ -586,8 +659,8 @@
       "https://www.pwc.com/gx/en/issues/c-suite-insights/the-leadership-agenda/ceo-survey-trust.html"
     ],
     "consecutiveFailures": 0,
-    "lastAttemptAt": "2026-12-28T06:43:54.670Z",
-    "lastSuccessAt": "2026-12-28T06:43:54.670Z"
+    "lastAttemptAt": "2026-12-28T22:32:12.182Z",
+    "lastSuccessAt": "2026-12-28T22:32:12.182Z"
   },
   {
     "sourceId": "rapid7-blog",
@@ -614,8 +687,8 @@
       "https://www.rapid7.com/blog/post/so-rapid7-named-leader-2026-gartner-magic-quadrant-integrated-security-operations-center-systems-isocs"
     ],
     "consecutiveFailures": 0,
-    "lastAttemptAt": "2026-12-28T06:43:54.670Z",
-    "lastSuccessAt": "2026-12-28T06:43:54.670Z"
+    "lastAttemptAt": "2026-12-28T22:32:12.182Z",
+    "lastSuccessAt": "2026-12-28T22:32:12.182Z"
   },
   {
     "sourceId": "redhat-blog",
@@ -632,15 +705,26 @@
       "https://www.redhat.com/en/blog/security-starts-cve-why-lightwells-validated-packages-matter"
     ],
     "consecutiveFailures": 0,
-    "lastAttemptAt": "2026-12-28T06:43:54.670Z",
-    "lastSuccessAt": "2026-12-28T06:43:54.670Z"
+    "lastAttemptAt": "2026-12-28T22:32:12.182Z",
+    "lastSuccessAt": "2026-12-28T22:32:12.182Z"
   },
   {
     "sourceId": "salesforce-news",
-    "knownUrls": [],
+    "knownUrls": [
+      "https://www.salesforce.com/news/linked-content/the-three-shifts-that-will-define-enterprise-ai-next-year",
+      "https://www.salesforce.com/news/stories/inside-rapid-iteration-squads",
+      "https://www.salesforce.com/news/stories/headless-ai-sales-readiness",
+      "https://www.salesforce.com/news/stories/future-of-salesforce",
+      "https://www.salesforce.com/news/stories/expanded-marketing-cloud-portfolio-ai-era",
+      "https://www.salesforce.com/news/stories/salesforce-in-claude-ga-announcement",
+      "https://www.salesforce.com/news/stories/video/prebuilt-ai-agents",
+      "https://www.salesforce.com/news/linked-content/darl-training-forecasting-models-to-cut-operational-costs-not-just-error",
+      "https://www.salesforce.com/news/stories/sharkninja-agentforce-live-video-voice-guidance",
+      "https://www.salesforce.com/news/stories/rapid-innovation-squad-learnings"
+    ],
     "consecutiveFailures": 0,
-    "lastAttemptAt": "2026-12-28T06:43:54.670Z",
-    "lastSuccessAt": "2026-12-28T06:43:54.670Z"
+    "lastAttemptAt": "2026-12-28T22:32:12.182Z",
+    "lastSuccessAt": "2026-12-28T22:32:12.182Z"
   },
   {
     "sourceId": "sentinelone-blog",
@@ -657,8 +741,8 @@
       "https://www.sentinelone.com/blog/answering-the-nsa-s-post-quantum-call-how-sentinelone-helps-customers-find-weak-encryption"
     ],
     "consecutiveFailures": 0,
-    "lastAttemptAt": "2026-12-28T06:43:54.670Z",
-    "lastSuccessAt": "2026-12-28T06:43:54.670Z"
+    "lastAttemptAt": "2026-12-28T22:32:12.182Z",
+    "lastSuccessAt": "2026-12-28T22:32:12.182Z"
   },
   {
     "sourceId": "simon-kucher-insights",
@@ -675,8 +759,8 @@
       "https://www.simon-kucher.com/en/insights/global-software-study"
     ],
     "consecutiveFailures": 0,
-    "lastAttemptAt": "2026-12-28T06:43:54.670Z",
-    "lastSuccessAt": "2026-12-28T06:43:54.670Z"
+    "lastAttemptAt": "2026-12-28T22:32:12.182Z",
+    "lastSuccessAt": "2026-12-28T22:32:12.182Z"
   },
   {
     "sourceId": "snyk-blog",
@@ -713,15 +797,36 @@
       "https://snyk.io/blog/autonomous-attacks-already-here-defense-match-their-speed"
     ],
     "consecutiveFailures": 0,
-    "lastAttemptAt": "2026-12-28T06:43:54.670Z",
-    "lastSuccessAt": "2026-12-28T06:43:54.670Z"
+    "lastAttemptAt": "2026-12-28T22:32:12.182Z",
+    "lastSuccessAt": "2026-12-28T22:32:12.182Z"
   },
   {
     "sourceId": "techcrunch",
-    "knownUrls": [],
+    "knownUrls": [
+      "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch",
+      "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots",
+      "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore",
+      "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027",
+      "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year",
+      "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z",
+      "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield",
+      "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield",
+      "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter",
+      "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable",
+      "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling",
+      "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team",
+      "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+      "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers",
+      "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert",
+      "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield",
+      "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield",
+      "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
+      "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers",
+      "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back"
+    ],
     "consecutiveFailures": 0,
-    "lastAttemptAt": "2026-12-28T06:43:54.670Z",
-    "lastSuccessAt": "2026-12-28T06:43:54.670Z"
+    "lastAttemptAt": "2026-12-28T22:32:12.182Z",
+    "lastSuccessAt": "2026-12-28T22:32:12.182Z"
   },
   {
     "sourceId": "tenable-blog",
@@ -738,12 +843,17 @@
       "https://www.tenable.com/blog/oracle-december-2026-critical-security-patch-update-addresses-281-cves"
     ],
     "consecutiveFailures": 0,
-    "lastAttemptAt": "2026-12-28T06:43:54.670Z",
-    "lastSuccessAt": "2026-12-28T06:43:54.670Z"
+    "lastAttemptAt": "2026-12-28T22:32:12.182Z",
+    "lastSuccessAt": "2026-12-28T22:32:12.182Z"
   },
   {
     "sourceId": "thehackernews",
     "knownUrls": [
+      "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+      "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+      "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+      "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+      "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
       "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
       "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
       "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
@@ -778,20 +888,19 @@
       "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
       "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
       "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
-      "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
-      "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
-      "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
-      "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
-      "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
-      "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html"
+      "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html"
     ],
     "consecutiveFailures": 0,
-    "lastAttemptAt": "2026-12-28T06:43:54.670Z",
-    "lastSuccessAt": "2026-12-28T06:43:54.670Z"
+    "lastAttemptAt": "2026-12-28T22:32:12.182Z",
+    "lastSuccessAt": "2026-12-28T22:32:12.182Z"
   },
   {
     "sourceId": "theregister",
     "knownUrls": [
+      "https://www.theregister.com/security/2026/12/28/starlink-praised-for-quick-patch-of-rce-vuln-in-dishy-terminal/5318495",
+      "https://www.theregister.com/security/2026/12/28/hollywood-style-cyberattacks-became-a-reality-in-2026-thanks-to-ai/5318335",
+      "https://www.theregister.com/databases/2026/12/28/airbus-files-10-year-flight-plan-to-herd-100-sap-systems-into-the-cloud/5315361",
+      "https://www.theregister.com/columnists/2026/12/28/what-evil-lurks-in-the-hearts-of-llms-ai-forensics-is-on-the-case/5316953",
       "https://www.theregister.com/software/2026/12/27/former-microsoft-tester-recalls-the-bugs-that-kept-windows-printing-on-hold/5309834",
       "https://www.theregister.com/hpc/2026/12/27/supercomputing-gets-trendy-as-the-ai-kids-confront-the-same-problems-hpc-boffins-have-been-solving-for-decades/5313276",
       "https://www.theregister.com/ai-and-ml/2026/12/26/an-amiga-workbench-like-desktop-for-linux-would-be-great-fun-and-other-cool-llm-ideas/5308528",
@@ -827,22 +936,18 @@
       "https://www.theregister.com/public-sector/2026/12/22/uk-tax-collector-gambled-on-delaying-6-year-old-patch-and-lost-85m-customer-records/5317960",
       "https://www.theregister.com/security/2026/12/22/apple-wraps-up-another-iphone-zero-day-just-in-time-for-christmas/5318126",
       "https://www.theregister.com/science/2026/12/22/spacex-launches-starship-and-catches-a-super-heavy-booster/5318101",
-      "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108",
-      "https://www.theregister.com/ai-and-ml/2026/12/22/open-source-is-a-big-advantage-for-vuln-detection-postgresql-core-team-member-says/5317930",
-      "https://www.theregister.com/databases/2026/12/22/zero-coal-in-prod-nine-nines-sla-uptime-for-santa/5317636",
-      "https://www.theregister.com/ai-and-ml/2026/12/22/partner-content-the-missing-middle-of-ai-infrastructure/5317749",
-      "https://www.theregister.com/security/2026/12/22/two-more-alleged-shinyhunters-named-while-accusations-fly-of-murder-for-hire-plot-against-ex-google-threat-hunter/5318089"
+      "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108"
     ],
     "consecutiveFailures": 0,
-    "lastAttemptAt": "2026-12-28T06:43:54.670Z",
-    "lastSuccessAt": "2026-12-28T06:43:54.670Z"
+    "lastAttemptAt": "2026-12-28T22:32:12.182Z",
+    "lastSuccessAt": "2026-12-28T22:32:12.182Z"
   },
   {
     "sourceId": "thoughtworks-insights",
     "knownUrls": [],
     "consecutiveFailures": 0,
-    "lastAttemptAt": "2026-12-28T06:43:54.670Z",
-    "lastSuccessAt": "2026-12-28T06:43:54.670Z"
+    "lastAttemptAt": "2026-12-28T22:32:12.182Z",
+    "lastSuccessAt": "2026-12-28T22:32:12.182Z"
   },
   {
     "sourceId": "venturebeat",
@@ -855,8 +960,8 @@
       "https://venturebeat.com/security/googles-gemini-3-8-flash-is-built-for-agents-while-its-cyber-twin-hunts-vulnerabilities",
       "https://venturebeat.com/technology/meta-prices-muse-voice-transcribe-at-0-18-an-hour-with-real-time-diarization-for-20-speakers-a-steal-for-enterprises"
     ],
-    "consecutiveFailures": 345,
-    "lastAttemptAt": "2026-12-28T06:43:54.670Z",
+    "consecutiveFailures": 346,
+    "lastAttemptAt": "2026-12-28T22:32:12.182Z",
     "lastSuccessAt": "2026-09-03T18:56:38.179Z",
     "lastError": "HTTP 429 for https://venturebeat.com/feed/"
   },
@@ -895,7 +1000,7 @@
       "https://www.wiz.io/blog/wiz-openai-codex-integration"
     ],
     "consecutiveFailures": 0,
-    "lastAttemptAt": "2026-12-28T06:43:54.670Z",
-    "lastSuccessAt": "2026-12-28T06:43:54.670Z"
+    "lastAttemptAt": "2026-12-28T22:32:12.182Z",
+    "lastSuccessAt": "2026-12-28T22:32:12.182Z"
   }
 ]
