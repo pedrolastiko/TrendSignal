@@ -1,5 +1,56 @@
 [
   {
+    "id": "ae31bccee9e8bb42c582f84545c7891bbce5f5a8e10da8b59611d0b941fd3e54",
+    "title": "Check the Unprovable: AI and the Lean Theorem Prover Are Transforming Critical Code Verification",
+    "url": "https://www.infoq.com/news/2026/12/lean-code-verification/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "canonicalUrl": "https://www.infoq.com/news/2026/12/lean-code-verification",
+    "sourceId": "infoq",
+    "sourceName": "InfoQ",
+    "company": "InfoQ",
+    "sourceCategory": "media",
+    "publishedAt": "2026-12-28T06:06:00.000Z",
+    "discoveredAt": "2026-12-28T06:43:54.670Z",
+    "summary": "Levent Alpöge reports using Anthropic's Claude to produce a Lean-verified proof of the Riemann Hypothesis and its generalised form, and released only the machine-checkable formalisation. The case shows how formal verification can check complex AI-assisted work, as in AWS's Cedar. Verification confirms logical…",
+    "imageUrl": "https://res.infoq.com/news/2026/12/lean-code-verification/en/headerimage/headerLean-1798420979896.jpg",
+    "language": "en",
+    "tags": [
+      "Lean Code Verification",
+      "Large language models",
+      "Code Generation",
+      "Development"
+    ],
+    "matchedKeywordIds": [
+      "artificial-intelligence"
+    ],
+    "tagMatchedIds": [
+      "generative-ai"
+    ],
+    "relevanceScore": 46,
+    "trendScore": 71
+  },
+  {
+    "id": "c9236509423e6aa4a46ed0621d40f396762b17738c93c72b067b63f230642332",
+    "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+    "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+    "canonicalUrl": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+    "sourceId": "thehackernews",
+    "sourceName": "The Hacker News",
+    "company": "The Hacker News",
+    "sourceCategory": "media",
+    "publishedAt": "2026-12-28T04:34:56.000Z",
+    "discoveredAt": "2026-12-28T06:43:54.670Z",
+    "summary": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks. Depending on the task, an affected sandbox may have…",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjtW8O3HgmtWeY1ndp7d5OYijfB9pWGkghbf_AaklfBARbOzm1NX2FterhcEOM4aOqK_4j77UA5tEst36jpAsQH2uXOM4QrsXyOMTBa_7J875os3ieuK-sX6InddyJYPz_YsyT_MOibgAN6Yz-2BPqOfyYppwiBGniO8LMNtSAG46_PwnYvBmtv3Ij0WLQ/s1600/mistral.jpg",
+    "language": "en",
+    "tags": [],
+    "matchedKeywordIds": [
+      "artificial-intelligence"
+    ],
+    "tagMatchedIds": [],
+    "relevanceScore": 48,
+    "trendScore": 71
+  },
+  {
     "id": "20ffc8394e1413d47cb26cc0eba4dee7a0531e7aaa019cba02032672cf2ad1b3",
     "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
     "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
@@ -45,10 +96,10 @@
     "imageUrl": "https://res.infoq.com/news/2026/12/android-cli-skills-updates/en/headerimage/google-agetn-distraction-1798396090425.jpeg",
     "language": "en",
     "tags": [
-      "AI coding agents",
-      "Jetpack Compose",
-      "Mobile",
       "Android",
+      "Mobile",
+      "Jetpack Compose",
+      "AI coding agents",
       "Google",
       "Development"
     ],
@@ -194,15 +245,15 @@
     "imageUrl": "https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg",
     "language": "en",
     "tags": [
+      "Model Inference",
       "Kubernetes",
       "Netflix",
       "Large language models",
-      "Model Inference",
       "QCon AI New York 2026",
       "AI Architecture",
+      "Architecture & Design",
       "AI",
-      "ML & Data Engineering",
-      "Architecture & Design"
+      "ML & Data Engineering"
     ],
     "matchedKeywordIds": [
       "artificial-intelligence"
@@ -314,12 +365,12 @@
     "imageUrl": "https://res.infoq.com/news/2026/12/cloudflare-infire-rust-inference/en/headerimage/claude-code-creator-workflow-1798278977502.jpeg",
     "language": "en",
     "tags": [
-      "AI coding agents",
-      "Rust",
       "Model Inference",
+      "Rust",
+      "AI coding agents",
+      "Development",
       "AI",
-      "ML & Data Engineering",
-      "Development"
+      "ML & Data Engineering"
     ],
     "matchedKeywordIds": [
       "artificial-intelligence",
@@ -382,7 +433,7 @@
     ],
     "tagMatchedIds": [],
     "relevanceScore": 30,
-    "trendScore": 48
+    "trendScore": 47
   },
   {
     "id": "88a422e4fb72240d7fdae5253bc8461337249291e0c7394b643fd03afa7a6df0",
@@ -412,7 +463,7 @@
       "cybersecurity"
     ],
     "relevanceScore": 35,
-    "trendScore": 48
+    "trendScore": 47
   },
   {
     "id": "0f61f03871cb6415c6bdc7e5901d068afc42388e1c2be727fe7d3fdd369039a8",
@@ -431,16 +482,16 @@
     "tags": [
       "Management",
       "Transcripts",
-      "Prioritization",
+      "Refactoring",
       "QCon London 2026",
+      "Prioritization",
       "Code Generation",
       "Technical Debt",
-      "Refactoring",
-      "Architecture",
-      "Artificial Intelligence",
       "Leadership",
-      "Culture & Methods",
-      "Development"
+      "Artificial Intelligence",
+      "Architecture",
+      "Development",
+      "Architecture & Design"
     ],
     "matchedKeywordIds": [
       "artificial-intelligence"
@@ -471,7 +522,7 @@
     ],
     "tagMatchedIds": [],
     "relevanceScore": 30,
-    "trendScore": 48
+    "trendScore": 47
   },
   {
     "id": "84ece1eca718adfd7823698640739925e9f280b5f5604925c8f3fad7f20bf590",
@@ -488,16 +539,16 @@
     "imageUrl": "https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg",
     "language": "en",
     "tags": [
-      "S3",
+      "Data Lake",
       "Java",
       "AI Coding",
-      "Performance & Scalability",
       "Apache Parquet",
-      "Data Lake",
-      "AI",
-      "ML & Data Engineering",
+      "S3",
+      "Performance & Scalability",
       "Architecture & Design",
-      "Development"
+      "Development",
+      "AI",
+      "ML & Data Engineering"
     ],
     "matchedKeywordIds": [
       "artificial-intelligence"
@@ -505,7 +556,7 @@
     "tagMatchedIds": [
       "artificial-intelligence"
     ],
-    "relevanceScore": 33,
+    "relevanceScore": 30,
     "trendScore": 71
   },
   {
@@ -527,8 +578,8 @@
       "cybersecurity"
     ],
     "tagMatchedIds": [],
-    "relevanceScore": 30,
-    "trendScore": 48
+    "relevanceScore": 27,
+    "trendScore": 47
   },
   {
     "id": "03fe55b6568196b85885be4bd17bec4945f2696e873c2bb02a01ed77f05fa1cd",
@@ -548,7 +599,7 @@
       "artificial-intelligence"
     ],
     "tagMatchedIds": [],
-    "relevanceScore": 29,
+    "relevanceScore": 26,
     "trendScore": 71
   },
   {
@@ -774,7 +825,7 @@
     ],
     "tagMatchedIds": [],
     "relevanceScore": 32,
-    "trendScore": 48
+    "trendScore": 47
   },
   {
     "id": "08ed2dd594a42345258aff3e3a8ed1fec76a7f465705d05a02e6cc2f66f178a8",
@@ -871,7 +922,7 @@
     "tagMatchedIds": [
       "cybersecurity"
     ],
-    "relevanceScore": 44,
+    "relevanceScore": 41,
     "trendScore": 12
   },
   {
@@ -932,18 +983,18 @@
     "imageUrl": "https://res.infoq.com/news/2026/12/testing-AI-systems/en/headerimage/header-1797858314418.jpg",
     "language": "en",
     "tags": [
-      "Metrics",
-      "Testing",
-      "Monitoring",
-      "Risk",
-      "Agile Conferences",
-      "Agile",
-      "Patterns and Practices",
       "Statistics",
+      "Agile",
+      "Testing",
+      "Agile Conferences",
+      "Risk",
+      "Patterns and Practices",
+      "Monitoring",
       "Agile Practices",
+      "Metrics",
       "Artificial Intelligence",
-      "Culture & Methods",
-      "Development"
+      "Development",
+      "Culture & Methods"
     ],
     "matchedKeywordIds": [
       "artificial-intelligence"
@@ -1088,7 +1139,7 @@
     ],
     "tagMatchedIds": [],
     "relevanceScore": 27,
-    "trendScore": 48
+    "trendScore": 47
   },
   {
     "id": "345cdcb168dd43d053d430519ad95aa035df5fe5f4bf44af0a9e58d9c4702c31",
@@ -1110,7 +1161,7 @@
     ],
     "tagMatchedIds": [],
     "relevanceScore": 27,
-    "trendScore": 48
+    "trendScore": 47
   },
   {
     "id": "6431b78fbea6c9dc476cf87b16e12fa9159de1fa764b4e83aa920df3600893ab",
@@ -1304,7 +1355,7 @@
       "cybersecurity"
     ],
     "relevanceScore": 27,
-    "trendScore": 48
+    "trendScore": 47
   },
   {
     "id": "9fad54396b720c9d13d0861899dc54796ec0c6641b09287869f67b9fe1af855f",
@@ -1505,7 +1556,7 @@
     ],
     "tagMatchedIds": [],
     "relevanceScore": 27,
-    "trendScore": 48
+    "trendScore": 47
   },
   {
     "id": "d78b3bbefb5efd4d10e68bfa8ad1e5cab415f2eea05c993b694a5306422b4f98",
@@ -1917,7 +1968,7 @@
       "cybersecurity"
     ],
     "relevanceScore": 30,
-    "trendScore": 48
+    "trendScore": 47
   },
   {
     "id": "674cefa5fe43f06c1908966c12c09f39add1786483603c05bf724d97962cf602",
@@ -2072,7 +2123,7 @@
     ],
     "tagMatchedIds": [],
     "relevanceScore": 27,
-    "trendScore": 48
+    "trendScore": 47
   },
   {
     "id": "f956ba8ff4f6aa6c4372de80a4880d743810bc12ebf1c4dc337ef46462a335ca",
@@ -2327,7 +2378,7 @@
       "cybersecurity"
     ],
     "relevanceScore": 30,
-    "trendScore": 48
+    "trendScore": 47
   },
   {
     "id": "47faceabab2e388ea559f71d2d919501d89cb6a76371422affee05047174872d",
@@ -2959,7 +3010,7 @@
       "artificial-intelligence"
     ],
     "relevanceScore": 45,
-    "trendScore": 48
+    "trendScore": 47
   },
   {
     "id": "c85f703e1545e8e9b459b936e3474d857b74eec5cf0f0ba59e000096cb907278",
@@ -3391,7 +3442,7 @@
     ],
     "tagMatchedIds": [],
     "relevanceScore": 43,
-    "trendScore": 48
+    "trendScore": 47
   },
   {
     "id": "817078e406db368bb91e7eeabb0c38cf22a234c097b3325ae6cc8404e47cbc59",
@@ -3689,7 +3740,7 @@
     ],
     "tagMatchedIds": [],
     "relevanceScore": 42,
-    "trendScore": 48
+    "trendScore": 47
   },
   {
     "id": "9935b53850acd7226995d22619fd9ce2acbb4a5531c178cd8544a5366a4230f1",
@@ -3823,7 +3874,7 @@
     ],
     "tagMatchedIds": [],
     "relevanceScore": 27,
-    "trendScore": 48
+    "trendScore": 47
   },
   {
     "id": "e8f9bf2ae1bbb7c2e25dce2f8690a7f43786c8010221fca97308c70f084e5ba2",
@@ -4006,7 +4057,7 @@
       "artificial-intelligence"
     ],
     "tagMatchedIds": [],
-    "relevanceScore": 68,
+    "relevanceScore": 66,
     "trendScore": 71
   },
   {
@@ -4059,8 +4110,8 @@
       "cybersecurity"
     ],
     "tagMatchedIds": [],
-    "relevanceScore": 29,
-    "trendScore": 48
+    "relevanceScore": 27,
+    "trendScore": 47
   },
   {
     "id": "0862516e6ecb2380dda22f1e46327c99537ef3a6df6d73e022f0370863c775a4",
@@ -4297,7 +4348,7 @@
     ],
     "tagMatchedIds": [],
     "relevanceScore": 27,
-    "trendScore": 48
+    "trendScore": 47
   },
   {
     "id": "167c705623fc5bd040ab6ef0d1fe32c7673be732895747609521405a4bbb2496",
@@ -4510,7 +4561,7 @@
     ],
     "tagMatchedIds": [],
     "relevanceScore": 31,
-    "trendScore": 48
+    "trendScore": 47
   },
   {
     "id": "a4c35f7c7a6c5255d3ff3dcfa72cedf4abccdf5bacd96d335ed84aed4f3e2a85",
@@ -4825,7 +4876,7 @@
     ],
     "tagMatchedIds": [],
     "relevanceScore": 25,
-    "trendScore": 48
+    "trendScore": 47
   },
   {
     "id": "cc0805a8f1cfd9953667aa06e20e4c594a73a1244cf6779d88f7a62459105b68",
@@ -5002,7 +5053,7 @@
     ],
     "tagMatchedIds": [],
     "relevanceScore": 27,
-    "trendScore": 48
+    "trendScore": 47
   },
   {
     "id": "9d81c71d4e466829ac78b294dc60323ce40706e8fd5c272a2fa7f7f390fcdd86",
@@ -5754,7 +5805,7 @@
       "cybersecurity"
     ],
     "relevanceScore": 27,
-    "trendScore": 48
+    "trendScore": 47
   },
   {
     "id": "1a8a72da7094eba045ec5c7ba8b28f5ae4cfc1fe1065bdf1b3b3349c8cb4559f",
@@ -6327,7 +6378,7 @@
     ],
     "tagMatchedIds": [],
     "relevanceScore": 27,
-    "trendScore": 48
+    "trendScore": 47
   },
   {
     "id": "fba74147c8a8490f0e477f5a3ce88a514d6c0e8f15ee1941b0db5fc9d475ec78",
@@ -6514,7 +6565,7 @@
     ],
     "tagMatchedIds": [],
     "relevanceScore": 27,
-    "trendScore": 48
+    "trendScore": 47
   },
   {
     "id": "02cc7869213cb1c6ac2ed249792e3274003b2fd3e0a92163a395f4b0f29d181c",
@@ -7132,7 +7183,7 @@
       "artificial-intelligence"
     ],
     "relevanceScore": 38,
-    "trendScore": 48
+    "trendScore": 47
   },
   {
     "id": "7210297ebe72759ae558e34c9d4c665fdf8df3775124ca9a23b10398cbb91167",
@@ -7280,7 +7331,7 @@
     ],
     "tagMatchedIds": [],
     "relevanceScore": 27,
-    "trendScore": 48
+    "trendScore": 47
   },
   {
     "id": "440294cd53efc39b395a41b0921f5d9f3f10b9d819a666cadedcdc787af2182a",
@@ -7476,7 +7527,7 @@
       "cybersecurity"
     ],
     "relevanceScore": 33,
-    "trendScore": 48
+    "trendScore": 47
   },
   {
     "id": "20df510a4d30bf91912a2d40aad85d786c804e384f751b33569db40bc3adad6b",
@@ -7528,7 +7579,7 @@
     ],
     "tagMatchedIds": [],
     "relevanceScore": 27,
-    "trendScore": 48
+    "trendScore": 47
   },
   {
     "id": "c29167878524b1400635b5e795b5f2160911853c80a291825c20b3fbd6d612e5",
@@ -8263,7 +8314,7 @@
       "cybersecurity"
     ],
     "relevanceScore": 59,
-    "trendScore": 48
+    "trendScore": 47
   },
   {
     "id": "c7959a112f72825830740839abb12bde4d7f879c7422946ece3ee2ac31110aca",
@@ -8307,7 +8358,7 @@
     ],
     "tagMatchedIds": [],
     "relevanceScore": 30,
-    "trendScore": 48
+    "trendScore": 47
   },
   {
     "id": "24db2c9fd47a293d6adb2988fcf03ba8f7233c3eeb9d79cccc06f2274a273f1b",
@@ -8567,7 +8618,7 @@
     ],
     "tagMatchedIds": [],
     "relevanceScore": 36,
-    "trendScore": 48
+    "trendScore": 47
   },
   {
     "id": "5b22c7aa772fe5ad56c005aff0410fdbf3e92cba99d74c70324b1ec01b9979b3",
@@ -8999,7 +9050,7 @@
     ],
     "tagMatchedIds": [],
     "relevanceScore": 53,
-    "trendScore": 48
+    "trendScore": 47
   },
   {
     "id": "655bfc70b96795ee7f74ed92999ea76f45cb2cd809a8f6031714e74bdb13e353",
@@ -9024,7 +9075,7 @@
       "cybersecurity"
     ],
     "relevanceScore": 33,
-    "trendScore": 48
+    "trendScore": 47
   },
   {
     "id": "adf827a87e20b00c9dcecfc48ed906969cff3396729f4a84afa455f0e6e84232",
@@ -9533,7 +9584,7 @@
     ],
     "tagMatchedIds": [],
     "relevanceScore": 30,
-    "trendScore": 48
+    "trendScore": 47
   },
   {
     "id": "00f658beba86e8891c092aa03dd8638fb50a390ebd9161ccccfa4f47f7d4aafc",
@@ -9555,7 +9606,7 @@
     ],
     "tagMatchedIds": [],
     "relevanceScore": 30,
-    "trendScore": 48
+    "trendScore": 47
   },
   {
     "id": "47d388dc203a71739a1d21d33dec8dd749863570e2f39611674c90cd311242a9",
@@ -11586,7 +11637,7 @@
       "cybersecurity"
     ],
     "relevanceScore": 30,
-    "trendScore": 48
+    "trendScore": 47
   },
   {
     "id": "87ab1ad6eb468abc6d67b5392210a5ce9c5e572a3e6c949799155b0556943148",
@@ -11821,7 +11872,7 @@
       "cybersecurity"
     ],
     "relevanceScore": 29,
-    "trendScore": 48
+    "trendScore": 47
   },
   {
     "id": "b595e488a620835ebe74fa3856566597113e1bb8201f2f5dd762f3000f7a5afb",
@@ -12165,7 +12216,7 @@
     ],
     "tagMatchedIds": [],
     "relevanceScore": 36,
-    "trendScore": 48
+    "trendScore": 47
   },
   {
     "id": "f445af6f383ca39bdb03866d29d87c5b70d0424a83422940b41f277f32b194fb",
@@ -12852,61 +12903,6 @@
       "artificial-intelligence"
     ],
     "tagMatchedIds": [],
-    "relevanceScore": 28,
-    "trendScore": 71
-  },
-  {
-    "id": "9085f83ad82440be9c39d327c23954273293aca4060c26dc90a95ff39f5a9569",
-    "title": "How to choose the right architecture for your AI agents",
-    "url": "https://cloud.google.com/blog/topics/ai-infrastructure/choose-the-right-topology-for-ai-agents/",
-    "canonicalUrl": "https://cloud.google.com/blog/topics/ai-infrastructure/choose-the-right-topology-for-ai-agents",
-    "sourceId": "google-cloud-blog",
-    "sourceName": "Google Cloud Blog",
-    "company": "Google Cloud",
-    "sourceCategory": "technology",
-    "publishedAt": "2026-12-10T17:00:00.000Z",
-    "discoveredAt": "2026-12-10T22:52:55.629Z",
-    "summary": "For almost every team, moving AI agents from prototypes to production workloads exposes the same operational headaches: You need repeatable environments with the right repos and tools ready to go. You need a way to run untrusted code without putting sensitive API keys inside the sandbox, as well as guardrails so…",
-    "imageUrl": "https://storage.googleapis.com/gweb-cloudblog-publish/images/1_c8qyE3g.max-1000x1000.png",
-    "language": "en",
-    "tags": [
-      "Containers & Kubernetes",
-      "GKE",
-      "AI infrastructure"
-    ],
-    "matchedKeywordIds": [
-      "artificial-intelligence"
-    ],
-    "tagMatchedIds": [],
-    "relevanceScore": 43,
-    "trendScore": 71
-  },
-  {
-    "id": "93e0674792f296647f13a02d08bc09bf1213363b7d815b18b71601c3410958b2",
-    "title": "Build and query Looker from Antigravity",
-    "url": "https://cloud.google.com/blog/products/business-intelligence/build-and-query-looker-from-antigravity-with-new-plugin/",
-    "canonicalUrl": "https://cloud.google.com/blog/products/business-intelligence/build-and-query-looker-from-antigravity-with-new-plugin",
-    "sourceId": "google-cloud-blog",
-    "sourceName": "Google Cloud Blog",
-    "company": "Google Cloud",
-    "sourceCategory": "technology",
-    "publishedAt": "2026-12-10T17:00:00.000Z",
-    "discoveredAt": "2026-12-10T22:52:55.629Z",
-    "summary": "Many data teams want to use AI agents to answer business questions, build dashboards, and maintain LookML projects. Without a connection to Looker's semantic layer, an agent has to guess table schemas and write raw SQL directly against the warehouse. That approach bypasses governed LookML metrics, joins, and…",
-    "imageUrl": "https://storage.googleapis.com/gweb-cloudblog-publish/images/1_-_Looker_Plugin_in_Antigravity_Marketpla.max-1000x1000.png",
-    "language": "en",
-    "tags": [
-      "Data Analytics",
-      "AI & Machine Learning",
-      "Developers & Practitioners",
-      "Business Intelligence"
-    ],
-    "matchedKeywordIds": [
-      "artificial-intelligence"
-    ],
-    "tagMatchedIds": [
-      "artificial-intelligence"
-    ],
     "relevanceScore": 28,
     "trendScore": 71
   }
