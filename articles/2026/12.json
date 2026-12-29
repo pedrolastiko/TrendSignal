@@ -2150,7 +2150,7 @@
     "sourceCategory": "cybersecurity",
     "publishedAt": "2026-12-25T04:49:21.000Z",
     "discoveredAt": "2026-12-25T06:09:06.367Z",
-    "summary": "Zero-day vulnerabilities in PaperCut NG/MF are being exploited in targeted attacks on internet-facing servers. Fixes are scheduled for December 28, and PaperCut advises customers to block internet access to these servers until then. Change log Update December 25: The blog has been updated to include Tenable plugins…",
+    "summary": "Zero-day vulnerabilities in PaperCut NG/MF have been exploited in targeted attacks on internet-facing servers. PaperCut released fixes on December 28 and published seven CVEs. It advises customers to upgrade and to keep internet access to these servers blocked until they have upgraded. Change log Update December 28:…",
     "imageUrl": "https://www.tenable.com/sites/default/files/images/articles/papercut-ng-mf-zero-day-vulnerabilities-exploited.png",
     "language": "en",
     "tags": [],
@@ -3357,7 +3357,7 @@
     "tagMatchedIds": [
       "cybersecurity"
     ],
-    "relevanceScore": 12
+    "relevanceScore": 10
   },
   {
     "id": "11217bf1a2834fba0ed405f391bdfa5b118585fd70fd2be5576f6c3a7b1854c9",
@@ -7162,8 +7162,7 @@
       "AI",
       "Startups",
       "OpenAI",
-      "TechCrunch Disrupt",
-      "TechCrunch Disrupt 2026"
+      "TechCrunch Disrupt"
     ],
     "matchedKeywordIds": [
       "artificial-intelligence"
@@ -7825,6 +7824,25 @@
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
     "relevanceScore": 9
+  },
+  {
+    "id": "25292a9e203e600b8c91f2aee344233399568ab7118d34e70045be2d30787d26",
+    "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+    "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+    "canonicalUrl": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+    "sourceId": "thehackernews",
+    "sourceName": "The Hacker News",
+    "company": "The Hacker News",
+    "sourceCategory": "media",
+    "publishedAt": "2026-12-29T03:48:40.000Z",
+    "discoveredAt": "2026-12-29T07:13:38.326Z",
+    "summary": "An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday. The theft affected some customers, but the advice is for all of them: rotate every credential configured through the service, even at…",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgjzItkgrQdMSEi8Js9QP3v69889qLWwy-3pTdSvsnZcwPSPsSzQs11EUaBsDT0v-Ogdx_nSbYSarPjNqQxf7ZyEA5usfZeiNCPaCKSMh_9M7Om4gc3Be8_R5wWJo2MON8lcyTHcJxW9fNxtUmoafNyXY6GjxSLvUiKQb1qYRuOQ6275M-TO5rkuCBlRko/s1600/citrix-hacks.jpg",
+    "language": "en",
+    "tags": [],
+    "matchedKeywordIds": [],
+    "tagMatchedIds": [],
+    "relevanceScore": 16
   },
   {
     "id": "252bda69c1c4000fecb141fbf42d595f172820b9cc4fe01b342f4e61e01e4bc9",
@@ -9012,7 +9030,7 @@
     "tagMatchedIds": [
       "artificial-intelligence"
     ],
-    "relevanceScore": 47
+    "relevanceScore": 42
   },
   {
     "id": "2a40f8a4d00fb62d9212c05162b713a1ec5868de67a0135771624fedee8e2e6f",
@@ -9391,7 +9409,7 @@
     "tags": [],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
-    "relevanceScore": 10
+    "relevanceScore": 8
   },
   {
     "id": "2c83529134797557a39747700f8f9f03b9a743e9103640658f36c9108f5873ad",
@@ -9782,7 +9800,7 @@
     "tags": [],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
-    "relevanceScore": 9
+    "relevanceScore": 7
   },
   {
     "id": "2e2e6542a58da26e6f6de6129e87b8dc7cfc6ea2e0c79969daa8c4218168e908",
@@ -10007,6 +10025,25 @@
       "cybersecurity"
     ],
     "relevanceScore": 13
+  },
+  {
+    "id": "2eedbe0bb410e440b0d0d4f60c825dbfe642ea76fb2eb53c05fbb37a215fa2b5",
+    "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+    "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+    "canonicalUrl": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+    "sourceId": "thehackernews",
+    "sourceName": "The Hacker News",
+    "company": "The Hacker News",
+    "sourceCategory": "media",
+    "publishedAt": "2026-12-29T03:36:54.000Z",
+    "discoveredAt": "2026-12-29T07:13:38.326Z",
+    "summary": "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company said. The updates, versions 26.0.8 and 25.0.15, went out today and address seven vulnerabilities, two of them rated…",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEim9AOV9Ds3vDeSAyQIhf64QMoqvnfmgLPKzymlgFXQ73u8RIQNOmz6T-ZMS9z_T1dc6oBy5Byd3kg6dE5dblN6yuBnFkfyK97U614YzJXZFWHKJkoNLzBcE19mPCBzQifIdyXY-m7aRtofe5mQW8KfWCd2QCXyV_DAj4bIYCwNYg4JCftER2XMioL-9Lw/s1600/papercut-exploits.jpg",
+    "language": "en",
+    "tags": [],
+    "matchedKeywordIds": [],
+    "tagMatchedIds": [],
+    "relevanceScore": 16
   },
   {
     "id": "2f7091477177826779025c57347672e6dbfdf81d5814a35bde07949affabfaaf",
@@ -10321,6 +10358,34 @@
       "cybersecurity"
     ],
     "relevanceScore": 10
+  },
+  {
+    "id": "314e03df830f19751d81a6c88b4343069890fa5735d903c5720822753c5c13ea",
+    "title": "Lightpanda 1.0: Zig-Based Headless Browser Targets AI Agents and Scalable Automation",
+    "url": "https://www.infoq.com/news/2026/12/lightpanda-1-zig-browser/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "canonicalUrl": "https://www.infoq.com/news/2026/12/lightpanda-1-zig-browser",
+    "sourceId": "infoq",
+    "sourceName": "InfoQ",
+    "company": "InfoQ",
+    "sourceCategory": "media",
+    "publishedAt": "2026-12-29T06:03:00.000Z",
+    "discoveredAt": "2026-12-29T07:13:38.326Z",
+    "summary": "Lightpanda 1.0, a headless browser engine written in Zig, ends two years of beta. It runs JavaScript against an in-memory DOM and works with Puppeteer, Playwright and Selenium. Vendor benchmarks show faster crawls and lower memory use than headless Chrome, but protocol support is incomplete, so teams should test…",
+    "imageUrl": "https://res.infoq.com/news/2026/12/lightpanda-1-zig-browser/en/headerimage/generatedHeaderImage-1798034716585.jpg",
+    "language": "en",
+    "tags": [
+      "Chrome",
+      "JavaScript",
+      "Web Browser",
+      "Web Development",
+      "Chromium",
+      "Development"
+    ],
+    "matchedKeywordIds": [
+      "artificial-intelligence"
+    ],
+    "tagMatchedIds": [],
+    "relevanceScore": 36
   },
   {
     "id": "31511d391d9f2540c81a41b762021ecd6c2e0e255bc8daefab03093275ff717c",
@@ -12506,7 +12571,7 @@
     "tagMatchedIds": [
       "artificial-intelligence"
     ],
-    "relevanceScore": 44
+    "relevanceScore": 42
   },
   {
     "id": "3b891474f1ec041d53fe08ebc8db87d841182bae696d54b0a314a4ffae9e3dc0",
@@ -12525,6 +12590,25 @@
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
     "relevanceScore": 9
+  },
+  {
+    "id": "3bc5bd7cdf7740126638ece6a57b0359cb66f5d0c5195fc66ce082ab1c80decf",
+    "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+    "url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+    "canonicalUrl": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+    "sourceId": "thehackernews",
+    "sourceName": "The Hacker News",
+    "company": "The Hacker News",
+    "sourceCategory": "media",
+    "publishedAt": "2026-12-29T04:07:44.000Z",
+    "discoveredAt": "2026-12-29T07:13:38.326Z",
+    "summary": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach. A test build released on Sunday still carries that signature, a check by The Hacker News confirmed today. There is no public evidence that anyone has…",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjxdcNf5raE8fE6NEBNbUtPdpUXfeihYJwFnwnFrtWiyjtJC5LBveaBrhPFjw2y2q3wj3miQBQ6UIxCNCtuMleaFDm8kVQY-q_YOp7gRg8Iu0jBvUiODR9qDXMfFyXJVU0WOjWx4wb54b5V7xb3Xi3B7XJ5qRlgNLuNFkyD7XddJnry-WbXSaYljp4hg4A/s1600/green.png",
+    "language": "en",
+    "tags": [],
+    "matchedKeywordIds": [],
+    "tagMatchedIds": [],
+    "relevanceScore": 16
   },
   {
     "id": "3beaf776154a04f28bad6ee8d9287ec54e5000196b901322cc77c4c4a197f808",
@@ -14010,12 +14094,12 @@
     "imageUrl": "https://res.infoq.com/news/2026/12/cloudflare-infire-rust-inference/en/headerimage/claude-code-creator-workflow-1798278977502.jpeg",
     "language": "en",
     "tags": [
-      "Model Inference",
-      "Rust",
       "AI coding agents",
-      "Development",
+      "Rust",
+      "Model Inference",
       "AI",
-      "ML & Data Engineering"
+      "ML & Data Engineering",
+      "Development"
     ],
     "matchedKeywordIds": [
       "artificial-intelligence",
@@ -14156,7 +14240,7 @@
       "artificial-intelligence"
     ],
     "tagMatchedIds": [],
-    "relevanceScore": 53
+    "relevanceScore": 51
   },
   {
     "id": "434228ccbaaffc2860f8f389b22e7f41858a17d62b25abd9e13f14e5b10c6646",
@@ -14336,6 +14420,25 @@
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
     "relevanceScore": 13
+  },
+  {
+    "id": "4421ce592d73d19df656c9f74df836577b270a3361cdbbaeb0f5785e0b9b29a3",
+    "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+    "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+    "canonicalUrl": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+    "sourceId": "thehackernews",
+    "sourceName": "The Hacker News",
+    "company": "The Hacker News",
+    "sourceCategory": "media",
+    "publishedAt": "2026-12-29T03:17:05.000Z",
+    "discoveredAt": "2026-12-29T07:13:38.326Z",
+    "summary": "Attackers compromised Ansible Galaxy, the public registry where teams download shared Ansible automation code, and uploaded collections built to run on its servers and steal credentials, security company StepSecurity said yesterday. The last of the uploads queries Galaxy's database for users' GitHub OAuth tokens, the…",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg8tTLIBMATrBOc_eBCmr0LFH8q8rBmmXfNJDMssmbq55SMiWBGXrHH1Tlh447GdzD5_KDRSGwnQ7Y9ti6Ah7i4rcQqn5ABHJfKC_-2_CSjFRqUyYEH2Hr8OmUPewh5RP2aaOzbp5f23wfgN_t8dKg_-MloIwEmsdiJ3mudw7uxoMrLYhYLXGFugYThFOM/s1600/ansible.png",
+    "language": "en",
+    "tags": [],
+    "matchedKeywordIds": [],
+    "tagMatchedIds": [],
+    "relevanceScore": 16
   },
   {
     "id": "442463ddeacacf90042a347fcb22fcfcd4fd0d53e8638b13764a3928a552b73d",
@@ -14657,6 +14760,25 @@
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
     "relevanceScore": 13
+  },
+  {
+    "id": "456897b9712a47f61416af4fd0e4a00dc6c1ee5514b82041ff5e113b6434ccf7",
+    "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+    "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+    "canonicalUrl": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+    "sourceId": "thehackernews",
+    "sourceName": "The Hacker News",
+    "company": "The Hacker News",
+    "sourceCategory": "media",
+    "publishedAt": "2026-12-29T04:18:04.000Z",
+    "discoveredAt": "2026-12-29T07:13:38.326Z",
+    "summary": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the zero-day vulnerability published yesterday has now been observed in some unpatched self-hosted instances,\" the company…",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPxaUQOIcWFYmMpbAc9xiLug0R7W2zdc10q95I2mjt-6q-r8BS-a_wxUzQU_YbdioReNLph2vwgdR8-G6r1uVz_uXktMS1n1K2cBDvYvy-nar4zqy1ZrTkckk-zsrkSWu5F9vFsp3RKpkQX75PYISRitWvtWUC4i7wad2gJ7KEYweeHNuD3v5cyLxotZqU/s1600/halo2shell.jpg",
+    "language": "en",
+    "tags": [],
+    "matchedKeywordIds": [],
+    "tagMatchedIds": [],
+    "relevanceScore": 16
   },
   {
     "id": "4580956d79e71252f31867659371eb1f0e448e92638109fae2c58ee8744b88f6",
@@ -17340,6 +17462,27 @@
       "artificial-intelligence"
     ],
     "relevanceScore": 13
+  },
+  {
+    "id": "507c76e35e2e8a71079f7c82bbfa59778169c24162b493321065ce3930022472",
+    "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
+    "url": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
+    "canonicalUrl": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
+    "sourceId": "thehackernews",
+    "sourceName": "The Hacker News",
+    "company": "The Hacker News",
+    "sourceCategory": "media",
+    "publishedAt": "2026-12-29T03:18:00.000Z",
+    "discoveredAt": "2026-12-29T07:13:38.326Z",
+    "summary": "At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again. Twenty minutes later it's inside, and nobody on the attacking side has touched a keyboard. Defenders have AI too, mostly as agents that…",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgCuWfWrDWgwR8xEkVlwuPvFvj-Sgp3k-aBtlIMpRWgSjPa3MXxbNjDH-6amkQ-tahBhb-WYK4QBPlauEATQ8OhdsNt0aGLonLG4tnBJcqZ8gYgn25kGF1CvFBOjuMo35ila0axuwK-cGmG7zxaQkeBfoiFPS4WuVjPExnHuy-0yi9S7LIyJXg7AY9KoeU/s1600/vega.png",
+    "language": "en",
+    "tags": [],
+    "matchedKeywordIds": [
+      "artificial-intelligence"
+    ],
+    "tagMatchedIds": [],
+    "relevanceScore": 48
   },
   {
     "id": "508182d0d4f14387cab605525ed015007a0f419dbd189233a92707d118cb162d",
@@ -22839,7 +22982,7 @@
     ],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
-    "relevanceScore": 12
+    "relevanceScore": 10
   },
   {
     "id": "667033c327404be66d931b36c9e20cb989c8b6f998232afaa45295ef19728c07",
@@ -23148,7 +23291,7 @@
     "tags": [],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
-    "relevanceScore": 15
+    "relevanceScore": 12
   },
   {
     "id": "67c8154f5dcbf48065908997e0fa41210e219e45e80f8bc32a5b0dc30be8ed70",
@@ -23290,14 +23433,14 @@
     "language": "en",
     "tags": [
       "Report",
-      "Cloudflare",
       "Product Radar",
+      "Cloudflare",
       "Development",
       "Architecture & Design"
     ],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
-    "relevanceScore": 11
+    "relevanceScore": 8
   },
   {
     "id": "68975d8ce2aee10c36dd5cead0638bc7e1ceca04f5512c8aa8868e560e9c4884",
@@ -23946,7 +24089,7 @@
     "tags": [],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
-    "relevanceScore": 16
+    "relevanceScore": 13
   },
   {
     "id": "6b8acd2a1d0146d5aea6219f8ad84b376a287cc7822b49280d85957f50ae8048",
@@ -26287,7 +26430,7 @@
     "tags": [],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
-    "relevanceScore": 16
+    "relevanceScore": 13
   },
   {
     "id": "756d506cb34018a0937f0e7260e411410af521dc3b4e5b6170640e471bd87fdd",
@@ -26498,15 +26641,15 @@
     "imageUrl": "https://res.infoq.com/news/2026/12/design-AI-interaction/en/headerimage/header-1798453141241.jpg",
     "language": "en",
     "tags": [
-      "Relationship",
-      "Communication",
-      "Claude",
-      "User Experience",
       "User Interface",
+      "Communication",
+      "Relationship",
       "Agile Conferences",
       "Creativity",
-      "ChatBots",
+      "User Experience",
+      "Claude",
       "Artificial Intelligence",
+      "ChatBots",
       "Culture & Methods"
     ],
     "matchedKeywordIds": [
@@ -27627,6 +27770,26 @@
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
     "relevanceScore": 7
+  },
+  {
+    "id": "7bb59d5ca648cd86b940e343207109ae99f5e5e3334469c3526bed1977a8c5eb",
+    "title": "Simple tools, endless imagination: The creations that surprised game makers",
+    "url": "https://news.xbox.com/en-us/2026/12/22/simple-tools-impossible-creations/",
+    "canonicalUrl": "https://news.xbox.com/en-us/2026/12/22/simple-tools-impossible-creations",
+    "sourceId": "microsoft-blog",
+    "sourceName": "Microsoft Source",
+    "company": "Microsoft",
+    "sourceCategory": "technology",
+    "publishedAt": "2026-12-22T21:52:57.000Z",
+    "discoveredAt": "2026-12-29T07:13:38.326Z",
+    "summary": "The post Simple tools, endless imagination: The creations that surprised game makers appeared first on Source.",
+    "language": "en",
+    "tags": [
+      "Gaming"
+    ],
+    "matchedKeywordIds": [],
+    "tagMatchedIds": [],
+    "relevanceScore": 12
   },
   {
     "id": "7bb9572f2d6a1cc7a8368cae972d5c80fc37cbf94ffc596247b94f37ff041ab6",
@@ -28919,7 +29082,7 @@
     ],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
-    "relevanceScore": 17
+    "relevanceScore": 14
   },
   {
     "id": "817078e406db368bb91e7eeabb0c38cf22a234c097b3325ae6cc8404e47cbc59",
@@ -32460,9 +32623,9 @@
     "language": "en",
     "tags": [
       "TypeScript",
+      "Rust",
       "AI Assisted Coding",
       "JavaScript",
-      "Rust",
       "Ruby",
       "Architecture & Design",
       "Development"
@@ -35858,13 +36021,13 @@
     "language": "en",
     "tags": [
       "InfoQ Trends Report",
-      "Quantum Computing",
       "Java",
       "Quarkus",
       "Large language models",
+      "Quantum Computing",
+      "Artificial Intelligence",
       "The InfoQ Podcast",
       "InfoQ Trends Report 2026",
-      "Artificial Intelligence",
       "Development",
       "podcast"
     ],
@@ -36403,7 +36566,7 @@
     "tags": [],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
-    "relevanceScore": 16
+    "relevanceScore": 13
   },
   {
     "id": "a710ce776bfc4e06a8f3fe59436bcd634a54d3ac2150cf8e84a157db95bfbba7",
@@ -36688,11 +36851,11 @@
     "imageUrl": "https://res.infoq.com/news/2026/12/uber-failover-testing/en/headerimage/generatedHeaderImage-1797945964383.jpg",
     "language": "en",
     "tags": [
-      "Software Testing",
-      "Service Mesh",
-      "Load Testing",
-      "Testing",
       "Uber",
+      "Load Testing",
+      "Software Testing",
+      "Testing",
+      "Service Mesh",
       "Failure",
       "Resilience",
       "DevOps",
@@ -36811,7 +36974,7 @@
       "artificial-intelligence"
     ],
     "tagMatchedIds": [],
-    "relevanceScore": 26
+    "relevanceScore": 24
   },
   {
     "id": "a83e276b86e03943633c2af14ef569cd6c8b8c2cc12483bd0b76d002856fca74",
@@ -37886,8 +38049,8 @@
     "language": "en",
     "tags": [
       "Lean Code Verification",
-      "Large language models",
       "Code Generation",
+      "Large language models",
       "Development"
     ],
     "matchedKeywordIds": [
@@ -37896,7 +38059,7 @@
     "tagMatchedIds": [
       "generative-ai"
     ],
-    "relevanceScore": 46
+    "relevanceScore": 43
   },
   {
     "id": "ae3476510ec3679180b6c7d7b668f45046cf647ec5276852d77a7fa8b635994e",
@@ -37961,7 +38124,7 @@
     "tags": [],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
-    "relevanceScore": 13
+    "relevanceScore": 10
   },
   {
     "id": "ae8f49b04d68ad53c43167d87cccc10cea33bf9e78cfd0d4de9ce815133e1255",
@@ -39083,7 +39246,7 @@
     ],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
-    "relevanceScore": 12
+    "relevanceScore": 10
   },
   {
     "id": "b2c1c3eca715260efa94a257f9797c492634b2be31a38c55b5fdeea434a4b59b",
@@ -40598,10 +40761,10 @@
     "imageUrl": "https://res.infoq.com/news/2026/12/bend-formal-autoresearch-loops/en/headerimage/generatedHeaderImage-1798356344545.jpg",
     "language": "en",
     "tags": [
-      "Verification",
-      "Functional Programming",
       "TypeScript",
+      "Verification",
       "AI Coding",
+      "Functional Programming",
       "Architecture & Design",
       "Development"
     ],
@@ -42705,16 +42868,16 @@
     "imageUrl": "https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg",
     "language": "en",
     "tags": [
+      "Redis",
+      "Database",
       "Reliability",
       "Microservices",
       "Caching",
-      "Redis",
-      "Database",
       "Design",
       "Architecture",
       "Distributed Systems",
-      "Development",
-      "Architecture & Design"
+      "Architecture & Design",
+      "Development"
     ],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
@@ -43144,7 +43307,10 @@
     "summary": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export investigation, and the company is due back in court in late February.",
     "language": "en",
     "tags": [
-      "Hardware"
+      "Hardware",
+      "In Brief",
+      "Megaspeed",
+      "nvidia"
     ],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
@@ -43347,6 +43513,31 @@
       "cybersecurity"
     ],
     "relevanceScore": 41
+  },
+  {
+    "id": "c6b782432c671be333aca45373ecb879312cba93b749c98a8e75d6e139e26542",
+    "title": "Japan suspends some online services after My Number Portal breach",
+    "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+    "canonicalUrl": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach",
+    "sourceId": "bleepingcomputer",
+    "sourceName": "BleepingComputer",
+    "company": "BleepingComputer",
+    "sourceCategory": "media",
+    "publishedAt": "2026-12-28T22:51:08.000Z",
+    "discoveredAt": "2026-12-29T07:13:38.326Z",
+    "summary": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]",
+    "language": "en",
+    "tags": [
+      "Security",
+      "Government"
+    ],
+    "matchedKeywordIds": [
+      "cybersecurity"
+    ],
+    "tagMatchedIds": [
+      "cybersecurity"
+    ],
+    "relevanceScore": 33
   },
   {
     "id": "c6e4e9d35fa957d9f16de95c37946c6da35463a2d1dfb2f7b089900a4b6925d0",
@@ -44125,7 +44316,7 @@
       "artificial-intelligence"
     ],
     "tagMatchedIds": [],
-    "relevanceScore": 48
+    "relevanceScore": 45
   },
   {
     "id": "c92eb94277dd62f8a36df69bea121f9a2ccbdabe4f9b5641544ba20c4355e48b",
@@ -45076,6 +45267,25 @@
     "relevanceScore": 9
   },
   {
+    "id": "cd012c811f7ff589031790a29ddc51499cebd40aa9660dc663146714cc6444e2",
+    "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
+    "url": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
+    "canonicalUrl": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
+    "sourceId": "thehackernews",
+    "sourceName": "The Hacker News",
+    "company": "The Hacker News",
+    "sourceCategory": "media",
+    "publishedAt": "2026-12-29T03:01:25.000Z",
+    "discoveredAt": "2026-12-29T07:13:38.326Z",
+    "summary": "Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of attacks. The bug lets anyone read files inside the SOGo container without signing in, and it says the information in…",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjh4BX9q6Jz3hyxZIjIFXE-MRS7Q6RVLKRZcXECjjdgqyTbzWxtxlRWHXUYRoXCrxuyjeWHYDdzX26BQSa75vnjXBUrpTp0BfsN_PQu14r0v4DG-xEpDutPMglLcSMd_CQfnN9UDPSYp84KHLZQG_sqNGn__czMc6tEUSoPhuyHigNYVkL3v-AzksQi2vI/s1600/mailcow.jpg",
+    "language": "en",
+    "tags": [],
+    "matchedKeywordIds": [],
+    "tagMatchedIds": [],
+    "relevanceScore": 16
+  },
+  {
     "id": "cd1283a30470ff5f5f593ee8999d5c4f520945c280059305bf52b9f1ab6e2dde",
     "title": "The Real Price of a Slow Connection",
     "url": "https://blog.checkpoint.com/security/the-real-price-of-a-slow-connection/",
@@ -45736,7 +45946,7 @@
       "artificial-intelligence"
     ],
     "tagMatchedIds": [],
-    "relevanceScore": 41
+    "relevanceScore": 39
   },
   {
     "id": "cfe19fd106a446387a42a6d5abb88e082b049b1f3da5af58cd9ff91afbd38f1c",
@@ -49963,6 +50173,27 @@
     "relevanceScore": 13
   },
   {
+    "id": "e2faa8532b104dac1651affe213c6949109ae1120f52fe4b5a30656c4d7909de",
+    "title": "AWS has a new way to hike prices, and GPUs may just be the beginning",
+    "url": "https://www.theregister.com/columnists/2026/12/29/aws-has-a-new-way-to-hike-prices-and-gpus-may-just-be-the-beginning/5318535",
+    "canonicalUrl": "https://www.theregister.com/columnists/2026/12/29/aws-has-a-new-way-to-hike-prices-and-gpus-may-just-be-the-beginning/5318535",
+    "sourceId": "theregister",
+    "sourceName": "The Register",
+    "company": "The Register",
+    "sourceCategory": "media",
+    "publishedAt": "2026-12-29T01:28:51.000Z",
+    "discoveredAt": "2026-12-29T07:13:38.326Z",
+    "summary": "How many ineligible services fit on the head of a pin?",
+    "imageUrl": "https://image.theregister.com/?imageId=5318539&width=800",
+    "language": "en",
+    "tags": [
+      "columnists"
+    ],
+    "matchedKeywordIds": [],
+    "tagMatchedIds": [],
+    "relevanceScore": 15
+  },
+  {
     "id": "e30ff8277cd9fb68cf0655f5dd88ccf4b0f73609d2ac53ad61d67aa7a185a8d4",
     "title": "Simplifying SQL Server deployment on Red Hat Enterprise Linux in Microsoft Azure",
     "url": "https://www.redhat.com/en/blog/simplifying-sql-server-deployment-red-hat-enterprise-linux-azure",
@@ -50291,7 +50522,7 @@
       "artificial-intelligence",
       "cybersecurity"
     ],
-    "relevanceScore": 44
+    "relevanceScore": 42
   },
   {
     "id": "e53e8eb3ed3eeafb8e055adc9199631a3d50351769d91057ec450e0a4614ee8d",
@@ -50379,6 +50610,29 @@
       "cybersecurity"
     ],
     "relevanceScore": 13
+  },
+  {
+    "id": "e5ab1b481c7352a3c591980ac975b49b5db3e6ab4ec8dbc327656492b75b46e9",
+    "title": "Anthropic under fire for hoovering up metadata on Claude users",
+    "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+    "canonicalUrl": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+    "sourceId": "theregister",
+    "sourceName": "The Register",
+    "company": "The Register",
+    "sourceCategory": "media",
+    "publishedAt": "2026-12-28T22:03:09.000Z",
+    "discoveredAt": "2026-12-29T07:13:38.326Z",
+    "summary": "The Claudefather is watching",
+    "imageUrl": "https://image.theregister.com/?imageId=5318509&width=800",
+    "language": "en",
+    "tags": [
+      "security"
+    ],
+    "matchedKeywordIds": [],
+    "tagMatchedIds": [
+      "cybersecurity"
+    ],
+    "relevanceScore": 15
   },
   {
     "id": "e5ec6dcc07a5d55305a59d10a3f07f03447b3952dbc97ee6ca41f4e4261e6b26",
@@ -50822,6 +51076,25 @@
     "relevanceScore": 32
   },
   {
+    "id": "e7b7152fc30cc9562450cf33cef98554a3e5468d54ffe846bd9a97e3507eaa97",
+    "title": "A Tour of Hacktivism in the United States",
+    "url": "https://www.darkreading.com/cyber-risk/tour-of-hacktivism-united-states",
+    "canonicalUrl": "https://www.darkreading.com/cyber-risk/tour-of-hacktivism-united-states",
+    "sourceId": "darkreading",
+    "sourceName": "Dark Reading",
+    "company": "Dark Reading",
+    "sourceCategory": "media",
+    "publishedAt": "2026-12-28T14:30:00.000Z",
+    "discoveredAt": "2026-12-29T07:13:38.326Z",
+    "summary": "Dark Reading Confidential Episode 24: Threat landscape experts offer an overview of hacktivism in the US, including what is and isn't hacktivism, and who needs to care about it.",
+    "imageUrl": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt0469f94bd17817ff/6642699959fdc64aa5f9c5fa/dark-reading-confidential-logo-sq.jpg?width=720&quality=80&disable=upscale",
+    "language": "en",
+    "tags": [],
+    "matchedKeywordIds": [],
+    "tagMatchedIds": [],
+    "relevanceScore": 16
+  },
+  {
     "id": "e804543731ede7a9774f8055e8dabaf408fbfb3b84761478d3a3c0cf2ea9d8a8",
     "title": "Announcing Conversational Analytics for Bigtable and Firestore",
     "url": "https://cloud.google.com/blog/products/databases/conversational-analytics-for-bigtable--firestore-on-google-cloud/",
@@ -50903,18 +51176,18 @@
     "imageUrl": "https://res.infoq.com/news/2026/12/java-news-roundup-dec21-2026/en/headerimage/java-news-roundup-1798483790390.jpeg",
     "language": "en",
     "tags": [
-      "Jakarta EE",
       "Multik",
-      "Micronaut",
-      "jHive",
       "Eclipse Jersey",
-      "JDK 29",
-      "Glassfish",
-      "JDK 28",
+      "Jakarta EE",
+      "jHive",
+      "Micronaut",
+      "Keycloak",
       "Apache TomEE",
-      "Quarkus",
+      "Hardwood",
+      "JDK 28",
       "Java",
-      "Keycloak"
+      "Quarkus",
+      "Glassfish"
     ],
     "matchedKeywordIds": [
       "agentic-ai",
@@ -51199,10 +51472,10 @@
     "imageUrl": "https://res.infoq.com/news/2026/12/android-cli-skills-updates/en/headerimage/google-agetn-distraction-1798396090425.jpeg",
     "language": "en",
     "tags": [
-      "Android",
-      "Mobile",
-      "Jetpack Compose",
       "AI coding agents",
+      "Jetpack Compose",
+      "Mobile",
+      "Android",
       "Google",
       "Development"
     ],
@@ -52937,7 +53210,7 @@
       "artificial-intelligence"
     ],
     "tagMatchedIds": [],
-    "relevanceScore": 29
+    "relevanceScore": 27
   },
   {
     "id": "f0eadc7c5617f94f291a67a3420fedd15ce2f8b9e54936cef4cfc5327c0fccf8",
@@ -52956,7 +53229,7 @@
     "tags": [],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
-    "relevanceScore": 10
+    "relevanceScore": 8
   },
   {
     "id": "f103eedf879afb15de54d59a57577ce8fa44205c798e97df046fe4d3a2967874",
@@ -53599,7 +53872,7 @@
     "tags": [],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
-    "relevanceScore": 10
+    "relevanceScore": 8
   },
   {
     "id": "f445af6f383ca39bdb03866d29d87c5b70d0424a83422940b41f277f32b194fb",
@@ -53841,8 +54114,8 @@
     "imageUrl": "https://res.infoq.com/news/2026/12/claude-local-machine/en/headerimage/claude-1798269403127.jpeg",
     "language": "en",
     "tags": [
-      "Claude",
       "Linux",
+      "Claude",
       "Local Inference",
       "Development"
     ],
@@ -54510,15 +54783,15 @@
     "imageUrl": "https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg",
     "language": "en",
     "tags": [
-      "Model Inference",
       "Kubernetes",
       "Netflix",
       "Large language models",
+      "Model Inference",
       "QCon AI New York 2026",
       "AI Architecture",
-      "Architecture & Design",
       "AI",
-      "ML & Data Engineering"
+      "ML & Data Engineering",
+      "Architecture & Design"
     ],
     "matchedKeywordIds": [
       "artificial-intelligence"
@@ -55532,7 +55805,7 @@
       "artificial-intelligence"
     ],
     "tagMatchedIds": [],
-    "relevanceScore": 54
+    "relevanceScore": 51
   },
   {
     "id": "fd0eed2b0dd45d27e6a79fdb59d7fa3e2403ea027de04463adfd310791956dc9",
@@ -55913,7 +56186,7 @@
     "tags": [],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
-    "relevanceScore": 16
+    "relevanceScore": 13
   },
   {
     "id": "fe670faedee90076e4c5506576a4000a7c356065850391d876377bdec0dd49f3",
