@@ -1,15 +1,5 @@
 [
   {
-    "runAt": "2026-10-15T21:26:08.374Z",
-    "trigger": "schedule",
-    "sourceCount": 45,
-    "successCount": 44,
-    "failureCount": 1,
-    "newArticleCount": 638,
-    "dedupedCount": 0,
-    "durationMs": 20681
-  },
-  {
     "runAt": "2026-10-16T04:35:58.761Z",
     "trigger": "schedule",
     "sourceCount": 45,
@@ -1998,5 +1988,15 @@
     "newArticleCount": 685,
     "dedupedCount": 18,
     "durationMs": 48619
+  },
+  {
+    "runAt": "2026-12-31T06:30:25.901Z",
+    "trigger": "schedule",
+    "sourceCount": 45,
+    "successCount": 44,
+    "failureCount": 1,
+    "newArticleCount": 606,
+    "dedupedCount": 2,
+    "durationMs": 27200
   }
 ]
