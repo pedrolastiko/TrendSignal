@@ -385,7 +385,7 @@
     "tags": [],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
-    "relevanceScore": 16
+    "relevanceScore": 13
   },
   {
     "id": "0172c73eaa8d7f77b9d27f32f4a17963199ab3aa0afdbf968efea5adfbd45618",
@@ -1014,7 +1014,7 @@
       "artificial-intelligence"
     ],
     "tagMatchedIds": [],
-    "relevanceScore": 26
+    "relevanceScore": 24
   },
   {
     "id": "0401be39ef302d4a61bdf4772fb18a60535a8932e4b4d53f9ec00411b3109289",
@@ -1182,7 +1182,7 @@
     "tags": [],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
-    "relevanceScore": 16
+    "relevanceScore": 13
   },
   {
     "id": "04e5249a29be4dad91750302bcbd1c34a22393d38acbc9d06880ee646e8e4446",
@@ -1413,9 +1413,9 @@
     "tags": [
       "AI",
       "Robotics",
-      "electric vehicles",
       "humanoids",
-      "Xpeng"
+      "Xpeng",
+      "electric vehicles"
     ],
     "matchedKeywordIds": [],
     "tagMatchedIds": [
@@ -2493,6 +2493,27 @@
     "relevanceScore": 12
   },
   {
+    "id": "09f49f686516917e3687287a90d3c2a4ff79de31eb4ce98b722073f76496fc34",
+    "title": "Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/",
+    "canonicalUrl": "https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash",
+    "sourceId": "microsoft-security-blog",
+    "sourceName": "Microsoft Security Blog",
+    "company": "Microsoft",
+    "sourceCategory": "cybersecurity",
+    "publishedAt": "2026-12-31T20:00:00.000Z",
+    "discoveredAt": "2027-01-01T06:59:53.153Z",
+    "summary": "AI is lowering attack costs. Learn how MAI Cyber 2 Flash in MDASH helps defenders identify vulnerabilities, expand pen testing, and optimize model costs. The post Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash appeared first on Microsoft Security Blog.",
+    "language": "en",
+    "tags": [],
+    "matchedKeywordIds": [
+      "artificial-intelligence",
+      "cybersecurity"
+    ],
+    "tagMatchedIds": [],
+    "relevanceScore": 59
+  },
+  {
     "id": "0a0e4421a00fddc44fb8a2c49b7f44b898abd8eac13a9e2accd2b43efc57c1b0",
     "title": "Frequently asked questions about PaperCut NG/MF zero-day vulnerabilities",
     "url": "https://www.tenable.com/blog/frequently-asked-questions-about-papercut-ngmf-zero-day-vulnerabilities",
@@ -2509,7 +2530,7 @@
     "tags": [],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
-    "relevanceScore": 10
+    "relevanceScore": 8
   },
   {
     "id": "0a1e204eba1eefb0704d42c3974c275edf220351a5e9108bc14be028c5862723",
@@ -2978,7 +2999,7 @@
       "threat-intelligence"
     ],
     "tagMatchedIds": [],
-    "relevanceScore": 64
+    "relevanceScore": 61
   },
   {
     "id": "0c7ab9fb11b37e68da193cc7c7dbdd198f94191f7a7f14d681d357242133f44d",
@@ -4405,6 +4426,39 @@
     "relevanceScore": 27
   },
   {
+    "id": "13a2e0c45bf12479cf47269aea05b8e825a4ef439b8abfbe9376d9ad9aa26c41",
+    "title": "DBTrail Uses DuckDB and Parquet for PostgreSQL Analytics",
+    "url": "https://www.infoq.com/news/2026/12/dbtrail-postgresql-analytics/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "canonicalUrl": "https://www.infoq.com/news/2026/12/dbtrail-postgresql-analytics",
+    "sourceId": "infoq",
+    "sourceName": "InfoQ",
+    "company": "InfoQ",
+    "sourceCategory": "media",
+    "publishedAt": "2026-12-31T19:52:00.000Z",
+    "discoveredAt": "2027-01-01T06:59:53.153Z",
+    "summary": "DBTrail has added PostgreSQL support to its open source database reporting tool. Using logical replication, DBTrail maintains a near-real-time copy of production data in Parquet files, queried through DuckDB, and exposes a PostgreSQL-compatible endpoint for reporting tools. By Renato Losio",
+    "imageUrl": "https://res.infoq.com/news/2026/12/dbtrail-postgresql-analytics/en/headerimage/generatedHeaderImage-1797537312992.jpg",
+    "language": "en",
+    "tags": [
+      "Benchmark",
+      "duckdb",
+      "Postgres",
+      "OLAP",
+      "Open Source",
+      "Database",
+      "Data Analytics",
+      "Apache Parquet",
+      "Architecture & Design",
+      "AI",
+      "ML & Data Engineering"
+    ],
+    "matchedKeywordIds": [],
+    "tagMatchedIds": [
+      "artificial-intelligence"
+    ],
+    "relevanceScore": 14
+  },
+  {
     "id": "13c59e99b04b13c54a099d0964df8dd0aacfd7961e5322b18c5dfffb987e23c3",
     "title": "Deep dive Into Bigtable traffic: Troubleshoot latency and optimize queries",
     "url": "https://cloud.google.com/blog/products/databases/understanding-your-bigtable-traffic-with-bigtable-access-patterns/",
@@ -4936,7 +4990,7 @@
       "artificial-intelligence"
     ],
     "tagMatchedIds": [],
-    "relevanceScore": 38
+    "relevanceScore": 35
   },
   {
     "id": "1597f496f4566aad9d496fe6720942f8e630495db61a6fc4181f1ef49f790836",
@@ -5919,7 +5973,7 @@
       "artificial-intelligence"
     ],
     "tagMatchedIds": [],
-    "relevanceScore": 25
+    "relevanceScore": 23
   },
   {
     "id": "19160af9e800082fcf8d945d2b0d0ecffb179fee01fd05904d19bf6861afa172",
@@ -6463,12 +6517,12 @@
     "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
     "language": "en",
     "tags": [
-      "AI",
       "Fundraising",
+      "AI",
       "Startups",
+      "nvidia",
       "corporate venture arms",
-      "evergreens",
-      "nvidia"
+      "evergreens"
     ],
     "matchedKeywordIds": [
       "artificial-intelligence"
@@ -8584,7 +8638,7 @@
     "tags": [],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
-    "relevanceScore": 13
+    "relevanceScore": 10
   },
   {
     "id": "252bda69c1c4000fecb141fbf42d595f172820b9cc4fe01b342f4e61e01e4bc9",
@@ -9677,6 +9731,27 @@
     "relevanceScore": 25
   },
   {
+    "id": "2a0a85a8530537c8636fe65c3f4fd2cf2b260fdf04c36f3283bbc48692e35c80",
+    "title": "No needle needed! Play your records with an iPhone camera and GPT instead",
+    "url": "https://www.theregister.com/offbeat/2026/12/31/no-needle-needed-play-your-records-with-an-iphone-camera-and-gpt-instead/5318770",
+    "canonicalUrl": "https://www.theregister.com/offbeat/2026/12/31/no-needle-needed-play-your-records-with-an-iphone-camera-and-gpt-instead/5318770",
+    "sourceId": "theregister",
+    "sourceName": "The Register",
+    "company": "The Register",
+    "sourceCategory": "media",
+    "publishedAt": "2026-12-31T19:42:50.000Z",
+    "discoveredAt": "2027-01-01T06:59:53.153Z",
+    "summary": "Does vinyl still sound better when the music comes from pixels?",
+    "imageUrl": "https://image.theregister.com/?imageId=5318783&width=800",
+    "language": "en",
+    "tags": [
+      "offbeat"
+    ],
+    "matchedKeywordIds": [],
+    "tagMatchedIds": [],
+    "relevanceScore": 15
+  },
+  {
     "id": "2a13bdffd3b0feafbb2ae1fc8eb1c0196661bfd9c55cef831dce5e67c2bce979",
     "title": "Middle East travelers lead AI travel revolution as 86 percent plan 2027 holidays",
     "url": "https://www.simon-kucher.com/en/who-we-are/newsroom/middle-east-travelers-lead-ai-travel-revolution-86-percent-plan-2027-holidays",
@@ -10553,7 +10628,7 @@
       "artificial-intelligence"
     ],
     "tagMatchedIds": [],
-    "relevanceScore": 59
+    "relevanceScore": 56
   },
   {
     "id": "2df9d9bfda0aac9d178acf037587698bdd20ad78c890d88bfcff6bf56ce1645f",
@@ -10854,7 +10929,7 @@
     "tags": [],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
-    "relevanceScore": 13
+    "relevanceScore": 10
   },
   {
     "id": "2f62d388bb100dce1e6239d0ffb153b4e597f8ee5e4504b232a008f896e85414",
@@ -10871,8 +10946,8 @@
     "imageUrl": "https://res.infoq.com/news/2026/12/uber-data-lake-migration/en/headerimage/uber-breach-mfa-fatigue-1798646340918.jpeg",
     "language": "en",
     "tags": [
-      "Cloud Migration",
       "Uber",
+      "Cloud Migration",
       "Hadoop",
       "Google Cloud Platform",
       "Data Lineage",
@@ -13062,10 +13137,10 @@
     "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
     "language": "en",
     "tags": [
-      "AI",
       "Startups",
       "Transportation",
-      "Venture"
+      "Venture",
+      "AI"
     ],
     "matchedKeywordIds": [
       "artificial-intelligence",
@@ -13761,7 +13836,7 @@
     "tags": [],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
-    "relevanceScore": 13
+    "relevanceScore": 10
   },
   {
     "id": "3beaf776154a04f28bad6ee8d9287ec54e5000196b901322cc77c4c4a197f808",
@@ -15680,7 +15755,7 @@
     "tags": [],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
-    "relevanceScore": 13
+    "relevanceScore": 10
   },
   {
     "id": "442463ddeacacf90042a347fcb22fcfcd4fd0d53e8638b13764a3928a552b73d",
@@ -16041,7 +16116,7 @@
     "tags": [],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
-    "relevanceScore": 13
+    "relevanceScore": 10
   },
   {
     "id": "4580956d79e71252f31867659371eb1f0e448e92638109fae2c58ee8744b88f6",
@@ -18792,7 +18867,7 @@
       "artificial-intelligence"
     ],
     "tagMatchedIds": [],
-    "relevanceScore": 45
+    "relevanceScore": 42
   },
   {
     "id": "508182d0d4f14387cab605525ed015007a0f419dbd189233a92707d118cb162d",
@@ -20881,6 +20956,26 @@
     "relevanceScore": 13
   },
   {
+    "id": "5872415e36899ac22cc1aea890e3df5f5c5c4c70187b348934ba2f7d030dc710",
+    "title": "Why Stablecoin Winners Will Build Before Final Rules",
+    "url": "https://www.fticonsulting.com/insights/articles/compliance-mandate-why-stablecoin-winners-will-build-before-final-aml-bsa-rules",
+    "canonicalUrl": "https://www.fticonsulting.com/insights/articles/compliance-mandate-why-stablecoin-winners-will-build-before-final-aml-bsa-rules",
+    "sourceId": "fti-consulting-insights",
+    "sourceName": "FTI Consulting Insights",
+    "company": "FTI Consulting",
+    "sourceCategory": "consulting",
+    "publishedAt": "2026-12-30T00:00:00.000Z",
+    "discoveredAt": "2027-01-01T06:59:53.153Z",
+    "updatedAt": "2026-12-30T00:00:00.000Z",
+    "summary": "Stablecoin issuers can gain a competitive edge by building anti-money laundering and sanctions controls before regulators finalize the rules",
+    "imageUrl": "https://www.fticonsulting.com/-/media/images/shared-content/insights/articles/2026/dec/the-compliance-mandate-why-stablecoin-winners-will-build-before-final-aml-bsa-rules_900x471_center.jpeg?as=0&dmc=0&iar=0&thn=0&udi=0&rev=43218edde89f48fc912daff3c7258b7c&hash=A4159D9E58A618A60D27F0749A1BEBE0",
+    "language": "en",
+    "tags": [],
+    "matchedKeywordIds": [],
+    "tagMatchedIds": [],
+    "relevanceScore": 12
+  },
+  {
     "id": "58819ba6129de7e8c96da53c9d5e8173c9780b63c4bb20fd4edeb83d290ffa35",
     "title": "NemesIIS worm comes alive, hunts and infects unpatched Microsoft IIS servers",
     "url": "https://www.theregister.com/security/2026/12/15/nemesiis-worm-comes-alive-hunts-and-infects-unpatched-microsoft-iis-servers/5316807",
@@ -21218,7 +21313,7 @@
     ],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
-    "relevanceScore": 15
+    "relevanceScore": 12
   },
   {
     "id": "59a3bc9939b05d6be576fd5ba5ef2c0e1ebd43a8bf11d7e72caa69cf3a495dc2",
@@ -26658,6 +26753,30 @@
     "relevanceScore": 38
   },
   {
+    "id": "6ee9cae2f27ef401ccb6392b3549bffbe41b9942ae8fd4a2aa888578a986e116",
+    "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+    "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+    "canonicalUrl": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks",
+    "sourceId": "bleepingcomputer",
+    "sourceName": "BleepingComputer",
+    "company": "BleepingComputer",
+    "sourceCategory": "media",
+    "publishedAt": "2026-12-31T20:56:54.000Z",
+    "discoveredAt": "2027-01-01T06:59:53.153Z",
+    "summary": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence. [...]",
+    "language": "en",
+    "tags": [
+      "Security"
+    ],
+    "matchedKeywordIds": [
+      "artificial-intelligence"
+    ],
+    "tagMatchedIds": [
+      "cybersecurity"
+    ],
+    "relevanceScore": 48
+  },
+  {
     "id": "6f0082e300f13c5107d31c4c1769d657efd87177235e40085ece50c6f431b021",
     "title": "South Korea, Singapore, Hong Kong Scramble Following Financial Breaches",
     "url": "https://www.darkreading.com/cyberattacks-data-breaches/south-korea-singapore-hong-kong-scramble-financial-breaches",
@@ -27901,14 +28020,14 @@
     "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
     "language": "en",
     "tags": [
-      "AI",
       "Enterprise",
       "Startups",
-      "AI compute",
-      "ai investment",
+      "AI",
+      "open source",
       "data centers",
       "Enterprise AI",
-      "open source"
+      "AI compute",
+      "ai investment"
     ],
     "matchedKeywordIds": [
       "artificial-intelligence"
@@ -30552,10 +30671,10 @@
     "summary": "While both have plenty to offer, there are differences that could make one a better fit than the other for you.",
     "language": "en",
     "tags": [
-      "Gadgets",
       "Hardware",
-      "oura",
-      "ringconn"
+      "Gadgets",
+      "ringconn",
+      "oura"
     ],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
@@ -31876,8 +31995,8 @@
       "Climate",
       "Analysis",
       "nuclear fission",
-      "nuclear power",
-      "SMR"
+      "SMR",
+      "nuclear power"
     ],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
@@ -32083,7 +32202,7 @@
     "tags": [],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
-    "relevanceScore": 8
+    "relevanceScore": 6
   },
   {
     "id": "8746c38a0033f41f22a196766259f87759fbb290a87d86ddf60ff7dbe5c5f67c",
@@ -33490,7 +33609,7 @@
     "tagMatchedIds": [
       "cybersecurity"
     ],
-    "relevanceScore": 33
+    "relevanceScore": 30
   },
   {
     "id": "8e0ebbf8ea2948bd2ec636bc2d56ac4da93fc783d13c1aee124d5cb19eafd7e8",
@@ -34022,7 +34141,7 @@
     "tags": [],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
-    "relevanceScore": 9
+    "relevanceScore": 7
   },
   {
     "id": "900f3d1f311fe0aa02ca3ec4c527635311da40b4525b334e2b5de7eb8cd8c1df",
@@ -42395,7 +42514,7 @@
     "tagMatchedIds": [
       "cybersecurity"
     ],
-    "relevanceScore": 12
+    "relevanceScore": 9
   },
   {
     "id": "b6221813b9a3dab2adf2f773e4d3bd626971c5ee7f4a93e185f1db331d361081",
@@ -47809,7 +47928,7 @@
     "tags": [],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
-    "relevanceScore": 13
+    "relevanceScore": 10
   },
   {
     "id": "cd1283a30470ff5f5f593ee8999d5c4f520945c280059305bf52b9f1ab6e2dde",
@@ -52401,8 +52520,8 @@
     "summary": "In 2026, AI ignited an investor frenzy, with more startups achieving unicorn status every month. Here's the full list of startups that were minted as unicorns this year.",
     "language": "en",
     "tags": [
-      "Startups",
-      "TC"
+      "TC",
+      "Startups"
     ],
     "matchedKeywordIds": [
       "artificial-intelligence"
@@ -53118,7 +53237,7 @@
     ],
     "matchedKeywordIds": [],
     "tagMatchedIds": [],
-    "relevanceScore": 12
+    "relevanceScore": 9
   },
   {
     "id": "e30ff8277cd9fb68cf0655f5dd88ccf4b0f73609d2ac53ad61d67aa7a185a8d4",
@@ -53580,7 +53699,7 @@
     "tagMatchedIds": [
       "cybersecurity"
     ],
-    "relevanceScore": 12
+    "relevanceScore": 9
   },
   {
     "id": "e5ec6dcc07a5d55305a59d10a3f07f03447b3952dbc97ee6ca41f4e4261e6b26",
@@ -56243,8 +56362,8 @@
       "Software Engineering",
       "Agents",
       "Collaboration",
-      "Agile Conferences",
       "Customers & Requirements",
+      "Agile Conferences",
       "Code Reviews",
       "Artificial Intelligence",
       "Development",
@@ -56820,11 +56939,11 @@
     "language": "en",
     "tags": [
       "Security",
-      "AI",
-      "cybersecurity",
-      "us government",
+      "Binance",
       "cyberattack",
-      "Binance"
+      "us government",
+      "cybersecurity",
+      "AI"
     ],
     "matchedKeywordIds": [],
     "tagMatchedIds": [
@@ -57649,7 +57768,7 @@
   },
   {
     "id": "f6cbd15ca35f112ea15e98990abd05aad0889ee10a1d2456b2a437d0213824e5",
-    "title": "The next wave of fusion power startups promise to do it cheaper and faster",
+    "title": "The next wave of fusion power startups promises to do it cheaper and faster",
     "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
     "canonicalUrl": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster",
     "sourceId": "techcrunch",
@@ -59080,9 +59199,9 @@
     "tags": [
       "AI",
       "evergreen",
-      "Google",
       "google docs",
-      "google gemini"
+      "google gemini",
+      "Google"
     ],
     "matchedKeywordIds": [
       "artificial-intelligence"
